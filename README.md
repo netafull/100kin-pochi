@@ -85,5 +85,5 @@ python3 scripts/crawl.py --offline resp.json   # 保存した REST 応答で取�
 ## 運用で後から入れる値
 
 - `config.json` の `ga_measurement_id`・`adsense_client_id`・`adsense_ad_slot`（空の間はタグも開示文も出ない。GA4だけ入れると「Googleアナリティクス（Cookie）を利用しています。」、両方で広告あり版の統一文）。
-- ロゴ・favicon・OGP は `docs/assets/` に `logo.png`・`favicon.png`・`apple-touch-icon.png`・`ogp.jpg` を置けば自動で使う（未作成）。
+- ロゴ・favicon・OGP は `docs/assets/` に `logo.png`・`favicon.png`・`apple-touch-icon.png`・`ogp.jpg` を置く（2026-12-24 作成。アイコンは #EC5F8F、サイトの文字と線は読みやすさのため濃いめの #C2306A）。
 - 失敗通知は GitHub Secrets の `NTFY_TOPIC`（コードに書かない・未設定なら通知なし）。リポジトリ変数 `NTFY_PAUSED` を `true` にすると止まる。
