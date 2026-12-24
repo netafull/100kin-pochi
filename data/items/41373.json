@@ -1,0 +1,102 @@
+{
+ "id": 41373,
+ "title": "毛糸(あむころ)",
+ "date": "2025-08-06T12:00:33",
+ "modified": "2025-08-05T11:26:40",
+ "link": "https://www.daiso-sangyo.co.jp/item/41373",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480759296",
+   "name": "マシュマロパープル",
+   "group": "あむころ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759302",
+   "name": "マスカットホイップ",
+   "group": "あむころ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759319",
+   "name": "アッシュグリーン",
+   "group": "あむころ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759326",
+   "name": "チルナイト",
+   "group": "あむころ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759333",
+   "name": "ヘブンリーブル―",
+   "group": "あむころ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759340",
+   "name": "ファンタジックピンク",
+   "group": "あむころ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -17,6 +17,7 @@
 | `scripts/category.py` | アイコン用のカテゴリー推定（独自の目安。データには保存しない） |
 | `scripts/make_icons.py` | カテゴリーアイコン（ドット絵SVG）を `static/icons/cat/` に作る |
 | `scripts/backfill.py` | 過去分の一括取得（初期データ用。生JSONはリポジトリの外へ） |
+| `scripts/notify.py` | 更新が失敗したときの通知（ntfy。`NTFY_TOPIC` 未設定なら送らない） |
 | `scripts/fetch.py` / `fileio.py` | HTTP取得（正直なUA・ブロック時は停止）／一時ファイル経由の書き込み |
 | `config.json` | サイト名・URL・GA4/AdSense（空なら出さない）・価格帯・巡回設定・関連サイト |
 | `.github/workflows/update.yml` | 取得→テスト→生成→コミット＆push（Cloud Scheduler から workflow_dispatch） |
@@ -85,3 +86,4 @@ python3 scripts/crawl.py --offline resp.json   # 保存した REST 応答で取�
 
 - `config.json` の `ga_measurement_id`・`adsense_client_id`・`adsense_ad_slot`（空の間はタグも開示文も出ない。GA4だけ入れると「Googleアナリティクス（Cookie）を利用しています。」、両方で広告あり版の統一文）。
 - ロゴ・favicon・OGP は `docs/assets/` に `logo.png`・`favicon.png`・`apple-touch-icon.png`・`ogp.jpg` を置けば自動で使う（未作成）。
+- 失敗通知は GitHub Secrets の `NTFY_TOPIC`（コードに書かない・未設定なら通知なし）。リポジトリ変数 `NTFY_PAUSED` を `true` にすると止まる。

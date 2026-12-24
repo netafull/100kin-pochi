@@ -1,0 +1,86 @@
+# 100均ポチの更新ワークフロー。取得 → データ更新 → サイト生成 → 差分があればコミットして push。
+#
+# 定期実行は GitHub の schedule を使わず、Google Cloud Scheduler から workflow_dispatch API を叩く前提
+# (姉妹サイトと同じ。GitHub の schedule は負荷が高いとスキップ・大幅な遅延が実測されているため)。
+#   ジョブ名の想定: 100kin-pochi-update
+#   時刻: 毎日 07:45 JST。Cloud Scheduler をタイムゾーン Asia/Tokyo で作るなら cron は "45 7 * * *"、
+#         UTC で作るなら "45 22 * * *"(前日22:45 UTC = 当日07:45 JST)。
+#   新発売ポチ(8:00)とは無関係(このサイトのデータは新発売ポチに入らない)。
+#
+# 公式サイトへのリクエストは通常1回(日曜だけ修正日時順の確認で+1回、取り逃しの穴埋めで最大+4回。上限7回)。
+name: update
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    # 実行環境の切り替わりで動かなくなるのを避けるため Ubuntu 24.04 に固定(姉妹サイトと同じ)
+    runs-on: ubuntu-24.04
+    # リクエストは最大7回・7秒間隔(リトライ込みでも数分)。余裕を見て15分
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - uses: actions/setup-python@0b93645e9fea7318ecaed2b359559ac225c90a2b # v5.3.0
+        with:
+          python-version: "3.12"
+
+      # 歯止め(取得0件・件数異常・パース失敗率の高さ・ブロック)に当たると、データを変えずに失敗で止まる
+      - name: 新商品を取得
+        run: python3 scripts/crawl.py
+
+      - name: テスト
+        run: python3 -m unittest discover -s tests
+
+      - name: サイトを生成
+        run: python3 scripts/generate_site.py
+
+      - name: コミットしてプッシュ
+        run: |
+          set -euo pipefail
+          if [ -z "$(git status --porcelain data docs)" ]; then
+            echo "変更なし"
+            exit 0
+          fi
+          today="$(TZ=Asia/Tokyo date +%Y-%m-%d)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # 新しい投稿は新規ファイルとして増えるので untracked も含めて add する
+          git add data docs
+          # コンフリクトマーカーが混入したままコミットされる事故が既存サイトで起きているため、push前に確認する
+          if git grep -qE '^(<<<<<<<|>>>>>>>)' -- data/ docs/; then
+            echo "::error::コンフリクトマーカーを検出したため中止します"
+            exit 1
+          fi
+          git commit -m "Update data ($today)"
+          if ! git push; then
+            # 同じ朝に2回起動され、先の実行が当日分を push 済みのときだけ正常終了にする(shinhatsubai-pochi#22 と同じ型)。
+            # 自分の土台より後に入ったコミットが「当日の bot 更新」だけでなければ、従来どおり失敗にする。
+            git fetch --quiet origin "$GITHUB_REF"
+            ahead="$(git log --format='%an %s' HEAD~1..FETCH_HEAD)"
+            others="$(printf '%s\n' "$ahead" | grep -vxF "github-actions[bot] Update data ($today)" || true)"
+            if [ -n "$ahead" ] && [ -z "$others" ]; then
+              echo "::notice::当日の更新（Update data ($today)）が先に push 済みのため、重複実行としてスキップしました"
+              exit 0
+            fi
+            echo "::error::push に失敗しました。リモートに当日の更新以外のコミットがあるか、push 自体ができません"
+            exit 1
+          fi
+
+      # 通知の一時停止スイッチ。リポジトリ変数 NTFY_PAUSED を "true" にすると失敗通知を飛ばす。
+      #   停止: gh variable set NTFY_PAUSED --body true  -R netafull/100kin-pochi
+      #   再開: gh variable delete NTFY_PAUSED          -R netafull/100kin-pochi
+      # 注意: 停止中は更新が止まっても鳴らない
+      - name: 失敗を通知
+        if: failure() && vars.NTFY_PAUSED != 'true'
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python3 scripts/notify.py --failure

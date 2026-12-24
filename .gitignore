@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.cache/
+
+# 秘密情報
+.env
+.env.*
+!.env.example

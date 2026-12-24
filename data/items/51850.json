@@ -1,0 +1,76 @@
+{
+ "id": 51850,
+ "title": "フレグランスシート",
+ "date": "2026-11-10T12:00:00",
+ "modified": "2026-11-09T15:40:16",
+ "link": "https://www.daiso-sangyo.co.jp/item/51850",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480962900",
+   "name": "クリアムスク",
+   "group": "フレグランスシート(22枚)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480962931",
+   "name": "ミスティックフィグ",
+   "group": "フレグランスシート(22枚)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480962924",
+   "name": "グリーンティー",
+   "group": "フレグランスシート(22枚)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480962917",
+   "name": "フローラルペアー",
+   "group": "フレグランスシート(22枚)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

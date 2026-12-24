@@ -1,0 +1,97 @@
+{
+ "id": 24530,
+ "title": "メタルスッテ",
+ "date": "2023-07-04T12:00:09",
+ "modified": "2023-06-30T17:37:37",
+ "link": "https://www.daiso-sangyo.co.jp/item/24530",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480291901",
+   "name": "",
+   "group": "メタルスッテ(12号)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480291895",
+   "name": "",
+   "group": "メタルスッテ(15号)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480291888",
+   "name": "",
+   "group": "メタルスッテ(20号)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480277516",
+   "name": "",
+   "group": "イカメタルリーダー(4号、2本仕掛×2セット)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480277523",
+   "name": "",
+   "group": "イカメタルリーダー(3号、2本仕掛×2セット)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

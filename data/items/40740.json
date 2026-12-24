@@ -1,0 +1,128 @@
+{
+ "id": 40740,
+ "title": "毛糸(メランジトリコ)",
+ "date": "2025-07-16T12:00:16",
+ "modified": "2025-07-16T11:53:18",
+ "link": "https://www.daiso-sangyo.co.jp/item/40740",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480546261",
+   "name": "MT9、エメラルド",
+   "group": "毛糸(メランジトリコ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480546292",
+   "name": "MT10、ピンク",
+   "group": "毛糸(メランジトリコ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480546568",
+   "name": "MT17、アイボリー",
+   "group": "毛糸(メランジトリコ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480546537",
+   "name": "MT18、インディゴ",
+   "group": "毛糸(メランジトリコ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480755809",
+   "name": "MT24、エッグイエロー",
+   "group": "毛糸(メランジトリコ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480755816",
+   "name": "MT25、ラズベリーレッド",
+   "group": "毛糸(メランジトリコ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480755823",
+   "name": "MT26、カカオ",
+   "group": "毛糸(メランジトリコ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480755830",
+   "name": "MT27、イエローグレー",
+   "group": "毛糸(メランジトリコ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

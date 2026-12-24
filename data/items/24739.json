@@ -1,0 +1,50 @@
+{
+ "id": 24739,
+ "title": "マグネットキット",
+ "date": "2023-07-17T12:00:23",
+ "modified": "2023-07-12T10:16:02",
+ "link": "https://www.daiso-sangyo.co.jp/item/24739",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480275215",
+   "name": "",
+   "group": "マグネットキット(40mm×30mm)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480275208",
+   "name": "",
+   "group": "マグネットキット(52mm×52mm)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

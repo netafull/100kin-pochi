@@ -1,0 +1,115 @@
+{
+ "id": 39927,
+ "title": "窓ガラス目隠しシート",
+ "date": "2025-06-12T18:00:36",
+ "modified": "2025-06-11T10:34:44",
+ "link": "https://www.daiso-sangyo.co.jp/item/39927",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480532127",
+   "name": "すりガラス",
+   "group": "窓ガラス目隠しシート",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480587516",
+   "name": "リーフ、A",
+   "group": "窓ガラス目隠しシート",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480587509",
+   "name": "リーフ、B",
+   "group": "窓ガラス目隠しシート",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480532110",
+   "name": "ボーダー",
+   "group": "窓ガラス目隠しシート",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480587493",
+   "name": "モザイク柄、A",
+   "group": "窓ガラス目隠しシート",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480587486",
+   "name": "モザイク柄、B",
+   "group": "窓ガラス目隠しシート",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480532134",
+   "name": "花柄",
+   "group": "窓ガラス目隠しシート",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

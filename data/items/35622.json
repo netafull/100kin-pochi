@@ -1,0 +1,76 @@
+{
+ "id": 35622,
+ "title": "完全ワイヤレスイヤホン、リモコンマイク付ステレオイヤホン",
+ "date": "2024-12-07T18:00:04",
+ "modified": "2024-12-04T10:23:47",
+ "link": "https://www.daiso-sangyo.co.jp/item/35622",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480470504",
+   "name": "ブラック",
+   "group": "完全ワイヤレスイヤホン(スケルトン)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 1000,
+    "incl_min": 330,
+    "incl_max": 1100,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480490236",
+   "name": "ホワイト",
+   "group": "完全ワイヤレスイヤホン(スケルトン)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 1000,
+    "incl_min": 330,
+    "incl_max": 1100,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480504773",
+   "name": "クリアブラック",
+   "group": "リモコンマイク付ステレオイヤホン",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 1000,
+    "incl_min": 330,
+    "incl_max": 1100,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480504780",
+   "name": "クリア",
+   "group": "リモコンマイク付ステレオイヤホン",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 1000,
+    "incl_min": 330,
+    "incl_max": 1100,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 1000,
+   "incl_min": 330,
+   "incl_max": 1100,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

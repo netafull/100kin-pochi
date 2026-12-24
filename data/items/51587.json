@@ -1,0 +1,102 @@
+{
+ "id": 51587,
+ "title": "ハロウィンネイルジュエリーシール",
+ "date": "2026-10-20T12:00:00",
+ "modified": "2026-10-20T11:10:50",
+ "link": "https://www.daiso-sangyo.co.jp/item/51587",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480989150",
+   "name": "おばけ",
+   "group": "ハロウィンネイルジュエリーシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480989167",
+   "name": "ジュエリー",
+   "group": "ハロウィンネイルジュエリーシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480989174",
+   "name": "オレンジ",
+   "group": "ハロウィンネイルジュエリーシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480789330",
+   "name": "リボン",
+   "group": "ハロウィンネイルジュエリーシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480789347",
+   "name": "ネコ",
+   "group": "ハロウィンネイルジュエリーシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480789378",
+   "name": "かぼちゃ",
+   "group": "ハロウィンネイルジュエリーシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,102 @@
+{
+ "id": 46561,
+ "title": "メランジトリコ",
+ "date": "2026-02-25T12:00:34",
+ "modified": "2026-02-24T16:49:05",
+ "link": "https://www.daiso-sangyo.co.jp/item/46561",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480644462",
+   "name": "MT2、ライトベージュ",
+   "group": "毛糸(メランジトリコ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480644479",
+   "name": "MT3、ダスティピンク",
+   "group": "毛糸(メランジトリコ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480644493",
+   "name": "MT21、ライトグレー",
+   "group": "毛糸(メランジトリコ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480898315",
+   "name": "MT28、スモークブルー",
+   "group": "毛糸(メランジトリコ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480898339",
+   "name": "MT29、シトラスグリーン",
+   "group": "毛糸(メランジトリコ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480898346",
+   "name": "MT30、ユーカリ",
+   "group": "毛糸(メランジトリコ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

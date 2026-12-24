@@ -1,0 +1,63 @@
+{
+ "id": 43935,
+ "title": "サンリオキャラクターズ5",
+ "date": "2025-11-12T18:00:27",
+ "modified": "2025-11-12T10:20:52",
+ "link": "https://www.daiso-sangyo.co.jp/item/43935",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582138609554",
+   "name": "フォトカードコレクションガム ENJOY HAPPY DAYS",
+   "group": "サンリオキャラクターズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138609561",
+   "name": "ポストカードガム with my friends",
+   "group": "サンリオキャラクターズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138609578",
+   "name": "ミニクリアファイルガム with my friends",
+   "group": "サンリオキャラクターズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

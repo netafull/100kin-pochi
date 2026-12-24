@@ -1,0 +1,76 @@
+{
+ "id": 28475,
+ "title": "さくら ネイルシール",
+ "date": "2024-02-28T18:00:53",
+ "modified": "2024-02-28T15:30:33",
+ "link": "https://www.daiso-sangyo.co.jp/item/28475",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480440828",
+   "name": "",
+   "group": "サクラクリア",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480440842",
+   "name": "",
+   "group": "サクラグラデーション",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480440859",
+   "name": "",
+   "group": "サクラフレーム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480440835",
+   "name": "",
+   "group": "サクラグリッター",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

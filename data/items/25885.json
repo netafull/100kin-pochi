@@ -1,0 +1,37 @@
+{
+ "id": 25885,
+ "title": "イヤホン",
+ "date": "2023-09-23T18:00:53",
+ "modified": "2023-09-21T18:58:27",
+ "link": "https://www.daiso-sangyo.co.jp/item/25885",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480277301",
+   "name": "",
+   "group": "マイク付ハイレゾ対応イヤホン",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

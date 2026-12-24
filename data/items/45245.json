@@ -1,0 +1,37 @@
+{
+ "id": 45245,
+ "title": "お風呂でサウナ気分",
+ "date": "2026-01-18T18:00:26",
+ "modified": "2026-01-16T10:47:27",
+ "link": "https://www.daiso-sangyo.co.jp/item/45245",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480462974",
+   "name": "お風呂でサウナ気分",
+   "group": "",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

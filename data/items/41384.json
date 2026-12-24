@@ -1,0 +1,63 @@
+{
+ "id": 41384,
+ "title": "毛糸(モコカフェ)",
+ "date": "2025-08-07T18:00:59",
+ "modified": "2025-08-05T15:35:10",
+ "link": "https://www.daiso-sangyo.co.jp/item/41384",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480383439",
+   "name": "M1、ホワイトクリーム",
+   "group": "毛糸(もこCAFE)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480383484",
+   "name": "M2、ロイヤルミルクティー",
+   "group": "毛糸(もこCAFE)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480755878",
+   "name": "M5、セサミミルク",
+   "group": "毛糸(もこCAFE)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

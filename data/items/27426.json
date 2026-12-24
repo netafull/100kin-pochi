@@ -1,0 +1,89 @@
+{
+ "id": 27426,
+ "title": "アクリル毛糸",
+ "date": "2023-12-16T18:00:52",
+ "modified": "2023-12-15T14:27:57",
+ "link": "https://www.daiso-sangyo.co.jp/item/27426",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480206622",
+   "name": "",
+   "group": "レッド",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480206639",
+   "name": "",
+   "group": "ホワイト",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480206653",
+   "name": "",
+   "group": "アイボリー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480206646",
+   "name": "",
+   "group": "エッグイエロー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4549131766486",
+   "name": "",
+   "group": "毛糸でつくるふわふわボール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

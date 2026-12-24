@@ -1,0 +1,63 @@
+{
+ "id": 24742,
+ "title": "工作3点",
+ "date": "2023-07-17T18:00:06",
+ "modified": "2023-07-12T10:20:47",
+ "link": "https://www.daiso-sangyo.co.jp/item/24742",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480323145",
+   "name": "",
+   "group": "風力車をつくろう",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480323152",
+   "name": "",
+   "group": "ペットボトルクラッカーをつくろう",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480323138",
+   "name": "",
+   "group": "空気の力で動くエレベーターをつくろう",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

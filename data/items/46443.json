@@ -1,0 +1,58 @@
+{
+ "id": 46443,
+ "title": "流せるトイレブラシ",
+ "date": "2026-02-13T12:00:37",
+ "modified": "2026-02-18T11:48:33",
+ "link": "https://www.daiso-sangyo.co.jp/item/46443",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480940090",
+   "name": "つけ替えブラシ4個",
+   "group": "流せるトイレブラシ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480940106",
+   "name": "ハンドル+つけ替えブラシ2個",
+   "group": "流せるトイレブラシ",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

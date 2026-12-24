@@ -1,0 +1,50 @@
+{
+ "id": 32244,
+ "title": "スリッポン",
+ "date": "2024-07-27T18:00:11",
+ "modified": "2024-07-26T16:45:55",
+ "link": "https://www.daiso-sangyo.co.jp/item/32244",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480430935",
+   "name": "",
+   "group": "25cm-27cm",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480430942",
+   "name": "",
+   "group": "22cm-24cm",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

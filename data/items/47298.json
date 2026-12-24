@@ -1,0 +1,84 @@
+{
+ "id": 47298,
+ "title": "ディズニー サンシェード",
+ "date": "2026-03-28T12:00:32",
+ "modified": "2026-03-27T11:13:42",
+ "link": "https://www.daiso-sangyo.co.jp/item/47298",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480917030",
+   "name": "スタンダード(くまのプーさん)",
+   "group": "サンシェード",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480917047",
+   "name": "ジュニア(ミッキー&フレンズ)",
+   "group": "サンシェード",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480917023",
+   "name": "ジャンボ(トイ・ストーリー)",
+   "group": "サンシェード",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480917016",
+   "name": "スーパージャンボ(ディズニーツムツム)",
+   "group": "サンシェード",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

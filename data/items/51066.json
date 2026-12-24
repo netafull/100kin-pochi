@@ -1,0 +1,37 @@
+{
+ "id": 51066,
+ "title": "餃子のあんベラ",
+ "date": "2026-09-25T18:00:00",
+ "modified": "2026-09-25T11:43:15",
+ "link": "https://www.daiso-sangyo.co.jp/item/51066",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480880495",
+   "name": "餃子のあんベラ",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,141 @@
+{
+ "id": 41724,
+ "title": "メイクブラシ",
+ "date": "2025-08-26T18:00:52",
+ "modified": "2025-08-22T09:52:41",
+ "link": "https://www.daiso-sangyo.co.jp/item/41724",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480260655",
+   "name": "(Aタイプ)",
+   "group": "アイシャドウラウンドブラシ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480260709",
+   "name": "(Bタイプ)",
+   "group": "アイシャドウラウンドブラシ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480260686",
+   "name": "(ミニAタイプ)",
+   "group": "アイシャドウラウンドブラシ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480260754",
+   "name": "(ミニBタイプ)",
+   "group": "アイシャドウラウンドブラシ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480260587",
+   "name": "(円柱)",
+   "group": "メイクブラシ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480260600",
+   "name": "(ワイドフラット)",
+   "group": "メイクブラシ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480260617",
+   "name": "アイブロウコーム&ブラシ",
+   "group": "メイクブラシ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480369068",
+   "name": "アイブロウブラシセット(2本)",
+   "group": "メイクブラシ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480390185",
+   "name": "スクリューブラシ",
+   "group": "メイクブラシ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

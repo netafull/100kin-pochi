@@ -1,0 +1,180 @@
+{
+ "id": 36703,
+ "title": "コサージュ",
+ "date": "2025-01-31T15:00:44",
+ "modified": "2025-01-29T15:43:56",
+ "link": "https://www.daiso-sangyo.co.jp/item/36703",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480709604",
+   "name": "オーガンジーミックス、フェイクパール付",
+   "group": "2WAYコサージュ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480709611",
+   "name": "ソフトサテンバラ、フェイクパール付",
+   "group": "2WAYコサージュ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480709628",
+   "name": "フラワー、フェイクパール&ストーン",
+   "group": "コサージュ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480709635",
+   "name": "ダリア、ラメストーンオーガンジー",
+   "group": "コサージュ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480709642",
+   "name": "バラ、オーガンジー",
+   "group": "コサージュ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480709659",
+   "name": "ピンポンマム",
+   "group": "コサージュ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480709666",
+   "name": "リボン、フラワーミックス",
+   "group": "コサージュ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480709673",
+   "name": "リボン、ピンポンマム&ローズ",
+   "group": "コサージュ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480709680",
+   "name": "ピンポンマム&アジサイ",
+   "group": "コサージュ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480709697",
+   "name": "桃、紫、青",
+   "group": "ブーケコサージュ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480709703",
+   "name": "緑、橙",
+   "group": "ブーケコサージュ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480709710",
+   "name": "黒、白、赤",
+   "group": "ブーケコサージュ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 300,
+   "incl_min": 110,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

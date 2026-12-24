@@ -1,0 +1,31 @@
+{
+ "id": 47005,
+ "title": "目もとメイク",
+ "date": "2026-03-16T12:00:33",
+ "modified": "2026-03-16T13:37:00",
+ "link": "https://www.daiso-sangyo.co.jp/item/47005",
+ "has_detail": false,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

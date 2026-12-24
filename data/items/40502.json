@@ -1,0 +1,212 @@
+{
+ "id": 40502,
+ "title": "暑さ対策グッズ",
+ "date": "2025-07-05T12:00:26",
+ "modified": "2025-07-03T11:35:57",
+ "link": "https://www.daiso-sangyo.co.jp/item/40502",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480270951",
+   "name": "厚手タイプ",
+   "group": "エアコン室外機日よけカバー",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480716619",
+   "name": "マグネットタイプ",
+   "group": "エアコン室外機日よけカバー",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480716718",
+   "name": "バンドタイプ",
+   "group": "エアコン室外機日よけカバー",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480716701",
+   "name": "エアコン室外機用日よけカバー(厚手タイプ)",
+   "group": "",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480702995",
+   "name": "接触冷感シートクッション",
+   "group": "",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480702957",
+   "name": "接触冷感クッション",
+   "group": "",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480279763",
+   "name": "USB式サーキュレーター",
+   "group": "",
+   "price": {
+    "excl_min": 700,
+    "excl_max": 700,
+    "incl_min": 770,
+    "incl_max": 770,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480552811",
+   "name": "半透明",
+   "group": "すきまテープ(ドア用)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480552811",
+   "name": "ブラウン",
+   "group": "すきまテープ(ドア用)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480305028",
+   "name": "日差し&冷気をシャットシート(2枚)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480641836",
+   "name": "100×135cm",
+   "group": "遮光裏地カーテン(ドレープタイプ)",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480642055",
+   "name": "100×178cm",
+   "group": "遮光裏地カーテン(ドレープタイプ)",
+   "price": {
+    "excl_min": 700,
+    "excl_max": 700,
+    "incl_min": 770,
+    "incl_max": 770,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 700,
+   "excl_max": 700,
+   "incl_min": 770,
+   "incl_max": 770,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

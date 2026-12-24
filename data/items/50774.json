@@ -1,0 +1,102 @@
+{
+ "id": 50774,
+ "title": "毛糸(ポストカード)",
+ "date": "2026-09-12T12:00:00",
+ "modified": "2026-09-11T16:51:46",
+ "link": "https://www.daiso-sangyo.co.jp/item/50774",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480986340",
+   "name": "ギリシャの石造りの家",
+   "group": "毛糸(ポストカード)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480986357",
+   "name": "チェコの丘と街並み",
+   "group": "毛糸(ポストカード)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480986364",
+   "name": "イタリアの静かな夜",
+   "group": "毛糸(ポストカード)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480986371",
+   "name": "ベトナムの棚田",
+   "group": "毛糸(ポストカード)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480986388",
+   "name": "紫に染まるハンガリーの湖",
+   "group": "毛糸(ポストカード)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480986395",
+   "name": "アルゼンチンの氷河",
+   "group": "毛糸(ポストカード)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

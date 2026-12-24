@@ -1,0 +1,334 @@
+{
+ "id": 38683,
+ "title": "扇風機&クールネックアイテム",
+ "date": "2025-04-17T12:00:57",
+ "modified": "2025-04-15T16:54:11",
+ "link": "https://www.daiso-sangyo.co.jp/item/38683",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480685922",
+   "name": "扇風機(電池式、スタンド付、クリアカラー2)",
+   "group": "",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480669540",
+   "name": "首振りミニ扇風機(クリア)",
+   "group": "",
+   "price": {
+    "excl_min": 1000,
+    "excl_max": 1000,
+    "incl_min": 1100,
+    "incl_max": 1100,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480253022",
+   "name": "ミニ扇風機(充電式、クリップスタンド付)",
+   "group": "",
+   "price": {
+    "excl_min": 700,
+    "excl_max": 700,
+    "incl_min": 770,
+    "incl_max": 770,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480496818",
+   "name": "S 500",
+   "group": "クールネックバンド",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480496764",
+   "name": "M 500",
+   "group": "クールネックバンド",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480496658",
+   "name": "L 500",
+   "group": "クールネックバンド",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480754406",
+   "name": "S",
+   "group": "クールネックバンド(斜めストライプ柄)",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480754390",
+   "name": "M",
+   "group": "クールネックバンド(斜めストライプ柄)",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480754383",
+   "name": "L",
+   "group": "クールネックバンド(斜めストライプ柄)",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480754376",
+   "name": "XL",
+   "group": "クールネックバンド(斜めストライプ柄)",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480496771",
+   "name": "S",
+   "group": "クールネックバンド(グラデーション)",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480496726",
+   "name": "M",
+   "group": "クールネックバンド(グラデーション)",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480496689",
+   "name": "L",
+   "group": "クールネックバンド(グラデーション)",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480496665",
+   "name": "XL",
+   "group": "クールネックバンド(グラデーション)",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480496795",
+   "name": "ホワイト/ネイビー、S",
+   "group": "クールネックバンド(バイカラー)",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480496801",
+   "name": "ラベンダー/グレー、S",
+   "group": "クールネックバンド(バイカラー)",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480496740",
+   "name": "ホワイト/ネイビー、M",
+   "group": "クールネックバンド(バイカラー)",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480496757",
+   "name": "ラベンダー/グレー、M",
+   "group": "クールネックバンド(バイカラー)",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480496702",
+   "name": "ホワイト/ネイビー、L",
+   "group": "クールネックバンド(バイカラー)",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480496719",
+   "name": "ラベンダー/グレー、L",
+   "group": "クールネックバンド(バイカラー)",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550668302573",
+   "name": "スクエア型",
+   "group": "クールネックバンド用ポーチ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550668302566",
+   "name": "ラウンド型",
+   "group": "クールネックバンド用ポーチ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 1000,
+   "excl_max": 1000,
+   "incl_min": 1100,
+   "incl_max": 1100,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 700,
+   "excl_max": 700,
+   "incl_min": 770,
+   "incl_max": 770,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

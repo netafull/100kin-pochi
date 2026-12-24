@@ -1,0 +1,23 @@
+{
+ "id": 20659,
+ "title": "FASHION GOODS",
+ "date": "2022-11-18T09:00:58",
+ "modified": "2022-11-16T14:37:03",
+ "link": "https://www.daiso-sangyo.co.jp/item/20659",
+ "has_detail": false,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 300,
+   "incl_min": 110,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

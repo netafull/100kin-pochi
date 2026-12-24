@@ -1,0 +1,118 @@
+{
+ "id": 44811,
+ "title": "Dr.STONE",
+ "date": "2025-12-24T18:00:51",
+ "modified": "2025-12-23T13:48:41",
+ "link": "https://www.daiso-sangyo.co.jp/item/44811",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4903320168602",
+   "name": "ダイカットステッカー",
+   "group": "Dr.STONE アイテム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320168619",
+   "name": "アクリルスタンド",
+   "group": "Dr.STONE アイテム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320168633",
+   "name": "アクリルキーホルダー",
+   "group": "Dr.STONE アイテム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320168626",
+   "name": "アクリルブロック",
+   "group": "Dr.STONE アイテム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320168640",
+   "name": "ビッグアクリルスタンド",
+   "group": "Dr.STONE アイテム",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320168657",
+   "name": "フェイスぬいぐるみキーホルダー",
+   "group": "Dr.STONE アイテム",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

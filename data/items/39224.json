@@ -1,0 +1,89 @@
+{
+ "id": 39224,
+ "title": "革風ディフューザー",
+ "date": "2025-05-11T12:00:56",
+ "modified": "2025-05-07T15:42:47",
+ "link": "https://www.daiso-sangyo.co.jp/item/39224",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480398952",
+   "name": "ジャスミン",
+   "group": "革風ディフューザー 100ml",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480398945",
+   "name": "フラワー",
+   "group": "革風ディフューザー 100ml",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480399317",
+   "name": "オーシャン",
+   "group": "革風ディフューザー 100ml",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480399300",
+   "name": "ピーチ",
+   "group": "革風ディフューザー 100ml",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480398969",
+   "name": "ピュアリネン",
+   "group": "革風ディフューザー 100ml",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

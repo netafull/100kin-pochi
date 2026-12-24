@@ -1,0 +1,63 @@
+{
+ "id": 41594,
+ "title": "毛糸(ジャギーニット)",
+ "date": "2025-08-16T12:00:32",
+ "modified": "2025-08-15T16:27:43",
+ "link": "https://www.daiso-sangyo.co.jp/item/41594",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480759265",
+   "name": "グレー",
+   "group": "毛糸(シャギーニット)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759272",
+   "name": "ホワイト",
+   "group": "毛糸(シャギーニット)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759289",
+   "name": "ピンクベージュ",
+   "group": "毛糸(シャギーニット)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,141 @@
+{
+ "id": 36939,
+ "title": "毛糸(ソフィーチェ、バルキーコットンミックス)",
+ "date": "2025-02-08T15:00:55",
+ "modified": "2025-02-06T16:31:56",
+ "link": "https://www.daiso-sangyo.co.jp/item/36939",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480658766",
+   "name": "ピンク",
+   "group": "毛糸(ソフィーチェ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480658773",
+   "name": "ネイビー",
+   "group": "毛糸(ソフィーチェ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480658780",
+   "name": "ホワイト",
+   "group": "毛糸(ソフィーチェ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480652269",
+   "name": "ホワイト",
+   "group": "毛糸(バルキーコットンミックス)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480652276",
+   "name": "オレンジ",
+   "group": "毛糸(バルキーコットンミックス)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480652283",
+   "name": "ベージュ",
+   "group": "毛糸(バルキーコットンミックス)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480652290",
+   "name": "ピンク",
+   "group": "毛糸(バルキーコットンミックス)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480652306",
+   "name": "ブルー",
+   "group": "毛糸(バルキーコットンミックス)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480652313",
+   "name": "イエロー",
+   "group": "毛糸(バルキーコットンミックス)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

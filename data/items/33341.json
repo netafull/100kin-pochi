@@ -1,0 +1,50 @@
+{
+ "id": 33341,
+ "title": "ダイカットボタン",
+ "date": "2024-10-08T18:00:22",
+ "modified": "2024-09-25T14:36:36",
+ "link": "https://www.daiso-sangyo.co.jp/item/33341",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480404134",
+   "name": "",
+   "group": "ダイカットボタン(8個、くま)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480404141",
+   "name": "",
+   "group": "ダイカットクリアボタン(8個、おはな)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

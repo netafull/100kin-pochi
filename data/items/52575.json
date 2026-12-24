@@ -1,0 +1,115 @@
+{
+ "id": 52575,
+ "title": "天使シリーズ",
+ "date": "2026-12-15T18:00:00",
+ "modified": "2026-12-11T10:44:59",
+ "link": "https://www.daiso-sangyo.co.jp/item/52575",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550746108967",
+   "name": "エンジェル、リボン",
+   "group": "キーホルダー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746108974",
+   "name": "エンジェル、ハート",
+   "group": "キーホルダー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746141933",
+   "name": "エンジェル&ハート",
+   "group": "キーホルダー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746141940",
+   "name": "エンジェル、スター",
+   "group": "キーホルダー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746141964",
+   "name": "ヘアクリップセット(エンジェル、ガーリー)",
+   "group": "ヘアクリップ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746141957",
+   "name": "エンジェル、リボン付)",
+   "group": "ヘアクリップ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746141995",
+   "name": "エンジェル&スター",
+   "group": "ヘアクリップ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

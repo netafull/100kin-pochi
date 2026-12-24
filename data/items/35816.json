@@ -1,0 +1,50 @@
+{
+ "id": 35816,
+ "title": "ウッドツリーキット、 ウッドリースキット",
+ "date": "2024-12-14T12:00:45",
+ "modified": "2024-12-11T14:59:38",
+ "link": "https://www.daiso-sangyo.co.jp/item/35816",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480521763",
+   "name": "",
+   "group": "ウッドツリーキット",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480521770",
+   "name": "",
+   "group": "ウッドリースキット",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,128 @@
+{
+ "id": 44995,
+ "title": "ディズニープリンセス_ギフトバッグ",
+ "date": "2026-01-06T18:00:33",
+ "modified": "2026-01-06T10:07:06",
+ "link": "https://www.daiso-sangyo.co.jp/item/44995",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480893105",
+   "name": "ペーパーバッグ",
+   "group": "ディズニープリンセス",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480893013",
+   "name": "シールバッグ、10枚",
+   "group": "ディズニープリンセス",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480894980",
+   "name": "ブック型ギフトボックス",
+   "group": "ディズニープリンセス",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480895017",
+   "name": "リボン付ギフトボックス",
+   "group": "ディズニープリンセス",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480892917",
+   "name": "底マチジップバッグ、4枚",
+   "group": "ディズニープリンセス",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480892986",
+   "name": "底マチクリアバッグ、6枚",
+   "group": "ディズニープリンセス",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480893075",
+   "name": "角底紙製ハンドルバッグ",
+   "group": "ディズニープリンセス",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480892931",
+   "name": "ギフトタグ、10枚、箔入",
+   "group": "ディズニープリンセス",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

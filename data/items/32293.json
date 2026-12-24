@@ -1,0 +1,63 @@
+{
+ "id": 32293,
+ "title": "スマートフォン 防水ケース",
+ "date": "2024-08-06T18:00:26",
+ "modified": "2024-07-31T09:45:03",
+ "link": "https://www.daiso-sangyo.co.jp/item/32293",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4560425562089",
+   "name": "",
+   "group": "黒",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 300,
+    "incl_min": 220,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4560425562072",
+   "name": "",
+   "group": "白",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 300,
+    "incl_min": 220,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4560425562096",
+   "name": "",
+   "group": "スマートフォン防水ケース大容量",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 300,
+    "incl_min": 220,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 300,
+   "incl_min": 220,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

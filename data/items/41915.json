@@ -1,0 +1,105 @@
+{
+ "id": 41915,
+ "title": "忘却バッテリー",
+ "date": "2025-09-01T18:00:05",
+ "modified": "2025-08-28T13:41:53",
+ "link": "https://www.daiso-sangyo.co.jp/item/41915",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582364534477",
+   "name": "ダイカットステッカー",
+   "group": "TVアニメ『忘却バッテリー』アイテム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364534439",
+   "name": "アクリルキーホルダー",
+   "group": "TVアニメ『忘却バッテリー』アイテム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364534446",
+   "name": "アクリルスタンド",
+   "group": "TVアニメ『忘却バッテリー』アイテム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364534453",
+   "name": "アクリルブロック",
+   "group": "TVアニメ『忘却バッテリー』アイテム",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364534460",
+   "name": "ぬいぐるみキーホルダー",
+   "group": "TVアニメ『忘却バッテリー』アイテム",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

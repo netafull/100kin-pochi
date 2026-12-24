@@ -1,0 +1,89 @@
+{
+ "id": 39136,
+ "title": "クリアケーブル",
+ "date": "2025-05-01T18:00:02",
+ "modified": "2025-04-30T14:01:04",
+ "link": "https://www.daiso-sangyo.co.jp/item/39136",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480580227",
+   "name": "クリア",
+   "group": "Type-C対応充電・転送ケーブル",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480626796",
+   "name": "クリアブラック",
+   "group": "Type-C対応充電・転送ケーブル",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480580203",
+   "name": "クリアパープル",
+   "group": "Type-C対応充電・転送ケーブル",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480580197",
+   "name": "クリアイエロー",
+   "group": "Type-C対応充電・転送ケーブル",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480580210",
+   "name": "クリアブルー",
+   "group": "Type-C対応充電・転送ケーブル",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

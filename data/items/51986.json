@@ -1,0 +1,50 @@
+{
+ "id": 51986,
+ "title": "キッチンパック",
+ "date": "2026-11-12T18:00:00",
+ "modified": "2026-11-13T13:49:09",
+ "link": "https://www.daiso-sangyo.co.jp/item/51986",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480949017",
+   "name": "70枚",
+   "group": "4つの取り出し口が付いたキッチンパック",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480949000",
+   "name": "90枚",
+   "group": "4つの取り出し口が付いたキッチンパック",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

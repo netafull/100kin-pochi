@@ -1,0 +1,115 @@
+{
+ "id": 50515,
+ "title": "推し活ステッカー",
+ "date": "2026-08-29T18:00:00",
+ "modified": "2026-08-31T13:53:39",
+ "link": "https://www.daiso-sangyo.co.jp/item/50515",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550746044180",
+   "name": "1",
+   "group": "推し活ステッカー オタクのきもちステッカー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746044197",
+   "name": "2",
+   "group": "推し活ステッカー オタクのきもちステッカー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746044203",
+   "name": "3",
+   "group": "推し活ステッカー オタクのきもちステッカー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746044210",
+   "name": "4",
+   "group": "推し活ステッカー オタクのきもちステッカー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746044159",
+   "name": "イエロー",
+   "group": "推し活ステッカー オタクのきもちステッカー ぷっくり推し文字ステッカー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746044173",
+   "name": "ブルー",
+   "group": "推し活ステッカー オタクのきもちステッカー ぷっくり推し文字ステッカー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746044166",
+   "name": "レッド",
+   "group": "推し活ステッカー オタクのきもちステッカー ぷっくり推し文字ステッカー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

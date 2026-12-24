@@ -1,0 +1,76 @@
+{
+ "id": 50502,
+ "title": "BRG ジェルネイル",
+ "date": "2026-08-27T18:00:00",
+ "modified": "2026-08-31T13:39:12",
+ "link": "https://www.daiso-sangyo.co.jp/item/50502",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480659022",
+   "name": "35ターコイズ",
+   "group": "BRG ジェルネイル",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480659046",
+   "name": "32スカイブルー",
+   "group": "BRG ジェルネイル",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480658995",
+   "name": "38イエローグリーン",
+   "group": "BRG ジェルネイル",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480659213",
+   "name": "18チョコ",
+   "group": "BRG ジェルネイル",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

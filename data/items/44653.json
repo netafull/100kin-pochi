@@ -1,0 +1,76 @@
+{
+ "id": 44653,
+ "title": "のびーるアイテープ",
+ "date": "2025-12-14T13:00:28",
+ "modified": "2025-12-16T08:58:33",
+ "link": "https://www.daiso-sangyo.co.jp/item/44653",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480227429",
+   "name": "絆創膏タイプ、レギュラー、106枚",
+   "group": "のびーるアイテープ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480227436",
+   "name": "絆創膏タイプ、スリム、144枚",
+   "group": "のびーるアイテープ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480227443",
+   "name": "両面テープタイプ、レギュラー、106枚",
+   "group": "のびーるアイテープ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480227450",
+   "name": "両面テープタイプ、スリム、130枚",
+   "group": "のびーるアイテープ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,31 @@
+{
+ "id": 15290,
+ "title": "寄書き・色紙",
+ "date": "2022-03-03T17:10:04",
+ "modified": "2022-03-03T17:10:04",
+ "link": "https://www.daiso-sangyo.co.jp/item/15290",
+ "has_detail": false,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,139 @@
+{
+ "id": 49195,
+ "title": "ペルソナ5ザ・ロイヤル",
+ "date": "2026-07-02T12:00:00",
+ "modified": "2026-07-01T14:27:49",
+ "link": "https://www.daiso-sangyo.co.jp/item/49195",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4903320200111",
+   "name": "アクリルスタンド",
+   "group": "ペルソナ5ザ・ロイヤル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320200128",
+   "name": "アクリルキーホルダー",
+   "group": "ペルソナ5ザ・ロイヤル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320200135",
+   "name": "ダイカットステッカー",
+   "group": "ペルソナ5ザ・ロイヤル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320200142",
+   "name": "コレクションカード",
+   "group": "ペルソナ5ザ・ロイヤル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320200159",
+   "name": "缶バッジ風ミラー",
+   "group": "ペルソナ5ザ・ロイヤル",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320200166",
+   "name": "アクリルブロック",
+   "group": "ペルソナ5ザ・ロイヤル",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320200173",
+   "name": "フェイスポーチ",
+   "group": "ペルソナ5ザ・ロイヤル",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,63 @@
+{
+ "id": 25913,
+ "title": "ブルーロックガム",
+ "date": "2023-09-25T12:00:47",
+ "modified": "2023-09-23T14:53:08",
+ "link": "https://www.daiso-sangyo.co.jp/item/25913",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582364524423",
+   "name": "",
+   "group": "フォトカードコレクションガム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364524430",
+   "name": "",
+   "group": "ダイカットクリアカードガム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364524447",
+   "name": "",
+   "group": "ダイカットクリアステッカーガム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

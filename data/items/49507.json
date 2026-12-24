@@ -1,0 +1,76 @@
+{
+ "id": 49507,
+ "title": "進撃の巨人",
+ "date": "2026-07-19T18:00:00",
+ "modified": "2026-07-16T11:59:06",
+ "link": "https://www.daiso-sangyo.co.jp/item/49507",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4580818490850",
+   "name": "ダイカットクリアステッカーガム 巨人コレクション",
+   "group": "進撃の巨人",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580818490867",
+   "name": "クリアブックマーカーガム",
+   "group": "進撃の巨人",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580818490843",
+   "name": "エレン+ミカサ+アルミンコレクション",
+   "group": "進撃の巨人 クリアフォトカードガム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580818490836",
+   "name": "リヴァイ+エルヴィン+ハンジコレクション",
+   "group": "進撃の巨人 クリアフォトカードガム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

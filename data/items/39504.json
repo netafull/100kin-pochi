@@ -1,0 +1,141 @@
+{
+ "id": 39504,
+ "title": "鈴丸ビーズ",
+ "date": "2025-05-22T12:00:40",
+ "modified": "2025-05-22T11:24:10",
+ "link": "https://www.daiso-sangyo.co.jp/item/39504",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480733470",
+   "name": "7個",
+   "group": "鈴丸ビーズ クリア",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480733487",
+   "name": "10個",
+   "group": "鈴丸ビーズ クリア",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480733494",
+   "name": "11個",
+   "group": "鈴丸ビーズ クリア",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480733418",
+   "name": "10個",
+   "group": "鈴丸ビーズ パール調",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480733425",
+   "name": "12個",
+   "group": "鈴丸ビーズ パール調",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480733432",
+   "name": "20個",
+   "group": "鈴丸ビーズ パール調",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480733449",
+   "name": "5個",
+   "group": "鈴丸ビーズ クリアオーロラ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480733456",
+   "name": "8個",
+   "group": "鈴丸ビーズ クリアオーロラ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480733463",
+   "name": "9個",
+   "group": "鈴丸ビーズ クリアオーロラ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

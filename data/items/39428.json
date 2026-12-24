@@ -1,0 +1,37 @@
+{
+ "id": 39428,
+ "title": "アルミソフトクーラーバッグ",
+ "date": "2025-05-20T18:00:31",
+ "modified": "2025-05-20T08:56:43",
+ "link": "https://www.daiso-sangyo.co.jp/item/39428",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480576589",
+   "name": "アルミソフトクーラーバッグ",
+   "group": "",
+   "price": {
+    "excl_min": 1000,
+    "excl_max": 1000,
+    "incl_min": 1100,
+    "incl_max": 1100,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 1000,
+   "excl_max": 1000,
+   "incl_min": 1100,
+   "incl_max": 1100,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

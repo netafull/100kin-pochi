@@ -1,0 +1,89 @@
+{
+ "id": 30671,
+ "title": "学習帳",
+ "date": "2024-06-07T18:44:48",
+ "modified": "2024-06-04T18:46:52",
+ "link": "https://www.daiso-sangyo.co.jp/item/30671",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480420578",
+   "name": "",
+   "group": "かんじれんしゅう84字",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480420547",
+   "name": "",
+   "group": "じゆうちょう白無地",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480420561",
+   "name": "",
+   "group": "自主学習方眼5mm",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480420554",
+   "name": "",
+   "group": "さんすう17マス",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480420530",
+   "name": "",
+   "group": "連絡帳14行",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

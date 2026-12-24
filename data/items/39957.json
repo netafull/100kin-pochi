@@ -1,0 +1,37 @@
+{
+ "id": 39957,
+ "title": "犬猫用 虫よけクリップ ハーブ",
+ "date": "2025-06-15T12:00:46",
+ "modified": "2025-06-11T10:42:00",
+ "link": "https://www.daiso-sangyo.co.jp/item/39957",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4994527975308",
+   "name": "犬猫用 虫よけクリップ ハーブ",
+   "group": "",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

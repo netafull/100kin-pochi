@@ -1,0 +1,102 @@
+{
+ "id": 42649,
+ "title": "シール(ぬいデコ)",
+ "date": "2025-09-24T15:00:56",
+ "modified": "2025-09-24T10:40:39",
+ "link": "https://www.daiso-sangyo.co.jp/item/42649",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480830551",
+   "name": "ピンク",
+   "group": "ぬいデコシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480830568",
+   "name": "ブルー",
+   "group": "ぬいデコシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480830575",
+   "name": "イエロー",
+   "group": "ぬいデコシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480830582",
+   "name": "グリーン",
+   "group": "ぬいデコシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480830599",
+   "name": "ブラック",
+   "group": "ぬいデコシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480830605",
+   "name": "ベージュ",
+   "group": "ぬいデコシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

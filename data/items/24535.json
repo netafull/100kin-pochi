@@ -1,0 +1,37 @@
+{
+ "id": 24535,
+ "title": "くす玉キット",
+ "date": "2023-07-05T12:00:58",
+ "modified": "2023-06-30T17:45:07",
+ "link": "https://www.daiso-sangyo.co.jp/item/24535",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480247472",
+   "name": "",
+   "group": "くす玉キット",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

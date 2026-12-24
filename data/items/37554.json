@@ -1,0 +1,63 @@
+{
+ "id": 37554,
+ "title": "「葬送のフリーレン」アイテム",
+ "date": "2025-03-03T20:00:37",
+ "modified": "2025-02-27T14:59:46",
+ "link": "https://www.daiso-sangyo.co.jp/item/37554",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582138608939",
+   "name": "クリアフォトカードガム",
+   "group": "葬送のフリーレン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138608946",
+   "name": "スクエアコースターガム",
+   "group": "葬送のフリーレン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138608953",
+   "name": "クリアブックマーカーガム",
+   "group": "葬送のフリーレン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

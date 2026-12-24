@@ -1,0 +1,63 @@
+{
+ "id": 49258,
+ "title": "名探偵コナン_ロックフェス",
+ "date": "2026-07-06T00:00:00",
+ "modified": "2026-07-06T15:17:18",
+ "link": "https://www.daiso-sangyo.co.jp/item/49258",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4580818490539",
+   "name": "クリアフォトカードガム",
+   "group": "名探偵コナン ロックフェス!",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580818490546",
+   "name": "スクエアコースターガム",
+   "group": "名探偵コナン ロックフェス!",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580818490362",
+   "name": "プリズムステッカーガム チケットスタイル",
+   "group": "名探偵コナン ロックフェス!",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

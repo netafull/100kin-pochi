@@ -1,0 +1,37 @@
+{
+ "id": 45349,
+ "title": "光るスクエアタップ",
+ "date": "2026-01-22T18:00:42",
+ "modified": "2026-01-22T10:06:47",
+ "link": "https://www.daiso-sangyo.co.jp/item/45349",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4971275017672",
+   "name": "ナイトライト付2個口スクエアタップ",
+   "group": "",
+   "price": {
+    "excl_min": 1000,
+    "excl_max": 1000,
+    "incl_min": 1100,
+    "incl_max": 1100,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 1000,
+   "excl_max": 1000,
+   "incl_min": 1100,
+   "incl_max": 1100,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

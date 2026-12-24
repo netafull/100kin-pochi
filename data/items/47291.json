@@ -1,0 +1,50 @@
+{
+ "id": 47291,
+ "title": "ウェーブケース",
+ "date": "2026-03-27T18:00:20",
+ "modified": "2026-03-27T11:01:09",
+ "link": "https://www.daiso-sangyo.co.jp/item/47291",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480762487",
+   "name": "カラフル",
+   "group": "ウェ-ブケ-ス(アイフォ-ン用、16)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480762470",
+   "name": "モノクロ",
+   "group": "ウェ-ブケ-ス(アイフォ-ン用、16)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

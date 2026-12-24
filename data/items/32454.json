@@ -1,0 +1,76 @@
+{
+ "id": 32454,
+ "title": "「ペルソナ3リロード」 アイテム",
+ "date": "2024-08-14T18:00:45",
+ "modified": "2024-08-08T14:33:37",
+ "link": "https://www.daiso-sangyo.co.jp/item/32454",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582364528742",
+   "name": "",
+   "group": "コレクションカード P/E P3R",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364528759",
+   "name": "",
+   "group": "ダイカットステッカー P/E P3R",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364528773",
+   "name": "",
+   "group": "アクリルキーホルダー P/E P3R",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364528780",
+   "name": "",
+   "group": "アクリルスタンド P/E P3R",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

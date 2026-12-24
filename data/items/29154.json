@@ -1,0 +1,23 @@
+{
+ "id": 29154,
+ "title": "トラベル2024",
+ "date": "2024-04-12T09:00:47",
+ "modified": "2024-04-10T10:52:43",
+ "link": "https://www.daiso-sangyo.co.jp/item/29154",
+ "has_detail": false,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 500,
+   "incl_min": 110,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

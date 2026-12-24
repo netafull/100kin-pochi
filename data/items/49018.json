@@ -1,0 +1,141 @@
+{
+ "id": 49018,
+ "title": "マグネットシリーズ",
+ "date": "2026-06-23T18:00:00",
+ "modified": "2026-06-25T11:11:27",
+ "link": "https://www.daiso-sangyo.co.jp/item/49018",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480588322",
+   "name": "速乾スポンジタイプ",
+   "group": "マグネット付き浴室ブラシシリーズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480588315",
+   "name": "アクリルビーズ不織布タイプ",
+   "group": "マグネット付き浴室ブラシシリーズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480588292",
+   "name": "お掃除ブラシ(ピンセット付)",
+   "group": "マグネット付き浴室ブラシシリーズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480588346",
+   "name": "お掃除ブラシ(ハード、2本)",
+   "group": "マグネット付き浴室ブラシシリーズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480588360",
+   "name": "隅々ブラシ(取り換え式)",
+   "group": "マグネット付き浴室ブラシシリーズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480588339",
+   "name": "不織布クリーナー(取り換え式)",
+   "group": "マグネット付き浴室ブラシシリーズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480588353",
+   "name": "パッキンクリーナー(取り換え式)",
+   "group": "マグネット付き浴室ブラシシリーズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480588377",
+   "name": "スクレーパー",
+   "group": "マグネット付き浴室ブラシシリーズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480588308",
+   "name": "スクエアブラシ(ソフトタイプ)",
+   "group": "マグネット付き浴室ブラシシリーズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,115 @@
+{
+ "id": 24079,
+ "title": "割れカシューナッツ",
+ "date": "2023-06-07T12:00:22",
+ "modified": "2023-06-06T15:38:26",
+ "link": "https://www.daiso-sangyo.co.jp/item/24079",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4573506810139",
+   "name": "",
+   "group": "ピースリバー 割れカシューナッツ 黒トリュフ味 40g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4573506810122",
+   "name": "",
+   "group": "ピースリバー 割れカシューナッツ ベトナムコーヒー味 40g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4573506810108",
+   "name": "",
+   "group": "ピースリバー 割れカシューナッツ スパイシーチリ味 40g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4573506810115",
+   "name": "",
+   "group": "ピースリバー 割れカシューナッツ 麻辣味 40g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4573506810092",
+   "name": "",
+   "group": "ピースリバー 割れカシューナッツ 燻製味 40g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4573506810054",
+   "name": "",
+   "group": "ピースリバー 割れカシューナッツ うましお味 50g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4573506810061",
+   "name": "",
+   "group": "ピースリバー 素焼き割れカシューナッツ 50g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,115 @@
+{
+ "id": 31768,
+ "title": "スッパイマン",
+ "date": "2024-07-08T18:00:24",
+ "modified": "2024-07-05T10:39:59",
+ "link": "https://www.daiso-sangyo.co.jp/item/31768",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4560294969224",
+   "name": "",
+   "group": "スッパイマンつまめる梅肉",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4901661101050",
+   "name": "",
+   "group": "スッパイマン つまめる梅肉ストロング",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903850002872",
+   "name": "",
+   "group": "スッパイマン梅味 都こんぶ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4946763093858",
+   "name": "",
+   "group": "超スッパイマン塩トマト",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4946763093032",
+   "name": "",
+   "group": "スッパイマン味塩トマト",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4560294969262",
+   "name": "",
+   "group": "スッパイマンつまめるはちみつ梅肉",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4946763093865",
+   "name": "",
+   "group": "サバチ スッパイマン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

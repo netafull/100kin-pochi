@@ -1,0 +1,63 @@
+{
+ "id": 31852,
+ "title": "サンリオボディーシート",
+ "date": "2024-07-11T12:00:18",
+ "modified": "2024-07-10T09:32:50",
+ "link": "https://www.daiso-sangyo.co.jp/item/31852",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582364527264",
+   "name": "",
+   "group": "ボディシートMX レモンピールの香り20枚 おともだち",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364527271",
+   "name": "",
+   "group": "ボディシートポムポムプリン ミモザの香り20枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364527257",
+   "name": "",
+   "group": "ボディシートMX クリアサボンの香り20枚 ネオン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

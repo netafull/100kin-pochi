@@ -1,0 +1,84 @@
+{
+ "id": 39399,
+ "title": "アイスバー",
+ "date": "2025-05-17T18:00:27",
+ "modified": "2025-05-19T12:29:39",
+ "link": "https://www.daiso-sangyo.co.jp/item/39399",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4903333266920",
+   "name": "ロッテ スイカバーの素 160ml",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903333262502",
+   "name": "ロッテ メロンバーの素 160ml",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903333230327",
+   "name": "ロッテ ソーダバーの素 160ml",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4549131543551",
+   "name": "アイスポップメーカー(6個組)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

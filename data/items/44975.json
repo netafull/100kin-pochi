@@ -1,0 +1,76 @@
+{
+ "id": 44975,
+ "title": "完全ワイヤレスイヤホン",
+ "date": "2026-01-03T12:00:24",
+ "modified": "2026-01-06T09:50:47",
+ "link": "https://www.daiso-sangyo.co.jp/item/44975",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480907659",
+   "name": "スモーキーピンク",
+   "group": "完全ワイヤレスイヤホン(TWS007)",
+   "price": {
+    "excl_min": 1000,
+    "excl_max": 1000,
+    "incl_min": 1100,
+    "incl_max": 1100,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480907666",
+   "name": "ホワイト",
+   "group": "完全ワイヤレスイヤホン(TWS007)",
+   "price": {
+    "excl_min": 1000,
+    "excl_max": 1000,
+    "incl_min": 1100,
+    "incl_max": 1100,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480907680",
+   "name": "スモーキーブルー",
+   "group": "完全ワイヤレスイヤホン(TWS007)",
+   "price": {
+    "excl_min": 1000,
+    "excl_max": 1000,
+    "incl_min": 1100,
+    "incl_max": 1100,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480907857",
+   "name": "トープ",
+   "group": "完全ワイヤレスイヤホン(TWS007)",
+   "price": {
+    "excl_min": 1000,
+    "excl_max": 1000,
+    "incl_min": 1100,
+    "incl_max": 1100,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 1000,
+   "excl_max": 1000,
+   "incl_min": 1100,
+   "incl_max": 1100,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

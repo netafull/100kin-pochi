@@ -1,0 +1,76 @@
+{
+ "id": 43111,
+ "title": "クリスマスアクスタ",
+ "date": "2025-10-14T12:00:59",
+ "modified": "2025-10-14T11:15:35",
+ "link": "https://www.daiso-sangyo.co.jp/item/43111",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480815466",
+   "name": "ディズニープリンセス",
+   "group": "ブラインドアクリルスタンド",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480815459",
+   "name": "トイ・ストーリー",
+   "group": "ブラインドアクリルスタンド",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480815442",
+   "name": "マルチキャラクター",
+   "group": "ブラインドアクリルスタンド",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480815473",
+   "name": "ミッキー&フレンズ",
+   "group": "ブラインドアクリルスタンド",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

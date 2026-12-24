@@ -1,0 +1,89 @@
+{
+ "id": 38679,
+ "title": "自転車キーホルダー",
+ "date": "2025-04-16T18:00:54",
+ "modified": "2025-04-15T16:51:56",
+ "link": "https://www.daiso-sangyo.co.jp/item/38679",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480564333",
+   "name": "くま、うさぎ",
+   "group": "自転車キーホルダー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480564340",
+   "name": "サメ、きょうりゅう",
+   "group": "自転車キーホルダー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480564319",
+   "name": "オーロラカラー",
+   "group": "自転車キーホルダー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480682969",
+   "name": "反射タイプ、ベーシックカラー",
+   "group": "自転車キーホルダー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480679655",
+   "name": "モノトーン",
+   "group": "自転車キーホルダー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

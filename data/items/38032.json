@@ -1,0 +1,63 @@
+{
+ "id": 38032,
+ "title": "ハッピーフェイス",
+ "date": "2025-03-20T12:00:23",
+ "modified": "2025-03-18T13:54:40",
+ "link": "https://www.daiso-sangyo.co.jp/item/38032",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480688299",
+   "name": "ベーシック",
+   "group": "ハッピーフェイス",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480688305",
+   "name": "モンスター",
+   "group": "ハッピーフェイス",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480717753",
+   "name": "アニマル",
+   "group": "ハッピーフェイス",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

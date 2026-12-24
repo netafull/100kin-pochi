@@ -1,0 +1,58 @@
+{
+ "id": 41440,
+ "title": "インテリアアイアンボード",
+ "date": "2025-08-09T18:00:45",
+ "modified": "2025-08-12T11:01:51",
+ "link": "https://www.daiso-sangyo.co.jp/item/41440",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480706689",
+   "name": "正方形",
+   "group": "インテリアアイアンボード",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480706290",
+   "name": "長方形",
+   "group": "インテリアアイアンボード",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

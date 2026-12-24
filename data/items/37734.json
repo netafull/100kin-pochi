@@ -1,0 +1,50 @@
+{
+ "id": 37734,
+ "title": "仕切りトートバッグ",
+ "date": "2025-03-10T12:00:27",
+ "modified": "2025-03-06T13:45:43",
+ "link": "https://www.daiso-sangyo.co.jp/item/37734",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480555744",
+   "name": "グレー",
+   "group": "仕切りトートバッグ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480555768",
+   "name": "ナチュラル、ホワイト",
+   "group": "仕切りトートバッグ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

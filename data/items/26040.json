@@ -1,0 +1,76 @@
+{
+ "id": 26040,
+ "title": "スポンジシール",
+ "date": "2023-09-28T12:00:00",
+ "modified": "2023-09-28T11:37:16",
+ "link": "https://www.daiso-sangyo.co.jp/item/26040",
+ "has_detail": false,
+ "products": [
+  {
+   "jan": "4550480340876",
+   "name": "",
+   "group": "スター、モノトーン・パステル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480340883",
+   "name": "",
+   "group": "スター、ウォームカラー・コールドカラー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480340890",
+   "name": "",
+   "group": "ハート、モノトーン・パステル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480340906",
+   "name": "",
+   "group": "ハート、ウォームカラー・コールドカラー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

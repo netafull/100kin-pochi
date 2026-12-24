@@ -1,0 +1,71 @@
+{
+ "id": 42345,
+ "title": "エコファーポーチ・バッグ",
+ "date": "2025-09-17T12:00:44",
+ "modified": "2025-09-17T09:19:21",
+ "link": "https://www.daiso-sangyo.co.jp/item/42345",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480834450",
+   "name": "マチ付ポーチ",
+   "group": "エコファーシリーズ",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480834436",
+   "name": "スクエアトートバッグ",
+   "group": "エコファーシリーズ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480834443",
+   "name": "舟型トートバッグ",
+   "group": "エコファーシリーズ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

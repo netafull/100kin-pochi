@@ -1,0 +1,102 @@
+{
+ "id": 49743,
+ "title": "グラデーションウール",
+ "date": "2026-07-26T18:00:00",
+ "modified": "2026-07-27T12:02:32",
+ "link": "https://www.daiso-sangyo.co.jp/item/49743",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480383651",
+   "name": "G8、スプリングビオラ",
+   "group": "グラデーションウール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480383613",
+   "name": "G16、プリズム",
+   "group": "グラデーションウール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480383590",
+   "name": "G24、ハーベスト",
+   "group": "グラデーションウール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480383569",
+   "name": "G25、レッドミックス",
+   "group": "グラデーションウール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759098",
+   "name": "G30、ウォーターリリー",
+   "group": "グラデーションウール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759111",
+   "name": "G31、オーロラ",
+   "group": "グラデーションウール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

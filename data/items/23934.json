@@ -1,0 +1,102 @@
+{
+ "id": 23934,
+ "title": "アイデイトボディヘアミスト",
+ "date": "2023-05-31T18:00:49",
+ "modified": "2023-05-24T15:30:12",
+ "link": "https://www.daiso-sangyo.co.jp/item/23934",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4974012061129",
+   "name": "",
+   "group": "アイデイト ボディ&ヘアミスト01",
+   "price": {
+    "excl_min": 150,
+    "excl_max": 150,
+    "incl_min": 165,
+    "incl_max": 165,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4974012061136",
+   "name": "",
+   "group": "アイデイト ボディ&ヘアミスト02",
+   "price": {
+    "excl_min": 150,
+    "excl_max": 150,
+    "incl_min": 165,
+    "incl_max": 165,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4974012061143",
+   "name": "",
+   "group": "アイデイト ボディ&ヘアミスト03",
+   "price": {
+    "excl_min": 150,
+    "excl_max": 150,
+    "incl_min": 165,
+    "incl_max": 165,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4974012061150",
+   "name": "",
+   "group": "アイデイト ボディ&ヘアミスト04",
+   "price": {
+    "excl_min": 150,
+    "excl_max": 150,
+    "incl_min": 165,
+    "incl_max": 165,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4974012061167",
+   "name": "",
+   "group": "アイデイト ボディ&ヘアミスト05",
+   "price": {
+    "excl_min": 150,
+    "excl_max": 150,
+    "incl_min": 165,
+    "incl_max": 165,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4974012061174",
+   "name": "",
+   "group": "アイデイト ボディ&ヘアミスト06",
+   "price": {
+    "excl_min": 150,
+    "excl_max": 150,
+    "incl_min": 165,
+    "incl_max": 165,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 150,
+   "excl_max": 150,
+   "incl_min": 165,
+   "incl_max": 165,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

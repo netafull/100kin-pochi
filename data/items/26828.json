@@ -1,0 +1,23 @@
+{
+ "id": 26828,
+ "title": "クリスマスアイテム",
+ "date": "2023-11-10T09:00:21",
+ "modified": "2023-11-09T10:18:19",
+ "link": "https://www.daiso-sangyo.co.jp/item/26828",
+ "has_detail": false,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 1000,
+   "incl_min": 110,
+   "incl_max": 1100,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

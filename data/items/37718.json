@@ -1,0 +1,89 @@
+{
+ "id": 37718,
+ "title": "ジャポニカ昆虫イラスト 5mm方眼",
+ "date": "2025-03-07T12:00:20",
+ "modified": "2025-03-06T13:36:42",
+ "link": "https://www.daiso-sangyo.co.jp/item/37718",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4901772000518",
+   "name": "トンボ&バッタ 青",
+   "group": "ジャポニカ 昆虫イラスト 5mm方眼",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4901772000549",
+   "name": "チョウ&ハチ 黄",
+   "group": "ジャポニカ 昆虫イラスト 5mm方眼",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4901772000525",
+   "name": "カミキリ&カマキリ 紺",
+   "group": "ジャポニカ 昆虫イラスト 5mm方眼",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4901772000532",
+   "name": "テントウ&コガネ 緑",
+   "group": "ジャポニカ 昆虫イラスト 5mm方眼",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4901772000556",
+   "name": "カブト&クワガタ 赤",
+   "group": "ジャポニカ 昆虫イラスト 5mm方眼",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

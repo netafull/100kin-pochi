@@ -1,0 +1,50 @@
+{
+ "id": 44736,
+ "title": "吸水マット",
+ "date": "2025-12-20T12:00:34",
+ "modified": "2025-12-18T16:38:24",
+ "link": "https://www.daiso-sangyo.co.jp/item/44736",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480707006",
+   "name": "3枚",
+   "group": "吸水クロス 落ち落ちV",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480706993",
+   "name": "大判",
+   "group": "吸水クロス 落ち落ちV",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

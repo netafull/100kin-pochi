@@ -1,0 +1,50 @@
+{
+ "id": 46910,
+ "title": "ネットシニヨン",
+ "date": "2026-03-11T12:00:13",
+ "modified": "2026-03-11T13:24:47",
+ "link": "https://www.daiso-sangyo.co.jp/item/46910",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550746003415",
+   "name": "フリル付",
+   "group": "ネットシニヨン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746003422",
+   "name": "レース柄",
+   "group": "ネットシニヨン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

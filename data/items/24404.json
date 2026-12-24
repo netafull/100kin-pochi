@@ -1,0 +1,58 @@
+{
+ "id": 24404,
+ "title": "3in1ケーブル",
+ "date": "2023-06-26T12:00:07",
+ "modified": "2023-06-22T14:12:09",
+ "link": "https://www.daiso-sangyo.co.jp/item/24404",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4560348444684",
+   "name": "",
+   "group": "3in1ケーブル",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4560348444677",
+   "name": "",
+   "group": "3in1リール式ケーブル",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

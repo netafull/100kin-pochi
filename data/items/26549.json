@@ -1,0 +1,78 @@
+{
+ "id": 26549,
+ "title": "ウィンター ジェルネイルシール",
+ "date": "2023-10-28T12:00:03",
+ "modified": "2023-10-26T17:28:39",
+ "link": "https://www.daiso-sangyo.co.jp/item/26549",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480380216",
+   "name": "",
+   "group": "ツイード柄",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480380209",
+   "name": "",
+   "group": "ニット柄",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480380186",
+   "name": "",
+   "group": "ピンク",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480680193",
+   "name": "",
+   "group": "ブラウンニュアンス",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [
+  "4550480680193"
+ ],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

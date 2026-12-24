@@ -1,0 +1,76 @@
+{
+ "id": 36360,
+ "title": "オーバルネイルシール(紗々)",
+ "date": "2025-01-19T12:00:10",
+ "modified": "2025-01-16T15:00:48",
+ "link": "https://www.daiso-sangyo.co.jp/item/36360",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480678610",
+   "name": "A",
+   "group": "オーバルネイルシール(紗々)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480678634",
+   "name": "B",
+   "group": "オーバルネイルシール(紗々)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480678641",
+   "name": "C",
+   "group": "オーバルネイルシール(紗々)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480678627",
+   "name": "D",
+   "group": "オーバルネイルシール(紗々)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,76 @@
+{
+ "id": 52069,
+ "title": "コード収納アイテム",
+ "date": "2026-11-17T18:00:00",
+ "modified": "2026-11-18T10:26:27",
+ "link": "https://www.daiso-sangyo.co.jp/item/52069",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480403120",
+   "name": "ベルト付コードフック(粘着、3個)",
+   "group": "コード収納アイテム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480403151",
+   "name": "コンセントキャップ(ケーブルタグ付、6個)",
+   "group": "コード収納アイテム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480556642",
+   "name": "回転タイプ、1セット",
+   "group": "コード収納アイテム コードホルダー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480556635",
+   "name": "曲面タイプ、2個",
+   "group": "コード収納アイテム コードホルダー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

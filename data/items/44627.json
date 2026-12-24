@@ -1,0 +1,89 @@
+{
+ "id": 44627,
+ "title": "ダイカットバンスクリップ",
+ "date": "2025-12-13T12:00:31",
+ "modified": "2025-12-12T13:20:07",
+ "link": "https://www.daiso-sangyo.co.jp/item/44627",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4968988702377",
+   "name": "犬",
+   "group": "ダイカットバンスクリップ",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4968988702384",
+   "name": "ネコ",
+   "group": "ダイカットバンスクリップ",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4968988702391",
+   "name": "花",
+   "group": "ダイカットバンスクリップ",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4968988702407",
+   "name": "パン",
+   "group": "ダイカットバンスクリップ",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4968988702414",
+   "name": "森の動物",
+   "group": "ダイカットバンスクリップ",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

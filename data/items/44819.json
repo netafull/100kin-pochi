@@ -1,0 +1,63 @@
+{
+ "id": 44819,
+ "title": "色紙",
+ "date": "2025-12-27T18:00:38",
+ "modified": "2025-12-23T13:56:37",
+ "link": "https://www.daiso-sangyo.co.jp/item/44819",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480668475",
+   "name": "フラワー",
+   "group": "寄せ書きカード",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480668482",
+   "name": "バルーン",
+   "group": "寄せ書きカード",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480668468",
+   "name": "三つ折り色紙(フラワー)",
+   "group": "寄せ書きカード",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

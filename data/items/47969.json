@@ -1,0 +1,89 @@
+{
+ "id": 47969,
+ "title": "バスブラシシリーズ",
+ "date": "2026-05-01T18:00:35",
+ "modified": "2026-05-01T10:17:30",
+ "link": "https://www.daiso-sangyo.co.jp/item/47969",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480761428",
+   "name": "ミドル浴室クリーナー(フック付)",
+   "group": "バスシリーズ",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480761435",
+   "name": "ミドルポリバススポンジ(フック付)",
+   "group": "バスシリーズ",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480761442",
+   "name": "泡立ち素材の浴槽ブラシ(ショートタイプ)",
+   "group": "バスシリーズ",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480761459",
+   "name": "浴槽クリーナー(ラテックススポンジタイプ)",
+   "group": "バスシリーズ カーブフィットミドル",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480761466",
+   "name": "浴室ブラシ(フック付)",
+   "group": "バスシリーズ カーブフィットミドル",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

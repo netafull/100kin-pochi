@@ -1,0 +1,89 @@
+{
+ "id": 25828,
+ "title": "秋冬毛糸",
+ "date": "2023-09-19T18:36:57",
+ "modified": "2023-09-21T18:39:47",
+ "link": "https://www.daiso-sangyo.co.jp/item/25828",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480367231",
+   "name": "",
+   "group": "フランス冬の休日",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480367224",
+   "name": "",
+   "group": "アムステルダムの運河",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480367217",
+   "name": "",
+   "group": "モロッコの小路",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480367200",
+   "name": "",
+   "group": "雨上がりのコロンビア",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480367194",
+   "name": "",
+   "group": "カッパドキアの気球",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,63 @@
+{
+ "id": 45463,
+ "title": "フリースペースノート",
+ "date": "2026-01-24T12:00:09",
+ "modified": "2026-01-23T15:55:40",
+ "link": "https://www.daiso-sangyo.co.jp/item/45463",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480570693",
+   "name": "グリーン",
+   "group": "フリースペースノート(A5変形、5mmドット方眼+7mm罫、32ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480570709",
+   "name": "ピンク",
+   "group": "フリースペースノート(A5変形、5mmドット方眼+7mm罫、32ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480570686",
+   "name": "ブルー",
+   "group": "フリースペースノート(A5変形、5mmドット方眼+7mm罫、32ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

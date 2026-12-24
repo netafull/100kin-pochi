@@ -1,0 +1,63 @@
+{
+ "id": 47284,
+ "title": "ゴキジェット×進撃の巨人",
+ "date": "2026-03-27T15:00:38",
+ "modified": "2026-03-27T09:54:15",
+ "link": "https://www.daiso-sangyo.co.jp/item/47284",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4901080340214",
+   "name": "エレン",
+   "group": "ゴキジェットプロ 進撃デザイン 200mL",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4901080340016",
+   "name": "リヴァイ",
+   "group": "ゴキジェットプロ 進撃デザイン 200mL",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4901080340115",
+   "name": "ミカサ",
+   "group": "ゴキジェットプロ 進撃デザイン 200mL",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

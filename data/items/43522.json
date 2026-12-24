@@ -1,0 +1,63 @@
+{
+ "id": 43522,
+ "title": "京プリントちりめん",
+ "date": "2025-10-26T18:00:51",
+ "modified": "2025-10-24T09:53:30",
+ "link": "https://www.daiso-sangyo.co.jp/item/43522",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582708290014",
+   "name": "さくら",
+   "group": "京プリントちりめん",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582708290007",
+   "name": "祝い市松",
+   "group": "京プリントちりめん",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582708290021",
+   "name": "富士桜",
+   "group": "京プリントちりめん",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

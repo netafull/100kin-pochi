@@ -1,0 +1,76 @@
+{
+ "id": 32880,
+ "title": "パンプキンスワッグ・ パンプキンブーケ (ナチュラル)",
+ "date": "2024-09-11T18:00:55",
+ "modified": "2024-09-04T15:42:49",
+ "link": "https://www.daiso-sangyo.co.jp/item/32880",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480505541",
+   "name": "",
+   "group": "パンプキンスワッグ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480505626",
+   "name": "",
+   "group": "パンプキンスワッグ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480505558",
+   "name": "",
+   "group": "パンプキンブーケ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480505572",
+   "name": "",
+   "group": "パンプキンブーケ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

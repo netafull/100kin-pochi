@@ -1,0 +1,23 @@
+{
+ "id": 46775,
+ "title": "働く車",
+ "date": "2026-03-04T12:00:31",
+ "modified": "2026-03-03T09:37:42",
+ "link": "https://www.daiso-sangyo.co.jp/item/46775",
+ "has_detail": true,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 1000,
+   "excl_max": 1000,
+   "incl_min": 1100,
+   "incl_max": 1100,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

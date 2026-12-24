@@ -1,0 +1,63 @@
+{
+ "id": 44712,
+ "title": "鬼滅の刃",
+ "date": "2025-12-18T12:00:00",
+ "modified": "2025-12-18T10:37:42",
+ "link": "https://www.daiso-sangyo.co.jp/item/44712",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4580818490010",
+   "name": "ダイカットクリアステッカーガム",
+   "group": "鬼滅の刃",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580818490027",
+   "name": "ミニクリアファイルガム",
+   "group": "鬼滅の刃",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580818490034",
+   "name": "ポストカードガム",
+   "group": "鬼滅の刃",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

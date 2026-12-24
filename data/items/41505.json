@@ -1,0 +1,97 @@
+{
+ "id": 41505,
+ "title": "夏プールポーチ",
+ "date": "2025-08-13T18:00:35",
+ "modified": "2025-08-12T11:11:24",
+ "link": "https://www.daiso-sangyo.co.jp/item/41505",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480575582",
+   "name": "(A、カラビナ付",
+   "group": "クリアカラーポーチ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480575599",
+   "name": "(B、カラビナ付)",
+   "group": "クリアカラーポーチ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480564357",
+   "name": "(単色カラー)",
+   "group": "スプリングキーホルダー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480564371",
+   "name": "(クリアカラー、ワイヤー入)",
+   "group": "スプリングキーホルダー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480584386",
+   "name": "(ミニポーチ付)",
+   "group": "カラビナクリアポーチ",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

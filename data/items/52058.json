@@ -1,0 +1,89 @@
+{
+ "id": 52058,
+ "title": "お椀で食べるカップヌードル",
+ "date": "2026-11-18T12:00:00",
+ "modified": "2026-11-18T10:16:25",
+ "link": "https://www.daiso-sangyo.co.jp/item/52058",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4902105119341",
+   "name": "麺 28g",
+   "group": "日清 お椀で食べるカップヌードル Pick Mie",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": "2個"
+   }
+  },
+  {
+   "jan": "4902105066522",
+   "name": "牛骨コムタン味 5g",
+   "group": "日清 お椀で食べるカップヌードル Pick Mie",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": "2個"
+   }
+  },
+  {
+   "jan": "4902105066492",
+   "name": "辛麺 7g",
+   "group": "日清 お椀で食べるカップヌードル Pick Mie",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": "2個"
+   }
+  },
+  {
+   "jan": "4902105066485",
+   "name": "シーフード 6g",
+   "group": "日清 お椀で食べるカップヌードル Pick Mie",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": "2個"
+   }
+  },
+  {
+   "jan": "4902105066478",
+   "name": "オリジナル 4g",
+   "group": "日清 お椀で食べるカップヌードル Pick Mie",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": "2個"
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": "2個"
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

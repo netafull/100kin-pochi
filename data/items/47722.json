@@ -1,0 +1,23 @@
+{
+ "id": 47722,
+ "title": "ちいかわ",
+ "date": "2026-04-14T12:00:03",
+ "modified": "2026-04-14T11:55:28",
+ "link": "https://www.daiso-sangyo.co.jp/item/47722",
+ "has_detail": true,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 200,
+   "incl_min": 110,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

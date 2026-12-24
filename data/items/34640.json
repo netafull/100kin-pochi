@@ -1,0 +1,102 @@
+{
+ "id": 34640,
+ "title": "フラワーブーケ アイテム",
+ "date": "2024-11-08T12:00:51",
+ "modified": "2024-11-06T14:33:01",
+ "link": "https://www.daiso-sangyo.co.jp/item/34640",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480524283",
+   "name": "",
+   "group": "ポインセチアラナンキュラスブーケ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480524276",
+   "name": "",
+   "group": "ポインセチアパンパスブーケ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480524290",
+   "name": "",
+   "group": "ポインセチアパインブーケ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480524245",
+   "name": "",
+   "group": "アネモネブーケ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480524269",
+   "name": "",
+   "group": "パインブーケ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480524252",
+   "name": "",
+   "group": "ハンギングポインセチア",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

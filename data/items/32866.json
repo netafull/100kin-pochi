@@ -1,0 +1,102 @@
+{
+ "id": 32866,
+ "title": "リングゴム",
+ "date": "2024-09-09T18:00:50",
+ "modified": "2024-09-04T15:43:19",
+ "link": "https://www.daiso-sangyo.co.jp/item/32866",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480495972",
+   "name": "",
+   "group": "ねじり、4本",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480496085",
+   "name": "",
+   "group": "しましま、3本",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480496092",
+   "name": "",
+   "group": "ねじり、細幅、ラメ、3 本",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480496009",
+   "name": "",
+   "group": "細目、ベーシックカラー、ラメ、30本",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480495965",
+   "name": "",
+   "group": "くしゅくしゅ、4本",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480496054",
+   "name": "",
+   "group": "ボア調、4本",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

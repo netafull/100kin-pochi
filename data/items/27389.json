@@ -1,0 +1,76 @@
+{
+ "id": 27389,
+ "title": "天デコフック",
+ "date": "2023-12-16T12:00:07",
+ "modified": "2023-12-15T13:58:56",
+ "link": "https://www.daiso-sangyo.co.jp/item/27389",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4531121009277",
+   "name": "",
+   "group": "壁紙用30g (STH-001)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4531121009284",
+   "name": "",
+   "group": "壁紙用100g (STH-002)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4531121009291",
+   "name": "",
+   "group": "平滑面用150g (STH-003)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4531121009307",
+   "name": "",
+   "group": "壁紙用500g (STH-004)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

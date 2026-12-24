@@ -1,0 +1,24 @@
+{
+ "id": 21883,
+ "title": "フォトフレーム",
+ "date": "2023-01-29T12:00:57",
+ "modified": "2023-01-21T16:24:46",
+ "link": "https://www.daiso-sangyo.co.jp/item/21883",
+ "has_detail": false,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 210,
+   "incl_max": 210,
+   "open_ended": false,
+   "qty": "",
+   "tax_mismatch": true
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

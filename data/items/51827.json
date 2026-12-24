@@ -1,0 +1,37 @@
+{
+ "id": 51827,
+ "title": "韓国風辛旨スパイス",
+ "date": "2026-11-08T12:00:00",
+ "modified": "2026-11-05T17:08:50",
+ "link": "https://www.daiso-sangyo.co.jp/item/51827",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4904621059781",
+   "name": "ダイショー 韓国風辛旨スパイス",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

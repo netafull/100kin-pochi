@@ -1,0 +1,50 @@
+{
+ "id": 35601,
+ "title": "ケーキBOX",
+ "date": "2024-12-05T12:00:19",
+ "modified": "2024-12-04T10:16:36",
+ "link": "https://www.daiso-sangyo.co.jp/item/35601",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480592602",
+   "name": "カラー8×15.5×9cm",
+   "group": "ケーキBOX",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480592619",
+   "name": "8×15.5×9cm",
+   "group": "ケーキBOX",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

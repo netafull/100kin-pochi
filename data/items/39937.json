@@ -1,0 +1,102 @@
+{
+ "id": 39937,
+ "title": "モンダミン",
+ "date": "2025-06-13T18:00:13",
+ "modified": "2025-06-11T10:38:35",
+ "link": "https://www.daiso-sangyo.co.jp/item/39937",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4901080234711",
+   "name": "りんごのかがやき 250mL",
+   "group": "モンダミン My Selection",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4901080237613",
+   "name": "レモンのひらめき 250mL",
+   "group": "モンダミン My Selection",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4901080234919",
+   "name": "ピーチのくつろぎ 250mL",
+   "group": "モンダミン My Selection",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4901080234810",
+   "name": "ミントのめざめ 250mL",
+   "group": "モンダミン My Selection",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4901080310811",
+   "name": "250mL",
+   "group": "モンダミン プレミアムケア",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4901080234612",
+   "name": "200mL",
+   "group": "モンダミンKid’s ぶどう味",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

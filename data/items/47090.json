@@ -1,0 +1,110 @@
+{
+ "id": 47090,
+ "title": "イージーロック",
+ "date": "2026-03-18T18:00:43",
+ "modified": "2026-03-18T14:39:45",
+ "link": "https://www.daiso-sangyo.co.jp/item/47090",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480921433",
+   "name": "19.5×13×5cm",
+   "group": "イージーロック",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480921426",
+   "name": "22×17.5×6cm",
+   "group": "イージーロック",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480921419",
+   "name": "26×21.5×6cm",
+   "group": "イージーロック",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480921464",
+   "name": "22×34×8cm",
+   "group": "イージーロック B5が入るサイズ、ハンドル付き",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480921457",
+   "name": "24.5×38×8cm",
+   "group": "イージーロック A4が入るサイズ、ハンドル付き",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480921440",
+   "name": "33.5×50×12cm",
+   "group": "イージーロック A3が入るサイズ、ハンドル付き",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

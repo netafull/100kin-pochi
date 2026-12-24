@@ -1,0 +1,89 @@
+{
+ "id": 25155,
+ "title": "デザインペーパー",
+ "date": "2023-08-20T12:00:48",
+ "modified": "2023-08-17T11:05:24",
+ "link": "https://www.daiso-sangyo.co.jp/item/25155",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480285740",
+   "name": "",
+   "group": "水彩フィルム、12枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480285757",
+   "name": "",
+   "group": "ファンシーレトロ、32枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480285764",
+   "name": "",
+   "group": "レトロポップ、32枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480285771",
+   "name": "",
+   "group": "エスニックタイル、32枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480285788",
+   "name": "",
+   "group": "アート、32枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

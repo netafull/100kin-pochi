@@ -1,0 +1,141 @@
+{
+ "id": 42278,
+ "title": "ドールズヤーン",
+ "date": "2025-09-12T12:00:28",
+ "modified": "2025-09-12T14:55:20",
+ "link": "https://www.daiso-sangyo.co.jp/item/42278",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480759715",
+   "name": "グリーン",
+   "group": "毛糸(ドールヤーン)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759722",
+   "name": "ホワイト",
+   "group": "毛糸(ドールヤーン)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759739",
+   "name": "ブルー",
+   "group": "毛糸(ドールヤーン)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759746",
+   "name": "レッド",
+   "group": "毛糸(ドールヤーン)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759753",
+   "name": "ピンク",
+   "group": "毛糸(ドールヤーン)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759760",
+   "name": "イエロー",
+   "group": "毛糸(ドールヤーン)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759777",
+   "name": "ベージュ",
+   "group": "毛糸(ドールヤーン)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759784",
+   "name": "ブラック",
+   "group": "毛糸(ドールヤーン)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759791",
+   "name": "ブラウン",
+   "group": "毛糸(ドールヤーン)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

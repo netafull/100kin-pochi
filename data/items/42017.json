@@ -1,0 +1,37 @@
+{
+ "id": 42017,
+ "title": "コインランドリー用トートバッグ",
+ "date": "2025-09-04T12:00:58",
+ "modified": "2025-09-04T10:49:31",
+ "link": "https://www.daiso-sangyo.co.jp/item/42017",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480532721",
+   "name": "コインランドリー用トートバック",
+   "group": "",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

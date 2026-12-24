@@ -1,0 +1,154 @@
+{
+ "id": 34480,
+ "title": "プチブロック (スクワッドシリーズ、まちのお仕事シリーズ)",
+ "date": "2024-11-02T12:00:25",
+ "modified": "2024-10-30T14:30:55",
+ "link": "https://www.daiso-sangyo.co.jp/item/34480",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480459356",
+   "name": "",
+   "group": "フォークリフト",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480459363",
+   "name": "",
+   "group": "ごみ収集車",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480459370",
+   "name": "",
+   "group": "雑貨屋さん",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480459387",
+   "name": "",
+   "group": "運送トラック",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480494197",
+   "name": "",
+   "group": "イビルフロッグ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480459349",
+   "name": "",
+   "group": "ソニックイカロス",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480459325",
+   "name": "",
+   "group": "ストライカージェネシス",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480494180",
+   "name": "",
+   "group": "ダークファントム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480494203",
+   "name": "",
+   "group": "ヴァイスヴァルチャー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480459332",
+   "name": "",
+   "group": "パワードタイタン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 200,
+   "incl_min": 110,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,76 @@
+{
+ "id": 46207,
+ "title": "厚手おかずカップ",
+ "date": "2026-02-14T18:00:58",
+ "modified": "2026-02-13T16:42:48",
+ "link": "https://www.daiso-sangyo.co.jp/item/46207",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480288772",
+   "name": "20枚",
+   "group": "のんびりパンダカップ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480288741",
+   "name": "丸型取っ手、14枚",
+   "group": "のんびりパンダカップ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480288758",
+   "name": "角型取っ手、12枚",
+   "group": "のんびりパンダカップ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480288765",
+   "name": "親子ペンギンカップ(12枚)",
+   "group": "のんびりパンダカップ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

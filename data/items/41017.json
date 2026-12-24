@@ -1,0 +1,23 @@
+{
+ "id": 41017,
+ "title": "僕のヒーローアカデミア",
+ "date": "2025-07-25T18:00:50",
+ "modified": "2025-07-25T09:02:03",
+ "link": "https://www.daiso-sangyo.co.jp/item/41017",
+ "has_detail": true,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 500,
+   "incl_min": 110,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

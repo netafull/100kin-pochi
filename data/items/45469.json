@@ -1,0 +1,149 @@
+{
+ "id": 45469,
+ "title": "乾きやすいブローブラシ",
+ "date": "2026-01-25T12:00:12",
+ "modified": "2026-01-23T15:59:09",
+ "link": "https://www.daiso-sangyo.co.jp/item/45469",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480708751",
+   "name": "長方形",
+   "group": "立てられる乾きやすいブローブラシ(クリア)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480708744",
+   "name": "楕円",
+   "group": "立てられる乾きやすいブローブラシ(クリア)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480708775",
+   "name": "花型",
+   "group": "立てられる乾きやすいブローブラシ(クリア)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480656830",
+   "name": "23.8cm×4.7cm",
+   "group": "乾きやすいブローブラシ",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480656885",
+   "name": "25.8cm×7.5cm",
+   "group": "乾きやすいブローブラシ",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480656878",
+   "name": "25.8cm×6cm",
+   "group": "乾きやすいブローブラシ",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480656823",
+   "name": "23cm×5.5cm",
+   "group": "乾きやすいブローブラシ",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480656755",
+   "name": "16.2cm×6.1cm",
+   "group": "乾きやすいブローブラシ(豚毛付)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480656762",
+   "name": "22.8cm×8cm",
+   "group": "乾きやすいブローブラシ(豚毛付)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

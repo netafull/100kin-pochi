@@ -1,0 +1,50 @@
+{
+ "id": 37088,
+ "title": "プリントトートバッグ",
+ "date": "2025-02-15T18:00:04",
+ "modified": "2025-02-13T15:31:20",
+ "link": "https://www.daiso-sangyo.co.jp/item/37088",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480557410",
+   "name": "ANNECY",
+   "group": "プリントトートバッグ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480557403",
+   "name": "PEACE",
+   "group": "プリントトートバッグ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

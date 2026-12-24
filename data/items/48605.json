@@ -1,0 +1,50 @@
+{
+ "id": 48605,
+ "title": "本気のカレーふりかけ",
+ "date": "2026-06-05T12:00:26",
+ "modified": "2026-06-08T16:31:20",
+ "link": "https://www.daiso-sangyo.co.jp/item/48605",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4946763094657",
+   "name": "バターチキン",
+   "group": "カレーふりかけ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4946763094664",
+   "name": "グリーンカレー",
+   "group": "カレーふりかけ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

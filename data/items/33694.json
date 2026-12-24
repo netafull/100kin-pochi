@@ -1,0 +1,63 @@
+{
+ "id": 33694,
+ "title": "タトゥーシール",
+ "date": "2024-10-20T18:00:47",
+ "modified": "2024-10-16T14:16:39",
+ "link": "https://www.daiso-sangyo.co.jp/item/33694",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480485119",
+   "name": "",
+   "group": "縫い傷",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480485126",
+   "name": "",
+   "group": "血管",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480485102",
+   "name": "",
+   "group": "切り傷",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

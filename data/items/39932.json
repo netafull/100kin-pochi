@@ -1,0 +1,37 @@
+{
+ "id": 39932,
+ "title": "ペット用 天然成分消臭剤",
+ "date": "2025-06-13T12:00:46",
+ "modified": "2025-06-11T10:37:08",
+ "link": "https://www.daiso-sangyo.co.jp/item/39932",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4994527975506",
+   "name": "ペット用 天然成分消臭剤",
+   "group": "",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,149 @@
+{
+ "id": 47816,
+ "title": "クラフトパンチ",
+ "date": "2026-04-21T18:00:03",
+ "modified": "2026-04-21T10:39:11",
+ "link": "https://www.daiso-sangyo.co.jp/item/47816",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480931449",
+   "name": "リーフ型",
+   "group": "クラフトパンチ ラインタイプ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480931456",
+   "name": "リボン型",
+   "group": "クラフトパンチ ラインタイプ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480931463",
+   "name": "レース型",
+   "group": "クラフトパンチ ラインタイプ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480931470",
+   "name": "スパークル型",
+   "group": "クラフトパンチ ラインタイプ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480931395",
+   "name": "星型",
+   "group": "クラフトパンチ エンボスタイプ",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480931401",
+   "name": "バラ型",
+   "group": "クラフトパンチ エンボスタイプ",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480931418",
+   "name": "フラワー型",
+   "group": "クラフトパンチ エンボスタイプ",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480931425",
+   "name": "リーフ型",
+   "group": "クラフトパンチ エンボスタイプ",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480931432",
+   "name": "ボタン型",
+   "group": "クラフトパンチ エンボスタイプ",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

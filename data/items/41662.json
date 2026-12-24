@@ -1,0 +1,102 @@
+{
+ "id": 41662,
+ "title": "毛糸(チャンキー)",
+ "date": "2025-08-20T12:00:48",
+ "modified": "2025-08-20T10:02:25",
+ "link": "https://www.daiso-sangyo.co.jp/item/41662",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480546445",
+   "name": "CK1(ライトピンク)",
+   "group": "毛糸(チャンキー!)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480546391",
+   "name": "CK2(グレー)",
+   "group": "毛糸(チャンキー!)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480546407",
+   "name": "CK4(ホワイト)",
+   "group": "毛糸(チャンキー!)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480546421",
+   "name": "CK6(チョークブルー)",
+   "group": "毛糸(チャンキー!)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480755755",
+   "name": "CK7(ピーチ)",
+   "group": "毛糸(チャンキー!)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480755731",
+   "name": "CK8(ライトイエロー)",
+   "group": "毛糸(チャンキー!)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,63 @@
+{
+ "id": 47613,
+ "title": "耐水メモ",
+ "date": "2026-04-08T09:00:28",
+ "modified": "2026-04-07T10:19:50",
+ "link": "https://www.daiso-sangyo.co.jp/item/47613",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480777795",
+   "name": "A",
+   "group": "耐水メモ帳(60枚)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480776576",
+   "name": "B",
+   "group": "耐水メモ帳(60枚)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480776583",
+   "name": "50枚2冊",
+   "group": "耐水単語帳",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

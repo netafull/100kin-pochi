@@ -1,0 +1,76 @@
+{
+ "id": 42927,
+ "title": "チェゴシム",
+ "date": "2025-10-09T12:00:14",
+ "modified": "2025-10-08T13:17:07",
+ "link": "https://www.daiso-sangyo.co.jp/item/42927",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582138606980",
+   "name": "クリアブックマーカーガム",
+   "group": "チェゴシム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138606997",
+   "name": "ミニクリアファイルガム",
+   "group": "チェゴシム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138609479",
+   "name": "証明写真風ステッカーガム",
+   "group": "チェゴシム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138609486",
+   "name": "スクエアコースターガム",
+   "group": "チェゴシム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

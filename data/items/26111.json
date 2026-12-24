@@ -1,0 +1,31 @@
+{
+ "id": 26111,
+ "title": "100キャラクターズデザインシリーズ",
+ "date": "2023-09-30T18:00:47",
+ "modified": "2023-09-28T13:55:10",
+ "link": "https://www.daiso-sangyo.co.jp/item/26111",
+ "has_detail": false,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

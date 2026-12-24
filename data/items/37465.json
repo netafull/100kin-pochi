@@ -1,0 +1,102 @@
+{
+ "id": 37465,
+ "title": "シール(ジャーナルデコ)",
+ "date": "2025-02-27T12:00:43",
+ "modified": "2025-02-26T13:28:04",
+ "link": "https://www.daiso-sangyo.co.jp/item/37465",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480618296",
+   "name": "スタンプ",
+   "group": "シール(ジャーナルデコ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480618302",
+   "name": "スタンプ2",
+   "group": "シール(ジャーナルデコ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480618319",
+   "name": "スタンプ3",
+   "group": "シール(ジャーナルデコ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480618326",
+   "name": "スタンプ4",
+   "group": "シール(ジャーナルデコ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480618333",
+   "name": "テープ2",
+   "group": "シール(ジャーナルデコ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480618340",
+   "name": "テープ3",
+   "group": "シール(ジャーナルデコ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

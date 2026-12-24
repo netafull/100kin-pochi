@@ -1,0 +1,180 @@
+{
+ "id": 49154,
+ "title": "虫よけ",
+ "date": "2026-06-30T12:00:00",
+ "modified": "2026-06-30T15:27:28",
+ "link": "https://www.daiso-sangyo.co.jp/item/49154",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480720838",
+   "name": "スイーツ",
+   "group": "虫よけシール(24枚入)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480720852",
+   "name": "動物",
+   "group": "虫よけシール(24枚入)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480720845",
+   "name": "恐竜",
+   "group": "虫よけシール(24枚入)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480720920",
+   "name": "パールカラー",
+   "group": "虫よけスパイラルリング",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480720937",
+   "name": "オーロラカラー",
+   "group": "虫よけスパイラルリング",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480720906",
+   "name": "ブルー×ライトブルー(2個)",
+   "group": "虫よけスパイラルリング",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480720913",
+   "name": "サルビアブルー×パープル(2個)",
+   "group": "虫よけスパイラルリング",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480720883",
+   "name": "ブラック×グレー",
+   "group": "虫よけシリコーンリング(2個入)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480720869",
+   "name": "ピンク×ブルー",
+   "group": "虫よけシリコーンリング(2個入)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480720876",
+   "name": "イエロー×パープル",
+   "group": "虫よけシリコーンリング(2個入)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480720814",
+   "name": "フルーツ",
+   "group": "虫よけ輪ゴム(10個入)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480720807",
+   "name": "動物",
+   "group": "虫よけ輪ゴム(10個入)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

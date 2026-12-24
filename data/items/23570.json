@@ -1,0 +1,102 @@
+{
+ "id": 23570,
+ "title": "ダーマ",
+ "date": "2023-05-07T12:00:22",
+ "modified": "2023-05-02T10:54:05",
+ "link": "https://www.daiso-sangyo.co.jp/item/23570",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4940921841640",
+   "name": "",
+   "group": "ダーマ CICA ネック用",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4940921841657",
+   "name": "",
+   "group": "ダーマ CICA 目の下・ほうれい線用",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4940921841626",
+   "name": "",
+   "group": "ダーマ コラーゲン ネック用",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4940921841671",
+   "name": "",
+   "group": "ダーマ コラーゲン 目の下・ほうれい線用",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4940921841633",
+   "name": "",
+   "group": "ダーマ ヒアルロン酸 ネック用",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4940921841664",
+   "name": "",
+   "group": "ダーマ ヒアルロン酸 目の下・ほうれい線用",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

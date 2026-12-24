@@ -1,0 +1,58 @@
+{
+ "id": 48018,
+ "title": "高機能ハンガー",
+ "date": "2026-05-10T12:00:57",
+ "modified": "2026-05-08T11:19:17",
+ "link": "https://www.daiso-sangyo.co.jp/item/48018",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480870731",
+   "name": "伸縮角ハンガー(17ピンチ)",
+   "group": "",
+   "price": {
+    "excl_min": 700,
+    "excl_max": 700,
+    "incl_min": 770,
+    "incl_max": 770,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480961262",
+   "name": "自由に回転ピンチハンガー",
+   "group": "",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 700,
+   "excl_max": 700,
+   "incl_min": 770,
+   "incl_max": 770,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

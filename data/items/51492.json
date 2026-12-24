@@ -1,0 +1,23 @@
+{
+ "id": 51492,
+ "title": "防寒アイテム",
+ "date": "2026-10-14T15:00:00",
+ "modified": "2026-10-14T09:52:06",
+ "link": "https://www.daiso-sangyo.co.jp/item/51492",
+ "has_detail": true,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 300,
+   "incl_min": 110,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

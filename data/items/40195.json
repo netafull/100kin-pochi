@@ -1,0 +1,102 @@
+{
+ "id": 40195,
+ "title": "スタンプシート",
+ "date": "2025-06-24T18:00:33",
+ "modified": "2025-06-19T17:20:52",
+ "link": "https://www.daiso-sangyo.co.jp/item/40195",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480745602",
+   "name": "旅行、ピクニック",
+   "group": "スタンプシート",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480745596",
+   "name": "誕生日",
+   "group": "スタンプシート",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480745589",
+   "name": "花",
+   "group": "スタンプシート",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480745572",
+   "name": "レトロ喫茶",
+   "group": "スタンプシート",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480745565",
+   "name": "アニマル",
+   "group": "スタンプシート",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480745558",
+   "name": "スイーツ",
+   "group": "スタンプシート",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,63 @@
+{
+ "id": 36493,
+ "title": "マイメロディ50周年&クロミ20周年記念",
+ "date": "2025-01-24T18:00:03",
+ "modified": "2025-01-22T15:46:36",
+ "link": "https://www.daiso-sangyo.co.jp/item/36493",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582138608793",
+   "name": "ミニクリアファイルガム",
+   "group": "マイメロディ50TH&クロミ20TH",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138608809",
+   "name": "フォトカードコレクションガム",
+   "group": "マイメロディ50TH&クロミ20TH",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138608816",
+   "name": "フォトカードコレクションガム ハッピーエブリディ",
+   "group": "サンリオキャラクターズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

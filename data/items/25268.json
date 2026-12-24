@@ -1,0 +1,23 @@
+{
+ "id": 25268,
+ "title": "釣り",
+ "date": "2023-08-25T18:24:16",
+ "modified": "2023-08-25T18:24:16",
+ "link": "https://www.daiso-sangyo.co.jp/item/25268",
+ "has_detail": false,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 1000,
+   "incl_min": 110,
+   "incl_max": 1100,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

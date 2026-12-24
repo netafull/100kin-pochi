@@ -1,0 +1,50 @@
+{
+ "id": 31746,
+ "title": "イジンデン",
+ "date": "2024-07-04T12:00:11",
+ "modified": "2024-07-05T10:20:16",
+ "link": "https://www.daiso-sangyo.co.jp/item/31746",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480552743",
+   "name": "",
+   "group": "発展する医学デッキ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480552750",
+   "name": "",
+   "group": "ブースターパック3",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

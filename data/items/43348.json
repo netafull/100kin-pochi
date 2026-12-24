@@ -1,0 +1,37 @@
+{
+ "id": 43348,
+ "title": "ワンステップピーリングパッド",
+ "date": "2025-10-20T18:00:58",
+ "modified": "2025-10-21T11:09:41",
+ "link": "https://www.daiso-sangyo.co.jp/item/43348",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480603735",
+   "name": "ワンステップピーリングパッド",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,76 @@
+{
+ "id": 36480,
+ "title": "オーバルネイルシール(ウィンター)",
+ "date": "2025-01-23T18:00:03",
+ "modified": "2025-01-22T15:41:07",
+ "link": "https://www.daiso-sangyo.co.jp/item/36480",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480869452",
+   "name": "スノー",
+   "group": "オーバルネイルシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480869469",
+   "name": "チェック",
+   "group": "オーバルネイルシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480869476",
+   "name": "スノーフレーク",
+   "group": "オーバルネイルシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480869483",
+   "name": "ナイト",
+   "group": "オーバルネイルシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

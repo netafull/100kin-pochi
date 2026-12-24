@@ -1,0 +1,115 @@
+{
+ "id": 28828,
+ "title": "ちびまるこちゃん",
+ "date": "2024-03-17T18:00:03",
+ "modified": "2024-03-14T18:07:19",
+ "link": "https://www.daiso-sangyo.co.jp/item/28828",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582364522702",
+   "name": "",
+   "group": "トートバッグ ちびまる子ちゃん シンプル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364522641",
+   "name": "",
+   "group": "スリムフラットポーチ ちびまる子ちゃん フラワー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364522634",
+   "name": "",
+   "group": "スリムフラットポーチ ちびまる子ちゃん ポップフェイス",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364522689",
+   "name": "",
+   "group": "舟形ポーチ ちびまる子ちゃん シンプル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364522696",
+   "name": "",
+   "group": "ダブルファスナーポーチ ちびまる子ちゃん シンプル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364522719",
+   "name": "",
+   "group": "ミニポーチ ちびまる子ちゃん シンプル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364522726",
+   "name": "",
+   "group": "ラメポーチ Lサイズ ちびまる子ちゃん シンプル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

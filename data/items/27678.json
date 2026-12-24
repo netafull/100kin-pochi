@@ -1,0 +1,50 @@
+{
+ "id": 27678,
+ "title": "microSD",
+ "date": "2024-01-12T18:00:17",
+ "modified": "2024-01-10T16:12:36",
+ "link": "https://www.daiso-sangyo.co.jp/item/27678",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4571526400132",
+   "name": "",
+   "group": "64GB",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 700,
+    "incl_min": 550,
+    "incl_max": 770,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4571526400101",
+   "name": "",
+   "group": "32GB",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 700,
+    "incl_min": 550,
+    "incl_max": 770,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 500,
+   "excl_max": 700,
+   "incl_min": 550,
+   "incl_max": 770,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,89 @@
+{
+ "id": 41541,
+ "title": "キレーナ",
+ "date": "2025-08-14T12:00:10",
+ "modified": "2025-08-14T10:55:54",
+ "link": "https://www.daiso-sangyo.co.jp/item/41541",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4902505679261",
+   "name": "ピンク",
+   "group": "蛍光マーカー キレーナ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4902505679278",
+   "name": "オレンジ",
+   "group": "蛍光マーカー キレーナ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4902505679285",
+   "name": "イエロー",
+   "group": "蛍光マーカー キレーナ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4902505679292",
+   "name": "グリーン",
+   "group": "蛍光マーカー キレーナ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4902505679308",
+   "name": "ブルー",
+   "group": "蛍光マーカー キレーナ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

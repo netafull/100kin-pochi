@@ -1,0 +1,37 @@
+{
+ "id": 27316,
+ "title": "蟲神器",
+ "date": "2023-12-13T12:00:59",
+ "modified": "2023-12-07T11:24:50",
+ "link": "https://www.daiso-sangyo.co.jp/item/27316",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480411835",
+   "name": "",
+   "group": "蟲神器(ブースターパック 命脈の供物)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

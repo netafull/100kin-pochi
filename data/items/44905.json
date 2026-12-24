@@ -1,0 +1,63 @@
+{
+ "id": 44905,
+ "title": "掃除グッズ",
+ "date": "2025-12-26T18:00:07",
+ "modified": "2025-12-25T11:33:07",
+ "link": "https://www.daiso-sangyo.co.jp/item/44905",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480796291",
+   "name": "水だけでウロコも落ちる鏡シート(15枚)",
+   "group": "掃除グッズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480796284",
+   "name": "水だけで汚れを落とすコンロシート(15枚)",
+   "group": "掃除グッズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480870700",
+   "name": "ちょこっとお掃除シート",
+   "group": "掃除グッズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

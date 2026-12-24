@@ -1,0 +1,63 @@
+{
+ "id": 45239,
+ "title": "プチブロック(盆栽シリーズ)",
+ "date": "2026-01-16T12:00:11",
+ "modified": "2026-01-16T10:37:44",
+ "link": "https://www.daiso-sangyo.co.jp/item/45239",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480798271",
+   "name": "梅",
+   "group": "プチブロック",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480798288",
+   "name": "紅葉",
+   "group": "プチブロック",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480798301",
+   "name": "藤",
+   "group": "プチブロック",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,154 @@
+{
+ "id": 44657,
+ "title": "箔押し風シール",
+ "date": "2025-12-15T18:00:20",
+ "modified": "2025-12-16T09:02:16",
+ "link": "https://www.daiso-sangyo.co.jp/item/44657",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480613086",
+   "name": "フラワー",
+   "group": "箔押し風シール(ゴールドカラー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480613079",
+   "name": "星",
+   "group": "箔押し風シール(ゴールドカラー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480613062",
+   "name": "海の生き物",
+   "group": "箔押し風シール(ゴールドカラー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480613055",
+   "name": "ベーカリー",
+   "group": "箔押し風シール(ゴールドカラー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480613048",
+   "name": "スウィート",
+   "group": "箔押し風シール(ゴールドカラー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480613031",
+   "name": "フラワー",
+   "group": "箔押し風シール(シルバーカラー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480613024",
+   "name": "星",
+   "group": "箔押し風シール(シルバーカラー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480613017",
+   "name": "海の生き物",
+   "group": "箔押し風シール(シルバーカラー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480613000",
+   "name": "ベーカリー",
+   "group": "箔押し風シール(シルバーカラー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480612997",
+   "name": "スウィート",
+   "group": "箔押し風シール(シルバーカラー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

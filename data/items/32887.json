@@ -1,0 +1,76 @@
+{
+ "id": 32887,
+ "title": "卓上Wリングカレンダー",
+ "date": "2024-09-11T12:00:48",
+ "modified": "2024-09-04T15:42:30",
+ "link": "https://www.daiso-sangyo.co.jp/item/32887",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480538914",
+   "name": "",
+   "group": "B6、3年間",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480538891",
+   "name": "",
+   "group": "A5、インデックスカラー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480538907",
+   "name": "",
+   "group": "A5、12カラー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480543208",
+   "name": "",
+   "group": "B6、サイドタブ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

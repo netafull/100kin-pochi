@@ -1,0 +1,102 @@
+{
+ "id": 35264,
+ "title": "自立する水切り ゴミ袋",
+ "date": "2024-11-25T18:00:51",
+ "modified": "2024-11-20T16:36:59",
+ "link": "https://www.daiso-sangyo.co.jp/item/35264",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480599885",
+   "name": "",
+   "group": "縦18×横25×マチ12cm、27枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480599878",
+   "name": "",
+   "group": "縦14×横18×マチ10cm、42枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480599892",
+   "name": "",
+   "group": "縦22×横32×マチ14cm、15枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480599861",
+   "name": "",
+   "group": "縦18×横25×マチ12cm、15枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480604237",
+   "name": "",
+   "group": "縦14×横18×マチ10cm、25枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480604244",
+   "name": "",
+   "group": "縦22×横32×マチ14cm、10枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

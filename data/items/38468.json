@@ -1,0 +1,175 @@
+{
+ "id": 38468,
+ "title": "「ドナルドダック」バッグ&ポーチ",
+ "date": "2025-04-11T12:00:28",
+ "modified": "2025-04-08T10:54:40",
+ "link": "https://www.daiso-sangyo.co.jp/item/38468",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480683331",
+   "name": "ドナルド&フレンズ",
+   "group": "マチ付ビニールポーチ",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480713694",
+   "name": "ドナルド&フレンズ",
+   "group": "トートバッグ",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480683317",
+   "name": "ドナルド&フレンズ",
+   "group": "ビニールフラットポーチ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480722993",
+   "name": "B6サイズ",
+   "group": "メッシュケース ドナルド&フレンズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480722986",
+   "name": "カードサイズ",
+   "group": "メッシュケース ドナルド&フレンズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480737430",
+   "name": "ドナルドダック",
+   "group": "ダイカットジップバッグ、4枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480737416",
+   "name": "ドナルドダック 3枚",
+   "group": "フロストジップハンドルバッグ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480737423",
+   "name": "ドナルド&フレンズ 8枚",
+   "group": "フロストジップハンドルバッグ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480737447",
+   "name": "ドナルド&フレンズ",
+   "group": "四角フロストジップバッグ 4枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480737492",
+   "name": "ドナルドダック",
+   "group": "底マチフロストバッグ、6枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480737508",
+   "name": "ドナルド&フレンズ",
+   "group": "底マチハンドルバッグ、3枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

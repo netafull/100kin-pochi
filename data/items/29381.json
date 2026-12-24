@@ -1,0 +1,50 @@
+{
+ "id": 29381,
+ "title": "ポテトスティック",
+ "date": "2024-04-21T18:02:00",
+ "modified": "2024-04-17T15:03:13",
+ "link": "https://www.daiso-sangyo.co.jp/item/29381",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4946763093766",
+   "name": "",
+   "group": "いぶりがっこ風ポテトスティック",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4946763093773",
+   "name": "",
+   "group": "ジンギスカン風ポテトスティック",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

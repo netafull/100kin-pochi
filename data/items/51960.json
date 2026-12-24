@@ -1,0 +1,50 @@
+{
+ "id": 51960,
+ "title": "フェイスプチバスケット クロミ",
+ "date": "2026-11-05T12:00:00",
+ "modified": "2026-11-13T11:56:54",
+ "link": "https://www.daiso-sangyo.co.jp/item/51960",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4580841640048",
+   "name": "パープル",
+   "group": "フェイスプチバスケットキーホルダー クロミ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580841640031",
+   "name": "グレー",
+   "group": "フェイスプチバスケットキーホルダー クロミ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

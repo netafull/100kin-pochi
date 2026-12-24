@@ -1,0 +1,136 @@
+{
+ "id": 52563,
+ "title": "サンリオレトロ企画",
+ "date": "2026-12-13T12:00:00",
+ "modified": "2026-12-11T10:33:37",
+ "link": "https://www.daiso-sangyo.co.jp/item/52563",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4580841643582",
+   "name": "ミニアルバムキーホルダー",
+   "group": "サンリオキャラクターズ レトロ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580841643599",
+   "name": "フラットポーチS",
+   "group": "サンリオキャラクターズ レトロ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580841643605",
+   "name": "クリアファイルA6",
+   "group": "サンリオキャラクターズ レトロ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580841643612",
+   "name": "メモパッド",
+   "group": "サンリオキャラクターズ レトロ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580841643629",
+   "name": "ラバークリップ",
+   "group": "サンリオキャラクターズ レトロ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580841643636",
+   "name": "シール",
+   "group": "サンリオキャラクターズ レトロ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580841643643",
+   "name": "アクリルマーカーチャーム",
+   "group": "サンリオキャラクターズ レトロ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580841644442",
+   "name": "スライド缶",
+   "group": "サンリオキャラクターズ レトロ",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

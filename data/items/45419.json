@@ -1,0 +1,76 @@
+{
+ "id": 45419,
+ "title": "バニーコンビニ",
+ "date": "2026-01-21T15:00:41",
+ "modified": "2026-01-22T12:11:46",
+ "link": "https://www.daiso-sangyo.co.jp/item/45419",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4987646345121",
+   "name": "マヨ・モグ",
+   "group": "パイルワッペン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4987646345138",
+   "name": "マメ・ハンス",
+   "group": "パイルワッペン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4987646345145",
+   "name": "クロ・トビー",
+   "group": "パイルワッペン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4987646345152",
+   "name": "ダッシュ・クッキー",
+   "group": "パイルワッペン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

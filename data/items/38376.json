@@ -1,0 +1,102 @@
+{
+ "id": 38376,
+ "title": "グラデーションノート",
+ "date": "2025-04-07T20:00:20",
+ "modified": "2025-04-03T11:34:47",
+ "link": "https://www.daiso-sangyo.co.jp/item/38376",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480425184",
+   "name": "ピンク",
+   "group": "グラデーションノート(B7、方眼3mm、48ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480425177",
+   "name": "ブルー",
+   "group": "グラデーションノート(B7、方眼3mm、48ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480425207",
+   "name": "パープル",
+   "group": "グラデーションノート(B7、方眼3mm、48ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480425191",
+   "name": "グリーン",
+   "group": "グラデーションノート(B7、方眼3mm、48ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480425153",
+   "name": "ライトピンク",
+   "group": "グラデーションノート(B7、方眼3mm、48ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480425160",
+   "name": "アイボリー",
+   "group": "グラデーションノート(B7、方眼3mm、48ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

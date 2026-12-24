@@ -1,0 +1,102 @@
+{
+ "id": 38069,
+ "title": "完全ワイヤレスイヤホン",
+ "date": "2025-03-22T20:00:28",
+ "modified": "2025-03-19T13:29:57",
+ "link": "https://www.daiso-sangyo.co.jp/item/38069",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480634180",
+   "name": "ブラック",
+   "group": "完全ワイヤレスイヤホン(TWS005)",
+   "price": {
+    "excl_min": 1000,
+    "excl_max": 1000,
+    "incl_min": 1100,
+    "incl_max": 1100,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480634197",
+   "name": "ホワイト",
+   "group": "完全ワイヤレスイヤホン(TWS005)",
+   "price": {
+    "excl_min": 1000,
+    "excl_max": 1000,
+    "incl_min": 1100,
+    "incl_max": 1100,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480634159",
+   "name": "ホワイト&オレンジ",
+   "group": "完全ワイヤレスイヤホン(TWS005)",
+   "price": {
+    "excl_min": 1000,
+    "excl_max": 1000,
+    "incl_min": 1100,
+    "incl_max": 1100,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480634142",
+   "name": "ホワイト&ピンク",
+   "group": "完全ワイヤレスイヤホン(TWS005)",
+   "price": {
+    "excl_min": 1000,
+    "excl_max": 1000,
+    "incl_min": 1100,
+    "incl_max": 1100,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480634173",
+   "name": "ホワイト&ブルー",
+   "group": "完全ワイヤレスイヤホン(TWS005)",
+   "price": {
+    "excl_min": 1000,
+    "excl_max": 1000,
+    "incl_min": 1100,
+    "incl_max": 1100,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480634166",
+   "name": "ホワイト&グリーン",
+   "group": "完全ワイヤレスイヤホン(TWS005)",
+   "price": {
+    "excl_min": 1000,
+    "excl_max": 1000,
+    "incl_min": 1100,
+    "incl_max": 1100,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 1000,
+   "excl_max": 1000,
+   "incl_min": 1100,
+   "incl_max": 1100,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

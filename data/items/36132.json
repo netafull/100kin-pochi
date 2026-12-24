@@ -1,0 +1,63 @@
+{
+ "id": 36132,
+ "title": "UPTOクリームヘアカラー",
+ "date": "2025-01-04T12:00:57",
+ "modified": "2024-12-26T10:11:51",
+ "link": "https://www.daiso-sangyo.co.jp/item/36132",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4571568210317",
+   "name": "CB3",
+   "group": "UPTOクリームヘアカラー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4571568210324",
+   "name": "CB4",
+   "group": "UPTOクリームヘアカラー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4571568210331",
+   "name": "CB5",
+   "group": "UPTOクリームヘアカラー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,63 @@
+{
+ "id": 35429,
+ "title": "「転生したらスライムだった件」 アイテム",
+ "date": "2024-11-29T12:00:00",
+ "modified": "2024-11-27T14:48:15",
+ "link": "https://www.daiso-sangyo.co.jp/item/35429",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582138608489",
+   "name": "",
+   "group": "スクエアコースターガム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138608496",
+   "name": "",
+   "group": "ダイカットクリアステッカーガム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138608502",
+   "name": "",
+   "group": "フォトカードコレクションガム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,37 @@
+{
+ "id": 30820,
+ "title": "プリムレア",
+ "date": "2024-06-11T18:00:36",
+ "modified": "2024-06-14T19:23:15",
+ "link": "https://www.daiso-sangyo.co.jp/item/30820",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4973938108505",
+   "name": "",
+   "group": "土無しで育つ栽培ファイバープリムレア",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

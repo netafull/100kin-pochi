@@ -1,0 +1,89 @@
+{
+ "id": 37068,
+ "title": "消えるしるし付けペン",
+ "date": "2025-02-13T18:00:11",
+ "modified": "2025-02-12T15:58:58",
+ "link": "https://www.daiso-sangyo.co.jp/item/37068",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4549131249019",
+   "name": "白",
+   "group": "水で消えるしるし付けペン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480074696",
+   "name": "水色",
+   "group": "水で消えるしるし付けペン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480074689",
+   "name": "ピンク",
+   "group": "自然に消えるしるし付けペン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4549131249026",
+   "name": "紫",
+   "group": "自然に消えるしるし付けペン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4549131249033",
+   "name": "専用消しペン",
+   "group": "自然に消えるしるし付けペン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

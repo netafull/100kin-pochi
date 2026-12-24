@@ -1,0 +1,76 @@
+{
+ "id": 30407,
+ "title": "マスキングテープ",
+ "date": "2024-05-23T18:00:55",
+ "modified": "2024-05-23T14:57:05",
+ "link": "https://www.daiso-sangyo.co.jp/item/30407",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480027241",
+   "name": "",
+   "group": "線路",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480027258",
+   "name": "",
+   "group": "道路",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480027265",
+   "name": "",
+   "group": "石畳",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480027234",
+   "name": "",
+   "group": "畳",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

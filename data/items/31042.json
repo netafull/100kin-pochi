@@ -1,0 +1,76 @@
+{
+ "id": 31042,
+ "title": "マスキングテープ",
+ "date": "2024-06-22T12:00:30",
+ "modified": "2024-06-21T13:08:41",
+ "link": "https://www.daiso-sangyo.co.jp/item/31042",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480510613",
+   "name": "",
+   "group": "ストライプ、ドット、ホワイト",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480507736",
+   "name": "",
+   "group": "方眼、グレイッシュピンク、ホワイト",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480507699",
+   "name": "",
+   "group": "文房具、いろんな文具",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480507705",
+   "name": "",
+   "group": "文房具、アイコン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

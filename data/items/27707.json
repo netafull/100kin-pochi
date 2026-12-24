@@ -1,0 +1,102 @@
+{
+ "id": 27707,
+ "title": "ベイマックス",
+ "date": "2024-01-17T18:00:35",
+ "modified": "2024-01-10T16:52:51",
+ "link": "https://www.daiso-sangyo.co.jp/item/27707",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480440279",
+   "name": "",
+   "group": "ダイカットジップバッグ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480442013",
+   "name": "",
+   "group": "四角フロストジップバッグ、4枚、15cm×15cm",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480440248",
+   "name": "",
+   "group": "フロストジップハンドルバッグ、3枚、25cm×16cm",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480441979",
+   "name": "",
+   "group": "底マチフロストバッグ、6枚、25cm×16cm×6cm",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480440163",
+   "name": "",
+   "group": "フロストハンドルバッグ、8枚、18cm×15cm",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480441962",
+   "name": "",
+   "group": "底マチハンドルバッグ、3枚、27cm×18cm×8cm",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

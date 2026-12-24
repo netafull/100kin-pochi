@@ -1,0 +1,63 @@
+{
+ "id": 36125,
+ "title": "推し活オーバルネイルシール",
+ "date": "2025-01-03T18:00:16",
+ "modified": "2024-12-26T10:09:44",
+ "link": "https://www.daiso-sangyo.co.jp/item/36125",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480629735",
+   "name": "イエロー",
+   "group": "推し活オーバルネイルシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480629742",
+   "name": "グリーン",
+   "group": "推し活オーバルネイルシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480629728",
+   "name": "オレンジ",
+   "group": "推し活オーバルネイルシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

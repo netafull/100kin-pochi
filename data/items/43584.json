@@ -1,0 +1,63 @@
+{
+ "id": 43584,
+ "title": "フェルト",
+ "date": "2025-10-29T18:00:08",
+ "modified": "2025-10-29T10:07:05",
+ "link": "https://www.daiso-sangyo.co.jp/item/43584",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480312590",
+   "name": "赤",
+   "group": "フェルト",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480321448",
+   "name": "白",
+   "group": "フェルト",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480321493",
+   "name": "緑",
+   "group": "フェルト",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

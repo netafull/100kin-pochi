@@ -1,0 +1,50 @@
+{
+ "id": 37509,
+ "title": "命名紙",
+ "date": "2025-03-02T20:00:15",
+ "modified": "2025-02-26T13:40:08",
+ "link": "https://www.daiso-sangyo.co.jp/item/37509",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480675947",
+   "name": "アニマル",
+   "group": "命名紙 A4",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480676050",
+   "name": "和柄",
+   "group": "命名紙 A4",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

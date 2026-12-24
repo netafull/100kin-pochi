@@ -1,0 +1,89 @@
+{
+ "id": 26297,
+ "title": "ウェットシート特集",
+ "date": "2023-10-11T18:00:52",
+ "modified": "2023-10-11T10:05:08",
+ "link": "https://www.daiso-sangyo.co.jp/item/26297",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4549131628043",
+   "name": "",
+   "group": "アルコール30%除菌シート",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4549131732290",
+   "name": "",
+   "group": "ノンアルコールウェットティッシュ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4905596275060",
+   "name": "",
+   "group": "ウェットシートボックスL",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582281740852",
+   "name": "",
+   "group": "ウエットシートのフタ ミラー付",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480268491",
+   "name": "",
+   "group": "写真が入るウエットシートのフタ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

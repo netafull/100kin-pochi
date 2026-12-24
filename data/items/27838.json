@@ -1,0 +1,154 @@
+{
+ "id": 27838,
+ "title": "プーさん",
+ "date": "2024-01-23T18:00:19",
+ "modified": "2024-01-17T10:57:26",
+ "link": "https://www.daiso-sangyo.co.jp/item/27838",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480440125",
+   "name": "",
+   "group": "包装紙、55cm×70cm(くまのプーさん)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480440286",
+   "name": "",
+   "group": "フロストダイカットジップバッグ(くまのプーさん)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480442020",
+   "name": "",
+   "group": "四角フロストジップバッグ、4枚、15cm×15cm(くまのプーさん)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480441986",
+   "name": "",
+   "group": "底マチクリアバッグ、6枚、25cm×16cm×6cm(くまのプーさん)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480440194",
+   "name": "",
+   "group": "フロストハンドルバッグ、5枚、23cm×19cm(くまのプーさん)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480440170",
+   "name": "",
+   "group": "フロストハンドルバッグ、8枚、18cm×15cm(くまのプーさん)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480440156",
+   "name": "",
+   "group": "底マチハンドルバッグ、40cm×30cm×8cm(くまのプーさん)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480441924",
+   "name": "",
+   "group": "ショッピングバッグ、3枚、35cm×25cm×8cm(くまのプーさん)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480440262",
+   "name": "",
+   "group": "底マチフロストジップハンドルバッグ、3枚、21cm×20cm×7cm(くまのプーさん)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480440200",
+   "name": "",
+   "group": "底マチ巾着バッグ、65cm×50cm×12cm(くまのプーさん)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

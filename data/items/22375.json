@@ -1,0 +1,23 @@
+{
+ "id": 22375,
+ "title": "もちまる",
+ "date": "2023-02-22T18:00:26",
+ "modified": "2023-02-21T15:13:29",
+ "link": "https://www.daiso-sangyo.co.jp/item/22375",
+ "has_detail": false,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 300,
+   "incl_min": 110,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

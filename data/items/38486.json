@@ -1,0 +1,154 @@
+{
+ "id": 38486,
+ "title": "エッセンシャルシートマスク",
+ "date": "2025-04-11T20:00:15",
+ "modified": "2025-04-08T11:14:21",
+ "link": "https://www.daiso-sangyo.co.jp/item/38486",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480603193",
+   "name": "シカ",
+   "group": "エッセンシャルシートマスク",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480603209",
+   "name": "ヒアルロン酸",
+   "group": "エッセンシャルシートマスク",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480603216",
+   "name": "ドクダミ",
+   "group": "エッセンシャルシートマスク",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480603223",
+   "name": "ティーツリー",
+   "group": "エッセンシャルシートマスク",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480603230",
+   "name": "ビタミンB5",
+   "group": "エッセンシャルシートマスク",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480603247",
+   "name": "ダーマ",
+   "group": "エッセンシャルシートマスク",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480603254",
+   "name": "ペプチド",
+   "group": "エッセンシャルシートマスク",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480603261",
+   "name": "コラーゲン",
+   "group": "エッセンシャルシートマスク",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480603278",
+   "name": "乳酸菌",
+   "group": "エッセンシャルシートマスク",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480603285",
+   "name": "ナイアシンアミド",
+   "group": "エッセンシャルシートマスク",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

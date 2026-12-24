@@ -1,0 +1,154 @@
+{
+ "id": 38356,
+ "title": "ふしぎの国のアリス",
+ "date": "2025-04-04T20:00:00",
+ "modified": "2025-04-03T11:26:06",
+ "link": "https://www.daiso-sangyo.co.jp/item/38356",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480681993",
+   "name": "布製収納 コーティング加工 28.5×21×16cm",
+   "group": "",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 500,
+    "incl_min": 220,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480725932",
+   "name": "カラーボックスサイズ",
+   "group": "スタッカブル収納ボックス",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 500,
+    "incl_min": 220,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480725918",
+   "name": "クウォーターサイズ",
+   "group": "スタッカブル収納ボックス",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 500,
+    "incl_min": 220,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480725970",
+   "name": "布製収納ボックス 中身が見えるタイプ",
+   "group": "",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 500,
+    "incl_min": 220,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480703008",
+   "name": "ティッシュケース",
+   "group": "",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 500,
+    "incl_min": 220,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480682006",
+   "name": "カフェカーテン 85×40cm",
+   "group": "",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 500,
+    "incl_min": 220,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480726038",
+   "name": "クッション",
+   "group": "",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 500,
+    "incl_min": 220,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480725994",
+   "name": "シートクッション",
+   "group": "",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 500,
+    "incl_min": 220,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480725956",
+   "name": "マット 40×60cm",
+   "group": "",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 500,
+    "incl_min": 220,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480762630",
+   "name": "外縫スリッパ 22-24cm",
+   "group": "",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 500,
+    "incl_min": 220,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 500,
+   "incl_min": 220,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

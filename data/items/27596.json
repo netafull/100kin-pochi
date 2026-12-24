@@ -1,0 +1,50 @@
+{
+ "id": 27596,
+ "title": "ウェーブスマホ ケース",
+ "date": "2024-01-04T12:00:11",
+ "modified": "2023-12-28T15:58:56",
+ "link": "https://www.daiso-sangyo.co.jp/item/27596",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480335780",
+   "name": "",
+   "group": "SE",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480335773",
+   "name": "",
+   "group": "14Pro&13Pro",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

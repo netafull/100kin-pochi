@@ -1,0 +1,63 @@
+{
+ "id": 49539,
+ "title": "ダークカラーノート",
+ "date": "2026-07-17T06:00:00",
+ "modified": "2026-07-17T09:16:19",
+ "link": "https://www.daiso-sangyo.co.jp/item/49539",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480667591",
+   "name": "オレンジ",
+   "group": "ダークカラーノート(A5、方眼5mm、60ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480667607",
+   "name": "グリーン",
+   "group": "ダークカラーノート(A5、方眼5mm、60ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480667614",
+   "name": "ブラック",
+   "group": "ダークカラーノート(A5、方眼5mm、60ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

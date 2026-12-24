@@ -1,0 +1,63 @@
+{
+ "id": 27547,
+ "title": "推しの子",
+ "date": "2023-12-25T11:40:50",
+ "modified": "2023-12-28T11:41:48",
+ "link": "https://www.daiso-sangyo.co.jp/item/27547",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582364522191",
+   "name": "",
+   "group": "紙コースター",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364522221",
+   "name": "",
+   "group": "アクリルキーホルダー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364522245",
+   "name": "",
+   "group": "缶バッジ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

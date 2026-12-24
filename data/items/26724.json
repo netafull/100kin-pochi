@@ -1,0 +1,37 @@
+{
+ "id": 26724,
+ "title": "日清チキンラーメン",
+ "date": "2023-11-04T18:00:00",
+ "modified": "2023-11-01T12:14:02",
+ "link": "https://www.daiso-sangyo.co.jp/item/26724",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4902105115176",
+   "name": "",
+   "group": "日清 鍋〆チキンラーメン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

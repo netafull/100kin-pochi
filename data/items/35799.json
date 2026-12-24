@@ -1,0 +1,50 @@
+{
+ "id": 35799,
+ "title": "ウッドオーナメント",
+ "date": "2024-12-12T18:00:33",
+ "modified": "2024-12-11T14:56:18",
+ "link": "https://www.daiso-sangyo.co.jp/item/35799",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480521756",
+   "name": "",
+   "group": "ウッドボールオーナメントキット",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480521749",
+   "name": "",
+   "group": "ウッドオーナメントキット",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

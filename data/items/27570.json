@@ -1,0 +1,50 @@
+{
+ "id": 27570,
+ "title": "浮かせるスポンジ ホルダー",
+ "date": "2023-12-30T12:00:06",
+ "modified": "2023-12-28T13:43:30",
+ "link": "https://www.daiso-sangyo.co.jp/item/27570",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582147277843",
+   "name": "",
+   "group": "クリア",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582147277836",
+   "name": "",
+   "group": "ブラック",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

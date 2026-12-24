@@ -1,0 +1,76 @@
+{
+ "id": 49006,
+ "title": "お祭りはっぴ",
+ "date": "2026-06-21T12:00:00",
+ "modified": "2026-06-25T11:04:19",
+ "link": "https://www.daiso-sangyo.co.jp/item/49006",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480749655",
+   "name": "赤",
+   "group": "お祭りはっぴ 大人用",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480749662",
+   "name": "青",
+   "group": "お祭りはっぴ 大人用",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480749686",
+   "name": "赤",
+   "group": "お祭りはっぴ 子供用",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480749679",
+   "name": "青",
+   "group": "お祭りはっぴ 子供用",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

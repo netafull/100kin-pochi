@@ -1,0 +1,89 @@
+{
+ "id": 46889,
+ "title": "ビッグシュシュ",
+ "date": "2026-03-09T12:00:53",
+ "modified": "2026-03-10T11:25:30",
+ "link": "https://www.daiso-sangyo.co.jp/item/46889",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550746015425",
+   "name": "連チャーム付",
+   "group": "ビッグシュシュ(オーガンジー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746015401",
+   "name": "連パール調チャーム付",
+   "group": "ビッグシュシュ(オーガンジー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746015418",
+   "name": "モチーフチャーム付",
+   "group": "ビッグシュシュ(オーガンジー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746015432",
+   "name": "サテン調",
+   "group": "ビッグシュシュ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746015395",
+   "name": "ラインストーン、パール調チャーム付",
+   "group": "ボリュームシュシュ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,76 @@
+{
+ "id": 45430,
+ "title": "お小遣い帳風メモ",
+ "date": "2026-01-23T12:00:09",
+ "modified": "2026-01-23T11:44:47",
+ "link": "https://www.daiso-sangyo.co.jp/item/45430",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480570778",
+   "name": "レトロポップなねこ柄、緑",
+   "group": "お小遣い帳風メモ(32ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480570815",
+   "name": "レトロポップなねこ柄、オレンジ",
+   "group": "お小遣い帳風メモ(32ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480570754",
+   "name": "フワフワ柄、スター、カラー、ピンク",
+   "group": "お小遣い帳風メモ(32ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480570761",
+   "name": "フワフワ柄、セレーネ、カラー、紫",
+   "group": "お小遣い帳風メモ(32ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

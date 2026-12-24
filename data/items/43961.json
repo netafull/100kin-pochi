@@ -1,0 +1,63 @@
+{
+ "id": 43961,
+ "title": "デコパーツ(フード)",
+ "date": "2025-11-15T18:00:31",
+ "modified": "2025-11-12T11:10:42",
+ "link": "https://www.daiso-sangyo.co.jp/item/43961",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582615465086",
+   "name": "パン",
+   "group": "デコパーツ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582615465109",
+   "name": "洋食",
+   "group": "デコパーツ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582615465116",
+   "name": "中華料理",
+   "group": "デコパーツ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

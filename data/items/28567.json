@@ -1,0 +1,76 @@
+{
+ "id": 28567,
+ "title": "消臭刑事",
+ "date": "2024-03-06T18:00:03",
+ "modified": "2024-03-06T10:47:22",
+ "link": "https://www.daiso-sangyo.co.jp/item/28567",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480260747",
+   "name": "",
+   "group": "防臭刑事 全4種",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480260730",
+   "name": "",
+   "group": "防臭刑事 全4種 25×17cm、12枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480260723",
+   "name": "",
+   "group": "防臭刑事 全4種 30×20cm、10枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480260716",
+   "name": "",
+   "group": "防臭刑事 全4種 35×25cm、6枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

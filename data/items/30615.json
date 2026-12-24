@@ -1,0 +1,50 @@
+{
+ "id": 30615,
+ "title": "エヴァンゲリオン",
+ "date": "2024-06-01T19:24:03",
+ "modified": "2024-06-03T19:27:40",
+ "link": "https://www.daiso-sangyo.co.jp/item/30615",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480469829",
+   "name": "",
+   "group": "アルミサンシェード、スタンダード 130cm×68cm",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480469812",
+   "name": "",
+   "group": "アルミサンシェード、ジュニア 130cm×55cm",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

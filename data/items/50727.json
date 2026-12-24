@@ -1,0 +1,102 @@
+{
+ "id": 50727,
+ "title": "枕に貼るアロマシール",
+ "date": "2026-09-09T18:00:00",
+ "modified": "2026-09-09T15:35:06",
+ "link": "https://www.daiso-sangyo.co.jp/item/50727",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480582214",
+   "name": "カモミール",
+   "group": "枕に貼るアロマシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480582221",
+   "name": "ラベンダー",
+   "group": "枕に貼るアロマシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480582252",
+   "name": "ゼラニウム",
+   "group": "枕に貼るアロマシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480582238",
+   "name": "ジャスミン",
+   "group": "枕に貼るアロマシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480582245",
+   "name": "白檀",
+   "group": "枕に貼るアロマシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480582269",
+   "name": "サボン",
+   "group": "枕に貼るアロマシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

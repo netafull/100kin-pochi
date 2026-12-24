@@ -1,0 +1,37 @@
+{
+ "id": 47892,
+ "title": "幽☆遊☆白書ラバーフィギュア",
+ "date": "2026-04-24T12:00:42",
+ "modified": "2026-04-24T10:32:55",
+ "link": "https://www.daiso-sangyo.co.jp/item/47892",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4903320169616",
+   "name": "ラバーフィギュア",
+   "group": "幽☆遊☆白書",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

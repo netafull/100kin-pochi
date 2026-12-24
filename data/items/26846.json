@@ -1,0 +1,37 @@
+{
+ "id": 26846,
+ "title": "宮崎辛麺",
+ "date": "2023-11-12T12:00:02",
+ "modified": "2023-11-09T10:23:47",
+ "link": "https://www.daiso-sangyo.co.jp/item/26846",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4901071241544",
+   "name": "",
+   "group": "エースコック 響監修 宮崎辛麺 激辛 37g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

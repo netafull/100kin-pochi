@@ -1,0 +1,180 @@
+{
+ "id": 46413,
+ "title": "タオル・キーホルダー",
+ "date": "2026-02-09T18:00:51",
+ "modified": "2026-02-18T11:10:38",
+ "link": "https://www.daiso-sangyo.co.jp/item/46413",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480942650",
+   "name": "くま、くるま",
+   "group": "プリントタオル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480942667",
+   "name": "きょうりゅう",
+   "group": "プリントタオル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480942674",
+   "name": "ギンガムリボン、ハートロゴ",
+   "group": "プリントタオル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480942711",
+   "name": "きょうりゅう、のりもの",
+   "group": "ループ付タオル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480942728",
+   "name": "くま、フラワー",
+   "group": "ループ付タオル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480942735",
+   "name": "うみのいきもの",
+   "group": "ループ付タオル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480942759",
+   "name": "くま、ドーナツ",
+   "group": "ふわふわ刺繍入ループ付タオル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480942742",
+   "name": "ペンギン、さめ",
+   "group": "ふわふわ刺繍入ループ付タオル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480946436",
+   "name": "うみのいきもの",
+   "group": "ふわふわプリントタオル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480946429",
+   "name": "くま、リボン",
+   "group": "ふわふわプリントタオル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480942636",
+   "name": "カードケース(きょうりゅう、ギンガムリボン)",
+   "group": "ふわふわプリントタオル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480942780",
+   "name": "反射お名前キーホルダー(きょうりゅう、さめ)",
+   "group": "ふわふわプリントタオル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

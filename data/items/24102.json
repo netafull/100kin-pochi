@@ -1,0 +1,63 @@
+{
+ "id": 24102,
+ "title": "ダブルリング",
+ "date": "2023-06-12T12:00:08",
+ "modified": "2023-06-06T16:10:46",
+ "link": "https://www.daiso-sangyo.co.jp/item/24102",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "8801077375105",
+   "name": "",
+   "group": "ジンジュ ダブルリングクアトロチーズ 45g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "8801077375204",
+   "name": "",
+   "group": "ジンジュ ダブルリング コーン&スイートチーズ 45g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "8801077375303",
+   "name": "",
+   "group": "ジンジュ ダブルリング スパイシーチーズ 45g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

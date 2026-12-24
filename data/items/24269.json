@@ -1,0 +1,63 @@
+{
+ "id": 24269,
+ "title": "アイデイト リキッドアイシャドウ",
+ "date": "2023-06-19T12:00:44",
+ "modified": "2023-06-14T10:40:59",
+ "link": "https://www.daiso-sangyo.co.jp/item/24269",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4974012061068",
+   "name": "",
+   "group": "アイデイト リキッドアイシャドウ01",
+   "price": {
+    "excl_min": 150,
+    "excl_max": 150,
+    "incl_min": 165,
+    "incl_max": 165,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4974012061075",
+   "name": "",
+   "group": "アイデイト リキッドアイシャドウ02",
+   "price": {
+    "excl_min": 150,
+    "excl_max": 150,
+    "incl_min": 165,
+    "incl_max": 165,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4974012061082",
+   "name": "",
+   "group": "アイデイト リキッドアイシャドウ03",
+   "price": {
+    "excl_min": 150,
+    "excl_max": 150,
+    "incl_min": 165,
+    "incl_max": 165,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 150,
+   "excl_max": 150,
+   "incl_min": 165,
+   "incl_max": 165,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

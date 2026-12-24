@@ -1,0 +1,37 @@
+{
+ "id": 25258,
+ "title": "ギアバッグ",
+ "date": "2023-08-24T12:00:40",
+ "modified": "2023-08-24T10:46:29",
+ "link": "https://www.daiso-sangyo.co.jp/item/25258",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480281230",
+   "name": "",
+   "group": "ギアバッグ",
+   "price": {
+    "excl_min": 1000,
+    "excl_max": 1000,
+    "incl_min": 1100,
+    "incl_max": 1100,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 1000,
+   "excl_max": 1000,
+   "incl_min": 1100,
+   "incl_max": 1100,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

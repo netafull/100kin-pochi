@@ -1,0 +1,102 @@
+{
+ "id": 46796,
+ "title": "レターセット",
+ "date": "2026-03-03T12:00:06",
+ "modified": "2026-03-03T09:47:09",
+ "link": "https://www.daiso-sangyo.co.jp/item/46796",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480704906",
+   "name": "ディズニープリンセス",
+   "group": "レターセット",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480704913",
+   "name": "トイ・ストーリー",
+   "group": "レターセット",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480438863",
+   "name": "くまのプーさん",
+   "group": "レターセット",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480438870",
+   "name": "ダンボ",
+   "group": "レターセット",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480438887",
+   "name": "101匹わんちゃん",
+   "group": "レターセット",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480438894",
+   "name": "ミッキー&ミニー",
+   "group": "レターセット",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

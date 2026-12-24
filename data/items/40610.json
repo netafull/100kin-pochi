@@ -1,0 +1,50 @@
+{
+ "id": 40610,
+ "title": "パンパースおやすみパンツ",
+ "date": "2025-07-11T12:00:47",
+ "modified": "2025-07-10T15:46:02",
+ "link": "https://www.daiso-sangyo.co.jp/item/40610",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4987176238344",
+   "name": "L3枚(9-14kg)",
+   "group": "パンパースおやすみパンツ/ トライアルパック",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4987176238313",
+   "name": "ビッグ3枚(12-17kg)",
+   "group": "パンパースおやすみパンツ/ トライアルパック",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

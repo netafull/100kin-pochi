@@ -1,0 +1,63 @@
+{
+ "id": 28496,
+ "title": "姫様拷問の時間です",
+ "date": "2024-03-01T18:00:34",
+ "modified": "2024-02-28T16:14:06",
+ "link": "https://www.daiso-sangyo.co.jp/item/28496",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582138607994",
+   "name": "",
+   "group": "ダイカットふせんガム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138608007",
+   "name": "",
+   "group": "やわらかクリアキーホルダーガム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138608014",
+   "name": "",
+   "group": "ダイカットクリアステッカーガム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

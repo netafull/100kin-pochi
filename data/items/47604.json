@@ -1,0 +1,63 @@
+{
+ "id": 47604,
+ "title": "ゴミガード",
+ "date": "2026-04-06T09:00:14",
+ "modified": "2026-04-07T10:16:43",
+ "link": "https://www.daiso-sangyo.co.jp/item/47604",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480957647",
+   "name": "洗面台のつまめるゴミガード(王冠型)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480957630",
+   "name": "お風呂のつまめるゴミガード",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480957586",
+   "name": "お風呂の花柄くるくるゴミガード",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,37 @@
+{
+ "id": 46564,
+ "title": "僕のヒーローアカデミア",
+ "date": "2026-02-25T18:00:54",
+ "modified": "2026-02-24T16:56:12",
+ "link": "https://www.daiso-sangyo.co.jp/item/46564",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4573630330107",
+   "name": "ラバーフィギュア",
+   "group": "僕のヒーローアカデミア",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

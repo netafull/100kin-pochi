@@ -1,0 +1,102 @@
+{
+ "id": 46597,
+ "title": "ソフィーチェ&プチリュバン",
+ "date": "2026-02-22T15:00:24",
+ "modified": "2026-02-25T10:26:34",
+ "link": "https://www.daiso-sangyo.co.jp/item/46597",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480897912",
+   "name": "オフホワイト",
+   "group": "毛糸(プチリュバン)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480658704",
+   "name": "ブラック",
+   "group": "毛糸(プチリュバン)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480658728",
+   "name": "ブルー",
+   "group": "毛糸(プチリュバン)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480897899",
+   "name": "アイボリー",
+   "group": "毛糸(ソフィーチェ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480897882",
+   "name": "チャコールグレー",
+   "group": "毛糸(ソフィーチェ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480658766",
+   "name": "ピンク",
+   "group": "毛糸(ソフィーチェ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

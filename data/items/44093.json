@@ -1,0 +1,63 @@
+{
+ "id": 44093,
+ "title": "はじめの一歩",
+ "date": "2025-11-21T12:00:30",
+ "modified": "2025-11-20T11:30:52",
+ "link": "https://www.daiso-sangyo.co.jp/item/44093",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582138609745",
+   "name": "ダイカットクリアステッカーガム",
+   "group": "はじめの一歩",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138609752",
+   "name": "ベストバウトポストカードガム",
+   "group": "はじめの一歩",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138609738",
+   "name": "ポスターアートステッカーガム",
+   "group": "はじめの一歩",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

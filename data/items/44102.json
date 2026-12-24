@@ -1,0 +1,23 @@
+{
+ "id": 44102,
+ "title": "ペットベット",
+ "date": "2025-11-23T12:00:01",
+ "modified": "2025-11-20T13:14:06",
+ "link": "https://www.daiso-sangyo.co.jp/item/44102",
+ "has_detail": true,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 1000,
+   "incl_min": 330,
+   "incl_max": 1100,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

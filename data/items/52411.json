@@ -1,0 +1,63 @@
+{
+ "id": 52411,
+ "title": "キティ プチバスケット",
+ "date": "2026-11-29T18:00:00",
+ "modified": "2026-12-04T15:35:32",
+ "link": "https://www.daiso-sangyo.co.jp/item/52411",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4580841640000",
+   "name": "ホワイト",
+   "group": "フェイスプチバスケットキーホルダー キティ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580841640017",
+   "name": "ピンク",
+   "group": "フェイスプチバスケットキーホルダー キティ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580841640024",
+   "name": "ブラウン",
+   "group": "フェイスプチバスケットキーホルダー キティ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

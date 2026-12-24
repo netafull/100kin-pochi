@@ -1,0 +1,50 @@
+{
+ "id": 39815,
+ "title": "フラワーブーケアイテム",
+ "date": "2025-06-07T18:00:21",
+ "modified": "2025-06-04T09:42:31",
+ "link": "https://www.daiso-sangyo.co.jp/item/39815",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480600215",
+   "name": "ガーベラチューリップブーケ",
+   "group": "",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480600222",
+   "name": "ダリアブーケ",
+   "group": "",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

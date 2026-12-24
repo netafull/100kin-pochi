@@ -1,0 +1,63 @@
+{
+ "id": 41497,
+ "title": "毛糸(ムーンフロスト)",
+ "date": "2025-08-13T12:00:57",
+ "modified": "2025-08-12T11:05:43",
+ "link": "https://www.daiso-sangyo.co.jp/item/41497",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480759180",
+   "name": "(クリーム)",
+   "group": "毛糸(ムーンフロスト)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759197",
+   "name": "(チャコールグレー)",
+   "group": "毛糸(ムーンフロスト)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759203",
+   "name": "(ライラック)",
+   "group": "毛糸(ムーンフロスト)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

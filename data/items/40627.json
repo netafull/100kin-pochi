@@ -1,0 +1,76 @@
+{
+ "id": 40627,
+ "title": "日焼け止めジェル",
+ "date": "2025-07-13T12:00:56",
+ "modified": "2025-07-10T15:51:00",
+ "link": "https://www.daiso-sangyo.co.jp/item/40627",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4589436700273",
+   "name": "トーンアップ",
+   "group": "日焼け止めジェル",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4589436700280",
+   "name": "モイスト",
+   "group": "日焼け止めジェル",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4589436700266",
+   "name": "タッチアップ",
+   "group": "日焼け止めジェル",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4589436700297",
+   "name": "C&M",
+   "group": "日焼け止めジェル",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

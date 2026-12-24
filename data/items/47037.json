@@ -1,0 +1,141 @@
+{
+ "id": 47037,
+ "title": "バッグパーツ",
+ "date": "2026-03-16T18:00:43",
+ "modified": "2026-03-16T14:09:53",
+ "link": "https://www.daiso-sangyo.co.jp/item/47037",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480715780",
+   "name": "クリア",
+   "group": "バッグパーツ(円型)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480715803",
+   "name": "ブラウン、グレー",
+   "group": "バッグパーツ(円型)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480715810",
+   "name": "ピンク、ネイビー",
+   "group": "バッグパーツ(円型)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480715797",
+   "name": "クリア",
+   "group": "バッグパーツ(正方形、長方形)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480715827",
+   "name": "ブラウン、グレー",
+   "group": "バッグパーツ(正方形、長方形)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480715834",
+   "name": "ピンク、ネイビー",
+   "group": "バッグパーツ(正方形、長方形)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480715841",
+   "name": "クリア",
+   "group": "バッグパーツ(楕円形、長方形)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480715858",
+   "name": "ブラウン、グレー",
+   "group": "バッグパーツ(楕円形、長方形)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480715865",
+   "name": "ピンク、ネイビー",
+   "group": "バッグパーツ(楕円形、長方形)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

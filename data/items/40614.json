@@ -1,0 +1,52 @@
+{
+ "id": 40614,
+ "title": "粘土用保存袋",
+ "date": "2025-07-12T12:00:07",
+ "modified": "2025-07-10T15:47:54",
+ "link": "https://www.daiso-sangyo.co.jp/item/40614",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480723020",
+   "name": "15.8x10.5cm",
+   "group": "粘土用保存袋",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480723030",
+   "name": "18.8cmx15.4cm",
+   "group": "粘土用保存袋",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [
+  "4550480723030"
+ ],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

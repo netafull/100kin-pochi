@@ -1,0 +1,23 @@
+{
+ "id": 27551,
+ "title": "サンリオ",
+ "date": "2023-12-27T11:42:51",
+ "modified": "2023-12-28T13:18:00",
+ "link": "https://www.daiso-sangyo.co.jp/item/27551",
+ "has_detail": false,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 300,
+   "incl_min": 110,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

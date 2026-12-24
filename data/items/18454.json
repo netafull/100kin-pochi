@@ -1,0 +1,23 @@
+{
+ "id": 18454,
+ "title": "ハロウィングッズ",
+ "date": "2022-08-29T09:00:05",
+ "modified": "2022-08-26T16:17:22",
+ "link": "https://www.daiso-sangyo.co.jp/item/18454",
+ "has_detail": false,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 200,
+   "incl_min": 110,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

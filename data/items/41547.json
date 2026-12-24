@@ -1,0 +1,37 @@
+{
+ "id": 41547,
+ "title": "おなまえ上手",
+ "date": "2025-08-14T15:00:08",
+ "modified": "2025-08-14T11:25:25",
+ "link": "https://www.daiso-sangyo.co.jp/item/41547",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4902505684951",
+   "name": "名前ペン おなまえ上手 ブラック",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,76 @@
+{
+ "id": 36728,
+ "title": "オーバルネイルシール(サクラ)",
+ "date": "2025-02-03T18:00:10",
+ "modified": "2025-01-29T15:55:40",
+ "link": "https://www.daiso-sangyo.co.jp/item/36728",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480678726",
+   "name": "サクラグリッター",
+   "group": "オーバルネイルシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480678740",
+   "name": "サクラフレンチ",
+   "group": "オーバルネイルシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480678733",
+   "name": "サクラフレーム",
+   "group": "オーバルネイルシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480678719",
+   "name": "サクラクリア",
+   "group": "オーバルネイルシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,50 @@
+{
+ "id": 29392,
+ "title": "サバチツナチ",
+ "date": "2024-04-23T12:00:31",
+ "modified": "2024-04-17T15:50:49",
+ "link": "https://www.daiso-sangyo.co.jp/item/29392",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4946763093759",
+   "name": "",
+   "group": "サバチマルコメみそ風味",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4946763093742",
+   "name": "",
+   "group": "ツナチツナマヨ風味",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

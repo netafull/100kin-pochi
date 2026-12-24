@@ -1,0 +1,63 @@
+{
+ "id": 47248,
+ "title": "炎炎ノ消防隊",
+ "date": "2026-03-25T12:00:25",
+ "modified": "2026-03-25T09:43:43",
+ "link": "https://www.daiso-sangyo.co.jp/item/47248",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4580818490171",
+   "name": "にこいち!クリアステッカーガム",
+   "group": "炎炎ノ消防隊Vo1.2",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580818490195",
+   "name": "IDショットステッカーガム",
+   "group": "炎炎ノ消防隊Vo1.2",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580818490188",
+   "name": "スナップショットガム",
+   "group": "炎炎ノ消防隊Vo1.2",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

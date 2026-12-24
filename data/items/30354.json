@@ -1,0 +1,37 @@
+{
+ "id": 30354,
+ "title": "フラワーホルダー",
+ "date": "2024-05-16T18:00:51",
+ "modified": "2024-05-23T14:24:35",
+ "link": "https://www.daiso-sangyo.co.jp/item/30354",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480420301",
+   "name": "",
+   "group": "フラワーホルダー(クリップ式4個&開閉式2個)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

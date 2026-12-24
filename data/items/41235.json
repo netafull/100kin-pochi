@@ -1,0 +1,102 @@
+{
+ "id": 41235,
+ "title": "丸芯アイブロー",
+ "date": "2025-08-04T12:00:23",
+ "modified": "2025-08-01T09:59:41",
+ "link": "https://www.daiso-sangyo.co.jp/item/41235",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4549892097584",
+   "name": "グレー",
+   "group": "オートアイブロー【既存商品】",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4549892097591",
+   "name": "ブラウン",
+   "group": "オートアイブロー【既存商品】",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4549892097607",
+   "name": "ダークブラウン",
+   "group": "オートアイブロー【既存商品】",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480637273",
+   "name": "グレー",
+   "group": "丸芯アイブロー【リニューアル商品】",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480637280",
+   "name": "ブラウン",
+   "group": "丸芯アイブロー【リニューアル商品】",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480637297",
+   "name": "ダークブラウン",
+   "group": "丸芯アイブロー【リニューアル商品】",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

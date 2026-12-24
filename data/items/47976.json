@@ -1,0 +1,102 @@
+{
+ "id": 47976,
+ "title": "カラーリングミニレターセット",
+ "date": "2026-05-04T12:00:55",
+ "modified": "2026-05-01T16:27:06",
+ "link": "https://www.daiso-sangyo.co.jp/item/47976",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480663531",
+   "name": "コットン",
+   "group": "カラーリングミニレターセット",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480663548",
+   "name": "パール紙",
+   "group": "カラーリングミニレターセット",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480663555",
+   "name": "伊予和紙",
+   "group": "カラーリングミニレターセット",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480663562",
+   "name": "エンボス",
+   "group": "カラーリングミニレターセット",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480663579",
+   "name": "小花",
+   "group": "カラーリングミニレターセット",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480663586",
+   "name": "クラフト",
+   "group": "カラーリングミニレターセット",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

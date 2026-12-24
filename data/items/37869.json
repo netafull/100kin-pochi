@@ -1,0 +1,102 @@
+{
+ "id": 37869,
+ "title": "フェアリア",
+ "date": "2025-03-15T20:00:11",
+ "modified": "2025-03-11T15:14:10",
+ "link": "https://www.daiso-sangyo.co.jp/item/37869",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480658667",
+   "name": "ラベンダーモーブ",
+   "group": "毛糸(フェアリア)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480658643",
+   "name": "スチールグレー",
+   "group": "毛糸(フェアリア)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480658650",
+   "name": "レインブルー",
+   "group": "毛糸(フェアリア)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480658674",
+   "name": "オールドローズ",
+   "group": "毛糸(フェアリア)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480658681",
+   "name": "ハニーイエロー",
+   "group": "毛糸(フェアリア)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480658698",
+   "name": "ミルキーホワイト",
+   "group": "毛糸(フェアリア)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

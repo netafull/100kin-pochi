@@ -1,0 +1,76 @@
+{
+ "id": 39518,
+ "title": "スポーツボールビーズ",
+ "date": "2025-05-24T12:00:35",
+ "modified": "2025-05-22T14:11:38",
+ "link": "https://www.daiso-sangyo.co.jp/item/39518",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480537955",
+   "name": "バスケットボール 約11mm 12個",
+   "group": "スポーツボールビーズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480537986",
+   "name": "テニス 10個",
+   "group": "スポーツボールビーズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480537948",
+   "name": "野球 約12mm 12個",
+   "group": "スポーツボールビーズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480537962",
+   "name": "サッカー 12個",
+   "group": "スポーツボールビーズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

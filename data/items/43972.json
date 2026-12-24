@@ -1,0 +1,63 @@
+{
+ "id": 43972,
+ "title": "傘デコレーションシール",
+ "date": "2025-11-17T12:00:49",
+ "modified": "2025-11-12T11:17:08",
+ "link": "https://www.daiso-sangyo.co.jp/item/43972",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480833859",
+   "name": "めじるし1",
+   "group": "傘デコレーションシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480833866",
+   "name": "めじるし2",
+   "group": "傘デコレーションシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480833873",
+   "name": "フルーツソーダ",
+   "group": "傘デコレーションシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

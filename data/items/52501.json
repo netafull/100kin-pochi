@@ -1,0 +1,50 @@
+{
+ "id": 52501,
+ "title": "味源 杏仁豆腐&豆花の素",
+ "date": "2026-12-09T12:00:00",
+ "modified": "2026-12-09T15:12:14",
+ "link": "https://www.daiso-sangyo.co.jp/item/52501",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4946763094954",
+   "name": "杏仁豆腐の素 20g",
+   "group": "味源",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4946763094961",
+   "name": "豆花の素 18g",
+   "group": "味源",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

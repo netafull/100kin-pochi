@@ -1,0 +1,37 @@
+{
+ "id": 47940,
+ "title": "&.ボディシート(お肌にやさしい)",
+ "date": "2026-04-29T18:00:12",
+ "modified": "2026-04-28T11:16:20",
+ "link": "https://www.daiso-sangyo.co.jp/item/47940",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480937113",
+   "name": "&.ボディシート(お肌にやさしい、20枚)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

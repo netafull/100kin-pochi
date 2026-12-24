@@ -1,0 +1,37 @@
+{
+ "id": 32475,
+ "title": "ブシロードトレーディングカードコレクションクリア アズールレーンvol.1",
+ "date": "2024-08-15T12:00:24",
+ "modified": "2024-08-14T16:01:09",
+ "link": "https://www.daiso-sangyo.co.jp/item/32475",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4573592716483",
+   "name": "",
+   "group": "ブシロード トレーディングカード コレクションクリア アズールレーンvol.1",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

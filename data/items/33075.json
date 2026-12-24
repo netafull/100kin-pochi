@@ -1,0 +1,37 @@
+{
+ "id": 33075,
+ "title": "LEDタッチランタン",
+ "date": "2024-09-15T12:00:50",
+ "modified": "2024-09-11T15:08:09",
+ "link": "https://www.daiso-sangyo.co.jp/item/33075",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4971275816527",
+   "name": "",
+   "group": "LEDタッチランタン",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

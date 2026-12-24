@@ -1,0 +1,39 @@
+{
+ "id": 47743,
+ "title": "バッグパーツ2",
+ "date": "2026-04-15T12:00:51",
+ "modified": "2026-04-16T10:58:41",
+ "link": "https://www.daiso-sangyo.co.jp/item/47743",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480219868",
+   "name": "ライラック",
+   "group": "アクリル毛糸(抗菌防臭、ソフト)",
+   "price": null
+  },
+  {
+   "jan": "4550480219851",
+   "name": "ライトイエロー",
+   "group": "アクリル毛糸(抗菌防臭、ソフト)",
+   "price": null
+  },
+  {
+   "jan": "4550480635309",
+   "name": "ミントグリーン",
+   "group": "抗菌防臭アクリル毛糸",
+   "price": null
+  },
+  {
+   "jan": "4550480715810",
+   "name": "円型、ピンク、ネイビー",
+   "group": "バッグパーツ",
+   "price": null
+  }
+ ],
+ "prices": [],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

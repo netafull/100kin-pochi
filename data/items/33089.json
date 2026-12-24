@@ -1,0 +1,63 @@
+{
+ "id": 33089,
+ "title": "ホワイトボード カレンダー",
+ "date": "2024-09-19T18:00:57",
+ "modified": "2024-09-11T16:27:23",
+ "link": "https://www.daiso-sangyo.co.jp/item/33089",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480543154",
+   "name": "",
+   "group": "卓上Wリングカレンダー(ホワイトボードメモ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480538884",
+   "name": "",
+   "group": "A3",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480538877",
+   "name": "",
+   "group": "A4",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 300,
+   "incl_min": 110,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

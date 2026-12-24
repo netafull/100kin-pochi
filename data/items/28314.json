@@ -1,0 +1,50 @@
+{
+ "id": 28314,
+ "title": "揉んでほぐせる調味料ストッカー",
+ "date": "2024-02-23T18:00:46",
+ "modified": "2024-02-21T18:00:27",
+ "link": "https://www.daiso-sangyo.co.jp/item/28314",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4905687353387",
+   "name": "",
+   "group": "揉んでほぐせる調味料ストッカー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4905687353370",
+   "name": "",
+   "group": "揉んでほぐせる調味料ボトル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

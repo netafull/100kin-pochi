@@ -1,0 +1,50 @@
+{
+ "id": 48424,
+ "title": "COBライトPro",
+ "date": "2026-05-26T18:00:06",
+ "modified": "2026-05-27T10:15:49",
+ "link": "https://www.daiso-sangyo.co.jp/item/48424",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4971275815285",
+   "name": "サークル",
+   "group": "充電式COBライトPro",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4971275815308",
+   "name": "トライアングル",
+   "group": "充電式COBライトPro",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

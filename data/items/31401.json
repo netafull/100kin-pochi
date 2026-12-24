@@ -1,0 +1,76 @@
+{
+ "id": 31401,
+ "title": "充電式COBライト",
+ "date": "2024-06-27T18:00:48",
+ "modified": "2024-06-27T14:45:17",
+ "link": "https://www.daiso-sangyo.co.jp/item/31401",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4971275815278",
+   "name": "",
+   "group": "充電式COBライト",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4971275816343",
+   "name": "",
+   "group": "充電式COBライト",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4971275816350",
+   "name": "",
+   "group": "充電式COBライト",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4971275816367",
+   "name": "",
+   "group": "充電式COBライト",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

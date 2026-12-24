@@ -1,0 +1,63 @@
+{
+ "id": 46729,
+ "title": "オーバルネイルシール",
+ "date": "2026-02-28T18:00:52",
+ "modified": "2026-02-27T10:31:51",
+ "link": "https://www.daiso-sangyo.co.jp/item/46729",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480672441",
+   "name": "グリッター",
+   "group": "オーバルネイルシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480672434",
+   "name": "ベア",
+   "group": "オーバルネイルシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480672427",
+   "name": "ハート",
+   "group": "オーバルネイルシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

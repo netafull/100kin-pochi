@@ -1,0 +1,37 @@
+{
+ "id": 27557,
+ "title": "お風呂排水溝ブラシ",
+ "date": "2023-12-29T12:00:53",
+ "modified": "2023-12-28T13:25:27",
+ "link": "https://www.daiso-sangyo.co.jp/item/27557",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480423951",
+   "name": "",
+   "group": "水切れの良いお風呂の排水口ブラシ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,128 @@
+{
+ "id": 37857,
+ "title": "ディズニー ガスレンジパネル",
+ "date": "2025-03-15T12:00:29",
+ "modified": "2025-03-11T15:11:45",
+ "link": "https://www.daiso-sangyo.co.jp/item/37857",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480642826",
+   "name": "120×35cm",
+   "group": "システムキッチン用アルミパネル くまのプーさん",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 300,
+    "incl_min": 220,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480642833",
+   "name": "120×35cm",
+   "group": "システムキッチン用アルミパネル ミッキーマウス",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 300,
+    "incl_min": 220,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480642871",
+   "name": "76×32cm",
+   "group": "ガスコンロ用アルミパネル ミッキーマウス",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 300,
+    "incl_min": 220,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480642840",
+   "name": "70×39cm",
+   "group": "ガスコンロ用アルミパネル ミッキーマウス",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 300,
+    "incl_min": 220,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480642796",
+   "name": "120×50cm",
+   "group": "ガスコンロ用アルミパネル ミッキーマウス",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 300,
+    "incl_min": 220,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480642864",
+   "name": "76×32cm",
+   "group": "ガスコンロ用アルミパネル くまのプーさん",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 300,
+    "incl_min": 220,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480642857",
+   "name": "70×39cm",
+   "group": "ガスコンロ用アルミパネル くまのプーさん",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 300,
+    "incl_min": 220,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480642819",
+   "name": "120×50cm",
+   "group": "ガスコンロ用アルミパネル くまのプーさん",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 300,
+    "incl_min": 220,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 300,
+   "incl_min": 220,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

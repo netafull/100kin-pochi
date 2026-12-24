@@ -1,0 +1,105 @@
+{
+ "id": 37545,
+ "title": "突板MDF",
+ "date": "2025-03-03T18:00:02",
+ "modified": "2025-03-03T12:57:42",
+ "link": "https://www.daiso-sangyo.co.jp/item/37545",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480428284",
+   "name": "100x100x6mm 4枚 WM-5",
+   "group": "突板MDF ウォールナット、オーク",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480428277",
+   "name": "450x200x9mm WM-6",
+   "group": "突板MDF ウォールナット、オーク",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480428260",
+   "name": "400x300x6mm WM-7",
+   "group": "突板MDF ウォールナット、オーク",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480428253",
+   "name": "600x300x9mm WM-8",
+   "group": "突板MDF ウォールナット、オーク",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480428246",
+   "name": "500x250x10mm WM-9",
+   "group": "突板MDF ウォールナット、オーク",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,76 @@
+{
+ "id": 44113,
+ "title": "コカ・コーラ(ステッカー)",
+ "date": "2025-11-26T18:00:21",
+ "modified": "2025-11-20T13:27:31",
+ "link": "https://www.daiso-sangyo.co.jp/item/44113",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480893525",
+   "name": "モバイルステッカーA(2枚)",
+   "group": "ステッカー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480893532",
+   "name": "モバイルステッカーB(2枚)",
+   "group": "ステッカー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480893549",
+   "name": "シートステッカーA",
+   "group": "ステッカー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480893556",
+   "name": "シートステッカーB",
+   "group": "ステッカー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

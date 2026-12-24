@@ -1,0 +1,37 @@
+{
+ "id": 52525,
+ "title": "はさめるスポンジ",
+ "date": "2026-12-01T12:00:00",
+ "modified": "2026-12-09T16:23:06",
+ "link": "https://www.daiso-sangyo.co.jp/item/52525",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480772363",
+   "name": "はさめるスポンジ",
+   "group": "",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

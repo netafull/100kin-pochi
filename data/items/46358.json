@@ -1,0 +1,63 @@
+{
+ "id": 46358,
+ "title": "リバティ",
+ "date": "2026-02-07T12:00:31",
+ "modified": "2026-02-17T11:19:06",
+ "link": "https://www.daiso-sangyo.co.jp/item/46358",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480644677",
+   "name": "LB1、アッシュグレー",
+   "group": "毛糸(リバティー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480644684",
+   "name": "LB2、ミルキーブラウン",
+   "group": "毛糸(リバティー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480898285",
+   "name": "LB4、ミッドナイトブルー",
+   "group": "毛糸(リバティー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

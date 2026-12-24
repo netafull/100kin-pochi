@@ -1,0 +1,63 @@
+{
+ "id": 42024,
+ "title": "おにぎりメーカー",
+ "date": "2025-09-05T12:00:24",
+ "modified": "2025-09-04T14:25:02",
+ "link": "https://www.daiso-sangyo.co.jp/item/42024",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480587066",
+   "name": "ごちそうおにぎりケース",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480587059",
+   "name": "ミニおにぎりメーカー",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480628660",
+   "name": "3色おにぎりメーカー",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

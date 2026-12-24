@@ -1,0 +1,71 @@
+{
+ "id": 46447,
+ "title": "アクセサリーボックス",
+ "date": "2026-02-13T18:00:09",
+ "modified": "2026-02-18T11:51:45",
+ "link": "https://www.daiso-sangyo.co.jp/item/46447",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480852201",
+   "name": "スタッキング用",
+   "group": "アクセサリーボックス",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480805153",
+   "name": "窓付",
+   "group": "アクセサリーボックス",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480805160",
+   "name": "ミラー付",
+   "group": "アクセサリーボックス",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

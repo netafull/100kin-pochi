@@ -1,0 +1,63 @@
+{
+ "id": 46547,
+ "title": "モチーフケース",
+ "date": "2026-02-21T12:00:41",
+ "modified": "2026-02-24T16:43:41",
+ "link": "https://www.daiso-sangyo.co.jp/item/46547",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480854465",
+   "name": "スノードットケース(アイフォ-ン用、15&14)",
+   "group": "",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480854458",
+   "name": "ドットケ-ス(アイフォ-ン用、15&14)",
+   "group": "",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480854441",
+   "name": "リボンモチ-フケ-ス(アイフォ-ン用、15&14)",
+   "group": "",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,115 @@
+{
+ "id": 51628,
+ "title": "チャンキーモール",
+ "date": "2026-10-11T12:00:00",
+ "modified": "2026-10-21T13:21:08",
+ "link": "https://www.daiso-sangyo.co.jp/item/51628",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480935874",
+   "name": "ミックスカラー",
+   "group": "モール(チャンキー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480935867",
+   "name": "キュートカラー",
+   "group": "モール(チャンキー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480935850",
+   "name": "ウォームカラー",
+   "group": "モール(チャンキー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480752853",
+   "name": "ナチュラルカラー",
+   "group": "シリコーンストラップ(うさぎ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480697970",
+   "name": "キュートカラー",
+   "group": "シリコーンストラップ(うさぎ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480698335",
+   "name": "ビタミンカラー",
+   "group": "リボン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480697888",
+   "name": "パステルカラー",
+   "group": "リボン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

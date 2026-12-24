@@ -1,0 +1,63 @@
+{
+ "id": 46693,
+ "title": "ハイキュー!!",
+ "date": "2026-02-26T18:00:54",
+ "modified": "2026-02-26T11:05:11",
+ "link": "https://www.daiso-sangyo.co.jp/item/46693",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4580818490201",
+   "name": "2セットクリアステッカーガム",
+   "group": "ハイキュー!!",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580818490218",
+   "name": "ポストカードガム",
+   "group": "ハイキュー!!",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580818490225",
+   "name": "ミニクリアファイルガム",
+   "group": "ハイキュー!!",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,63 @@
+{
+ "id": 42617,
+ "title": "ハロウィンネイルシール",
+ "date": "2025-09-22T12:00:57",
+ "modified": "2025-09-18T14:24:43",
+ "link": "https://www.daiso-sangyo.co.jp/item/42617",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480790282",
+   "name": "かぼちゃ",
+   "group": "ネイルシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480790275",
+   "name": "おばけ",
+   "group": "ネイルシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480790299",
+   "name": "フェイス",
+   "group": "ネイルシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

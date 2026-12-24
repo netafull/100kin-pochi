@@ -1,0 +1,63 @@
+{
+ "id": 27825,
+ "title": "カーズ",
+ "date": "2024-01-21T18:00:41",
+ "modified": "2024-01-17T10:44:30",
+ "link": "https://www.daiso-sangyo.co.jp/item/27825",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480441993",
+   "name": "",
+   "group": "底マチジップバッグ、4枚、12cm×18cm×5cm(カーズ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480440217",
+   "name": "",
+   "group": "底マチ巾着バッグ、65cm×50cm×12cm(カーズ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480441955",
+   "name": "",
+   "group": "底マチハンドルバッグ、3枚、27cm×18cm×8cm(カーズ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

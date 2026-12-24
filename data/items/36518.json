@@ -1,0 +1,89 @@
+{
+ "id": 36518,
+ "title": "「STREET FIGHTER」アイテム",
+ "date": "2025-01-27T18:00:32",
+ "modified": "2025-01-22T15:58:18",
+ "link": "https://www.daiso-sangyo.co.jp/item/36518",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582138606669",
+   "name": "ロゴクリアステッカー",
+   "group": "STREET FIGHTER",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138606690",
+   "name": "やわらかクリアキーホルダー",
+   "group": "STREET FIGHTER II",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364531384",
+   "name": "必殺技&ビリビリアクリルスタンド",
+   "group": "STREET FIGHTER II",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138606676",
+   "name": "キャラクタブルミラー",
+   "group": "STREET FIGHTER 6",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138606683",
+   "name": "クリアフォトカード",
+   "group": "STREET FIGHTER 6",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

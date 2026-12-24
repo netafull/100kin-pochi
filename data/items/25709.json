@@ -1,0 +1,37 @@
+{
+ "id": 25709,
+ "title": "新日本プロレス",
+ "date": "2023-09-14T18:00:35",
+ "modified": "2023-09-12T17:23:37",
+ "link": "https://www.daiso-sangyo.co.jp/item/25709",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4573592713307",
+   "name": "",
+   "group": "ブシロード トレーディングカード コレクション 新日本プロレス+STARDOM vol.2",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

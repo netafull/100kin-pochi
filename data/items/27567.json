@@ -1,0 +1,63 @@
+{
+ "id": 27567,
+ "title": "お米のプラスチック",
+ "date": "2023-12-29T18:00:38",
+ "modified": "2023-12-28T13:39:01",
+ "link": "https://www.daiso-sangyo.co.jp/item/27567",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480225432",
+   "name": "",
+   "group": "スタンドしゃもじ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480225449",
+   "name": "",
+   "group": "お米の計量カップ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480225456",
+   "name": "",
+   "group": "計量スプーン(2本)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

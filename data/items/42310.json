@@ -1,0 +1,102 @@
+{
+ "id": 42310,
+ "title": "カラフル毛糸",
+ "date": "2025-09-15T18:00:34",
+ "modified": "2025-09-12T10:24:09",
+ "link": "https://www.daiso-sangyo.co.jp/item/42310",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480839349",
+   "name": "ビビッドミックス",
+   "group": "抗菌防臭アクリル毛糸(カラフル)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480839332",
+   "name": "ベビーパステル",
+   "group": "抗菌防臭アクリル毛糸(カラフル)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480839325",
+   "name": "ラベンダーブルー",
+   "group": "抗菌防臭アクリル毛糸(カラフル)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480382517",
+   "name": "マスカットグリーン",
+   "group": "抗菌防臭アクリル毛糸(カラフル)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480382494",
+   "name": "フェアリーパープル",
+   "group": "抗菌防臭アクリル毛糸(カラフル)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480619163",
+   "name": "ポッピングピンク",
+   "group": "抗菌防臭アクリル毛糸(カラフル)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

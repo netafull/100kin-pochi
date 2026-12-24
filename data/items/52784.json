@@ -1,0 +1,115 @@
+{
+ "id": 52784,
+ "title": "ちいかわラッピング",
+ "date": "2026-12-21T12:00:00",
+ "modified": "2026-12-21T12:12:22",
+ "link": "https://www.daiso-sangyo.co.jp/item/52784",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4903320200456",
+   "name": "ハンディバッグS 6P",
+   "group": "ラッピングシリーズ ちいかわ パーティ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320200463",
+   "name": "ハンディバッグM 4P",
+   "group": "ラッピングシリーズ ちいかわ パーティ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320200470",
+   "name": "底マチ付きハンディバッグ3P",
+   "group": "ラッピングシリーズ ちいかわ パーティ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320200487",
+   "name": "クリアバッグS 6P",
+   "group": "ラッピングシリーズ ちいかわ パーティ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320200494",
+   "name": "クリアバッグM 4P",
+   "group": "ラッピングシリーズ ちいかわ パーティ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320200500",
+   "name": "シール付きクリアバッグS 6P",
+   "group": "ラッピングシリーズ ちいかわ パーティ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320200517",
+   "name": "シール付きクリアバッグM 4P",
+   "group": "ラッピングシリーズ ちいかわ パーティ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

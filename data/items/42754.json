@@ -1,0 +1,193 @@
+{
+ "id": 42754,
+ "title": "シーリングスタンプ",
+ "date": "2025-10-03T18:00:42",
+ "modified": "2025-10-01T11:01:26",
+ "link": "https://www.daiso-sangyo.co.jp/item/42754",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480463650",
+   "name": "スタンプハンドル(シーリングスタンプ用)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480463612",
+   "name": "エンブレムB",
+   "group": "スタンプヘッド(シーリングスタンプ用)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480463599",
+   "name": "花柄B",
+   "group": "スタンプヘッド(シーリングスタンプ用)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480804095",
+   "name": "ハロウィンA",
+   "group": "スタンプヘッド(シーリングスタンプ用)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480804132",
+   "name": "ハロウィンB",
+   "group": "スタンプヘッド(シーリングスタンプ用)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480463896",
+   "name": "オリーブカラー",
+   "group": "シーリングワックス(粒タイプ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480463964",
+   "name": "ブラックカラー",
+   "group": "シーリングワックス(粒タイプ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480463865",
+   "name": "ミルクパープルカラー",
+   "group": "シーリングワックス(粒タイプ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480463834",
+   "name": "アンティークグリーンカラー",
+   "group": "シーリングワックス(粒タイプ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480463940",
+   "name": "オレンジゴールドカラー",
+   "group": "シーリングワックス(粒タイプ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480463889",
+   "name": "レッドカラー",
+   "group": "シーリングワックス(粒タイプ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480463933",
+   "name": "シャンパンカラー",
+   "group": "シーリングワックス(粒タイプ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480463803",
+   "name": "パールオレンジカラー",
+   "group": "シーリングワックス(粒タイプ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

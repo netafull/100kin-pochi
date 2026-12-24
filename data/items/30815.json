@@ -1,0 +1,37 @@
+{
+ "id": 30815,
+ "title": "イヤホン",
+ "date": "2024-06-10T18:00:41",
+ "modified": "2024-06-14T19:18:56",
+ "link": "https://www.daiso-sangyo.co.jp/item/30815",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480434223",
+   "name": "",
+   "group": "完全ワイヤレスイヤホン(TWS004)",
+   "price": {
+    "excl_min": 1000,
+    "excl_max": 1000,
+    "incl_min": 1100,
+    "incl_max": 1100,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 1000,
+   "excl_max": 1000,
+   "incl_min": 1100,
+   "incl_max": 1100,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

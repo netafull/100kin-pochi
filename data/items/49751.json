@@ -1,0 +1,102 @@
+{
+ "id": 49751,
+ "title": "ソフトミックス",
+ "date": "2026-07-27T18:00:00",
+ "modified": "2026-07-27T13:46:25",
+ "link": "https://www.daiso-sangyo.co.jp/item/49751",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480546841",
+   "name": "SM1、ホワイト",
+   "group": "毛糸(ソフトミックス)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480546834",
+   "name": "SM2、グレー",
+   "group": "毛糸(ソフトミックス)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480546803",
+   "name": "SM13、ソフトブラウン",
+   "group": "毛糸(ソフトミックス)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480755663",
+   "name": "SM15、ベリーレッド 35g",
+   "group": "毛糸(ソフトミックス)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480755687",
+   "name": "SM16、ピンクベージュ 35g",
+   "group": "毛糸(ソフトミックス)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480986548",
+   "name": "SM17、サックスブルー",
+   "group": "毛糸(ソフトミックス)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

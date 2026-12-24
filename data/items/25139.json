@@ -1,0 +1,76 @@
+{
+ "id": 25139,
+ "title": "ちびジェルネイルシール",
+ "date": "2023-08-17T10:39:06",
+ "modified": "2023-08-17T10:39:06",
+ "link": "https://www.daiso-sangyo.co.jp/item/25139",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480333526",
+   "name": "",
+   "group": "ニュアンスグレー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480333540",
+   "name": "",
+   "group": "ゴールドフレンチ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480333533",
+   "name": "",
+   "group": "ガラスフレンチ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480333519",
+   "name": "",
+   "group": "ニュアンスピンク",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

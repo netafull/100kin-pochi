@@ -1,0 +1,128 @@
+{
+ "id": 24817,
+ "title": "食品バイヤーのおすすめ3選",
+ "date": "2023-07-21T18:00:00",
+ "modified": "2023-07-20T14:53:12",
+ "link": "https://www.daiso-sangyo.co.jp/item/24817",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4908012003506",
+   "name": "",
+   "group": "熊本県産 はちべえトマト塩キャンディ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4908012001274",
+   "name": "",
+   "group": "北海道産 富良野メロンキャンディ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4908012003490",
+   "name": "",
+   "group": "山形県産 佐藤錦さくらんぼキャンディ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4908012001243",
+   "name": "",
+   "group": "長野県産 シャインマスカットキャンディ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4908012002776",
+   "name": "",
+   "group": "福岡県産 あまおう苺ミルクキャンディ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4908012001267",
+   "name": "",
+   "group": "熊本県産 ハニーローザキャンディ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4560294966759",
+   "name": "",
+   "group": "クリート ブルーシールグミ 40g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4901625422146",
+   "name": "",
+   "group": "かむかむ 赤肉メロン 30g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

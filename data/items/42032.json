@@ -1,0 +1,50 @@
+{
+ "id": 42032,
+ "title": "温素",
+ "date": "2025-09-05T18:00:12",
+ "modified": "2025-09-04T14:30:49",
+ "link": "https://www.daiso-sangyo.co.jp/item/42032",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4901080555410",
+   "name": "琥珀の湯1包",
+   "group": "温素",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4901080555519",
+   "name": "白華の湯1包",
+   "group": "温素",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

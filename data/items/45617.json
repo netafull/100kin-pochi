@@ -1,0 +1,50 @@
+{
+ "id": 45617,
+ "title": "エルモアキッチンペーパー",
+ "date": "2026-02-01T12:00:12",
+ "modified": "2026-01-28T16:58:42",
+ "link": "https://www.daiso-sangyo.co.jp/item/45617",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480273372",
+   "name": "肌ざわりのいいキッチンペーパー(120組、240枚)",
+   "group": "エルモア",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480907451",
+   "name": "キッチンペーパー(厚手、80組、160枚)",
+   "group": "エルモア",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

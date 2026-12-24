@@ -1,0 +1,141 @@
+{
+ "id": 36904,
+ "title": "デジモンアドベンチャー",
+ "date": "2025-02-06T18:00:44",
+ "modified": "2025-02-05T16:42:07",
+ "link": "https://www.daiso-sangyo.co.jp/item/36904",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4510085533011",
+   "name": "付箋 30枚",
+   "group": "デジモンアドベンチャー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4510085533066",
+   "name": "アクリルカラビナ",
+   "group": "デジモンアドベンチャー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4510085533073",
+   "name": "アクリルスタンド",
+   "group": "デジモンアドベンチャー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4510085533080",
+   "name": "缶バッジ",
+   "group": "デジモンアドベンチャー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4510085533097",
+   "name": "アクリルバッジ",
+   "group": "デジモンアドベンチャー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4510085533103",
+   "name": "アクリルキーホルダー",
+   "group": "デジモンアドベンチャー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4510085533110",
+   "name": "アクリルチャーム",
+   "group": "デジモンアドベンチャー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4510085909151",
+   "name": "連結アクリルキーホルダー",
+   "group": "デジモンアドベンチャー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4510085909199",
+   "name": "ぬいぐるみキーホルダー",
+   "group": "デジモンアドベンチャー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

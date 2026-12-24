@@ -1,0 +1,136 @@
+{
+ "id": 43510,
+ "title": "釣具(秋)",
+ "date": "2025-10-26T12:00:15",
+ "modified": "2025-10-24T09:26:08",
+ "link": "https://www.daiso-sangyo.co.jp/item/43510",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480868455",
+   "name": "3号",
+   "group": "太刀魚テンヤ(青色蓄光)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480868448",
+   "name": "5号",
+   "group": "太刀魚テンヤ(青色蓄光)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480804057",
+   "name": "お魚計測ケース",
+   "group": "太刀魚テンヤ(青色蓄光)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4595059926013",
+   "name": "常温保存アミエビ",
+   "group": "太刀魚テンヤ(青色蓄光)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480500997",
+   "name": "2号、2本",
+   "group": "フロロカーボンリーダー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480500980",
+   "name": "4号、2本",
+   "group": "フロロカーボンリーダー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480501017",
+   "name": "10、1本針×1セット",
+   "group": "泳がせ仕掛け",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480501000",
+   "name": "12、1本針×1セット",
+   "group": "泳がせ仕掛け",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

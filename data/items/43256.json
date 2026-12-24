@@ -1,0 +1,58 @@
+{
+ "id": 43256,
+ "title": "サイドテーブル",
+ "date": "2025-10-18T12:00:42",
+ "modified": "2025-10-17T15:00:37",
+ "link": "https://www.daiso-sangyo.co.jp/item/43256",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480642024",
+   "name": "29.2cm",
+   "group": "",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480642017",
+   "name": "39cm",
+   "group": "",
+   "price": {
+    "excl_min": 700,
+    "excl_max": 700,
+    "incl_min": 770,
+    "incl_max": 770,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 700,
+   "excl_max": 700,
+   "incl_min": 770,
+   "incl_max": 770,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

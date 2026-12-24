@@ -1,0 +1,37 @@
+{
+ "id": 29528,
+ "title": "名探偵コナン",
+ "date": "2024-04-30T18:00:03",
+ "modified": "2024-04-26T14:30:16",
+ "link": "https://www.daiso-sangyo.co.jp/item/29528",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4573592715578",
+   "name": "",
+   "group": "ブシロード トレーディングカード コレクションクリア 劇場版「名探偵コナン 100万ドルの五稜星」",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

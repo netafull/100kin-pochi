@@ -1,0 +1,50 @@
+{
+ "id": 39980,
+ "title": "排水口らくらくリング",
+ "date": "2025-06-17T12:00:09",
+ "modified": "2025-06-11T10:48:48",
+ "link": "https://www.daiso-sangyo.co.jp/item/39980",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480592213",
+   "name": "排水口らくらくリング",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480592220",
+   "name": "排水口らくらくリング 専用袋",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,102 @@
+{
+ "id": 36697,
+ "title": "「とある科学の超電磁砲」 アイテム",
+ "date": "2025-01-31T12:00:24",
+ "modified": "2025-01-29T15:39:41",
+ "link": "https://www.daiso-sangyo.co.jp/item/36697",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582364531841",
+   "name": "アクリルスタンド",
+   "group": "TVアニメ「とある科学の超電磁砲」アイテム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364531858",
+   "name": "アクリルキーホルダー",
+   "group": "TVアニメ「とある科学の超電磁砲」アイテム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364531865",
+   "name": "ダイカットステッカー",
+   "group": "TVアニメ「とある科学の超電磁砲」アイテム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364531872",
+   "name": "コレクションカード",
+   "group": "TVアニメ「とある科学の超電磁砲」アイテム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364531827",
+   "name": "ビッグアクリルスタンド",
+   "group": "TVアニメ「とある科学の超電磁砲」アイテム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364531834",
+   "name": "アクリルブロック",
+   "group": "TVアニメ「とある科学の超電磁砲」アイテム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 300,
+   "incl_min": 110,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,76 @@
+{
+ "id": 41896,
+ "title": "消臭剤入アロマディフューザー",
+ "date": "2025-08-30T18:00:10",
+ "modified": "2025-08-28T13:28:08",
+ "link": "https://www.daiso-sangyo.co.jp/item/41896",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480788319",
+   "name": "シトラス&フォレスト",
+   "group": "アロマディフューザー",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480788326",
+   "name": "ピュアムスク",
+   "group": "アロマディフューザー",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480788333",
+   "name": "ホワイトリリー",
+   "group": "アロマディフューザー",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480788340",
+   "name": "フローラルサンダルウッド",
+   "group": "アロマディフューザー",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

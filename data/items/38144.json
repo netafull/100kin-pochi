@@ -1,0 +1,154 @@
+{
+ "id": 38144,
+ "title": "サンリオフレークシール",
+ "date": "2025-03-25T12:00:44",
+ "modified": "2025-03-25T11:11:45",
+ "link": "https://www.daiso-sangyo.co.jp/item/38144",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4964694408183",
+   "name": "リトルツインスターズ(オーロラユニコーン)",
+   "group": "フレークシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4964694408244",
+   "name": "タキシードサム(80sファンシー)",
+   "group": "フレークシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4964694408169",
+   "name": "ハローキティ(もふもふタイニーチャム)",
+   "group": "フレークシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4964694408220",
+   "name": "けろけろけろっぴ(あじさいとかさ)",
+   "group": "フレークシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4964694408176",
+   "name": "マイメロディ(イチゴフレーム)",
+   "group": "フレークシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4964694408237",
+   "name": "クロミ(パステルベア)",
+   "group": "フレークシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4964694408190",
+   "name": "シナモロール(トリップ)",
+   "group": "フレークシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4964694408206",
+   "name": "ポムポムプリン(ミモザ)",
+   "group": "フレークシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4964694408251",
+   "name": "ハンギョドン(スタンダード)",
+   "group": "フレークシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4964694408213",
+   "name": "ポチャッコ(フレンズ)",
+   "group": "フレークシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

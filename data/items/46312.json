@@ -1,0 +1,63 @@
+{
+ "id": 46312,
+ "title": "スムースナイロン",
+ "date": "2026-02-17T12:00:59",
+ "modified": "2026-02-17T09:40:11",
+ "link": "https://www.daiso-sangyo.co.jp/item/46312",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480898247",
+   "name": "SN1、ミルク",
+   "group": "毛糸(スムースナイロン)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480898254",
+   "name": "SN2、ビスケット",
+   "group": "毛糸(スムースナイロン)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480898261",
+   "name": "SN3、ソーダ",
+   "group": "毛糸(スムースナイロン)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

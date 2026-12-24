@@ -1,0 +1,37 @@
+{
+ "id": 40589,
+ "title": "紛失防止タグ",
+ "date": "2025-07-08T12:00:40",
+ "modified": "2025-07-09T13:11:37",
+ "link": "https://www.daiso-sangyo.co.jp/item/40589",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4560425562102",
+   "name": "紛失防止タグ",
+   "group": "",
+   "price": {
+    "excl_min": 1000,
+    "excl_max": 1000,
+    "incl_min": 1100,
+    "incl_max": 1100,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 1000,
+   "excl_max": 1000,
+   "incl_min": 1100,
+   "incl_max": 1100,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

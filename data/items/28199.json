@@ -1,0 +1,37 @@
+{
+ "id": 28199,
+ "title": "万能調理スプーン",
+ "date": "2024-02-16T18:00:50",
+ "modified": "2024-02-14T15:58:08",
+ "link": "https://www.daiso-sangyo.co.jp/item/28199",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480251875",
+   "name": "",
+   "group": "万能調理スプーン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

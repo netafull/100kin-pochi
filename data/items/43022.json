@@ -1,0 +1,37 @@
+{
+ "id": 43022,
+ "title": "フラットシューズインソール",
+ "date": "2025-10-12T12:00:54",
+ "modified": "2025-10-09T15:59:20",
+ "link": "https://www.daiso-sangyo.co.jp/item/43022",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480794105",
+   "name": "フラットシューズ用インソール",
+   "group": "",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

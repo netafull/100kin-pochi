@@ -1,0 +1,63 @@
+{
+ "id": 51945,
+ "title": "ハチ食品 カレー",
+ "date": "2026-11-03T12:00:00",
+ "modified": "2026-11-13T11:38:01",
+ "link": "https://www.daiso-sangyo.co.jp/item/51945",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4902688266142",
+   "name": "北海道まろやかチーズカレー中辛",
+   "group": "ハチ食品",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4902688266135",
+   "name": "京都和だしを効かせたカレー中辛",
+   "group": "ハチ食品",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4902688266128",
+   "name": "大阪甘くてスパイシーなカレー中辛",
+   "group": "ハチ食品",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

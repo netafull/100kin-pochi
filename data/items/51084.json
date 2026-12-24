@@ -1,0 +1,110 @@
+{
+ "id": 51084,
+ "title": "手帳(カラーカバー)",
+ "date": "2026-09-27T12:00:00",
+ "modified": "2026-09-25T12:01:30",
+ "link": "https://www.daiso-sangyo.co.jp/item/51084",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480993409",
+   "name": "ピンク)",
+   "group": "2027年ダイアリー(見開き2週間) A6",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480993393",
+   "name": "ブルー",
+   "group": "2027年ダイアリー(見開き2週間) A6",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480990415",
+   "name": "グリーン",
+   "group": "2027年ダイアリー(見開き2週間) B6",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480990408",
+   "name": "パープル",
+   "group": "2027年ダイアリー(見開き2週間) B6",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480990392",
+   "name": "ピンク",
+   "group": "2027年ダイアリー(見開き2週間) B6",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480990385",
+   "name": "ブルー",
+   "group": "2027年ダイアリー(見開き2週間) B6",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

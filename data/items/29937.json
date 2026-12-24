@@ -1,0 +1,76 @@
+{
+ "id": 29937,
+ "title": "ヘアアクセ",
+ "date": "2024-05-01T12:00:39",
+ "modified": "2024-05-01T13:40:26",
+ "link": "https://www.daiso-sangyo.co.jp/item/29937",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480425467",
+   "name": "",
+   "group": "ヘアゴム(カラー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480425474",
+   "name": "",
+   "group": "ヘアゴム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480330303",
+   "name": "",
+   "group": "ツイストカチューシャ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480425481",
+   "name": "",
+   "group": "パール調ヘアゴム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

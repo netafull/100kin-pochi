@@ -1,0 +1,50 @@
+{
+ "id": 24845,
+ "title": "ファンデシート",
+ "date": "2023-07-26T12:00:04",
+ "modified": "2023-07-20T16:02:33",
+ "link": "https://www.daiso-sangyo.co.jp/item/24845",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4580513662057",
+   "name": "",
+   "group": "ファンデシート(大型、ナチュラルオークル)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580513662040",
+   "name": "",
+   "group": "ファンデシート(大型、ライトオークル)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

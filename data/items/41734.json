@@ -1,0 +1,63 @@
+{
+ "id": 41734,
+ "title": "推し活ネイル",
+ "date": "2025-08-27T12:00:04",
+ "modified": "2025-08-22T09:55:50",
+ "link": "https://www.daiso-sangyo.co.jp/item/41734",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480384603",
+   "name": "推し活ジェルネイルシール(パープル)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480387543",
+   "name": "推し活ネイルジュエリーシール(パープル)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4549131959048",
+   "name": "ネイルチップ用両面テープ",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

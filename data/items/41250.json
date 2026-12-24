@@ -1,0 +1,50 @@
+{
+ "id": 41250,
+ "title": "カラーフィルム",
+ "date": "2025-08-05T18:00:25",
+ "modified": "2025-08-01T10:04:44",
+ "link": "https://www.daiso-sangyo.co.jp/item/41250",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480847184",
+   "name": "A",
+   "group": "カラーフィルム(4色)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480847177",
+   "name": "B",
+   "group": "カラーフィルム(4色)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

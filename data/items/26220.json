@@ -1,0 +1,63 @@
+{
+ "id": 26220,
+ "title": "キッチン 引き出し収納",
+ "date": "2023-10-11T12:00:20",
+ "modified": "2023-10-04T10:37:59",
+ "link": "https://www.daiso-sangyo.co.jp/item/26220",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4549131851700",
+   "name": "",
+   "group": "小物用(8cm)3枚入",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4549131851694",
+   "name": "",
+   "group": "小物用(16cm)2枚入",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4549131851687",
+   "name": "",
+   "group": "カトラリー用(24cm)2枚入",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,37 @@
+{
+ "id": 33559,
+ "title": "ディズニークッション",
+ "date": "2024-10-05T18:00:44",
+ "modified": "2024-10-09T13:50:08",
+ "link": "https://www.daiso-sangyo.co.jp/item/33559",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480428505",
+   "name": "",
+   "group": "もちもちクッション(ミッキーアイコン)",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

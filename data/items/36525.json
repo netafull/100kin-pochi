@@ -1,0 +1,76 @@
+{
+ "id": 36525,
+ "title": "ネイルジュエリーパーツ(ウィンター)",
+ "date": "2025-01-28T18:00:21",
+ "modified": "2025-01-22T16:01:06",
+ "link": "https://www.daiso-sangyo.co.jp/item/36525",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480578675",
+   "name": "雪結晶",
+   "group": "ネイルジュエリーパーツ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480578651",
+   "name": "クリスタル",
+   "group": "ネイルジュエリーパーツ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480578668",
+   "name": "リボン",
+   "group": "ネイルジュエリーパーツ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480578644",
+   "name": "スノーフレーク",
+   "group": "ネイルジュエリーパーツ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

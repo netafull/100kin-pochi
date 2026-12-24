@@ -1,0 +1,115 @@
+{
+ "id": 24373,
+ "title": "メイクブラシ",
+ "date": "2023-06-23T18:00:27",
+ "modified": "2023-06-22T13:41:38",
+ "link": "https://www.daiso-sangyo.co.jp/item/24373",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480260655",
+   "name": "",
+   "group": "アイシャドウラウンドブラシ(Aタイプ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480260709",
+   "name": "",
+   "group": "アイシャドウラウンドブラシ(Bタイプ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480260686",
+   "name": "",
+   "group": "アイシャドウラウンドブラシ(ミニAタイプ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480260754",
+   "name": "",
+   "group": "アイシャドウラウンドブラシ(ミニBタイプ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480260587",
+   "name": "",
+   "group": "メイクブラシ(円柱)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480260600",
+   "name": "",
+   "group": "メイクブラシ(ワイドフラット)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480260617",
+   "name": "",
+   "group": "アイブロウコーム&ブラシ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

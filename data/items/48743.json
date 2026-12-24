@@ -1,0 +1,76 @@
+{
+ "id": 48743,
+ "title": "ヘアカラー",
+ "date": "2026-06-11T18:00:31",
+ "modified": "2026-06-12T14:14:55",
+ "link": "https://www.daiso-sangyo.co.jp/item/48743",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4571568210362",
+   "name": "NB3",
+   "group": "UPTO白髪用ヘアカラー",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4571568210379",
+   "name": "NB4",
+   "group": "UPTO白髪用ヘアカラー",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4571568210386",
+   "name": "NB5",
+   "group": "UPTO白髪用ヘアカラー",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4571568210393",
+   "name": "BK",
+   "group": "UPTO白髪用ヘアカラー",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

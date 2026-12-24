@@ -1,0 +1,50 @@
+{
+ "id": 26138,
+ "title": "ホワイトボード シート",
+ "date": "2023-10-03T12:00:49",
+ "modified": "2023-09-28T14:57:17",
+ "link": "https://www.daiso-sangyo.co.jp/item/26138",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480279039",
+   "name": "",
+   "group": "裏面粘着タイプ、クリア",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480279022",
+   "name": "",
+   "group": "裏面粘着タイプ、白",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

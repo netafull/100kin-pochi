@@ -1,0 +1,37 @@
+{
+ "id": 50572,
+ "title": "フィギュア(ミッキー&フレンズ)",
+ "date": "2026-09-02T15:00:00",
+ "modified": "2026-09-01T15:26:54",
+ "link": "https://www.daiso-sangyo.co.jp/item/50572",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480987675",
+   "name": "フィギュア(ミッキー&フレンズ)",
+   "group": "",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,89 @@
+{
+ "id": 51095,
+ "title": "錠剤型クリーナー",
+ "date": "2026-09-28T12:00:00",
+ "modified": "2026-09-25T13:27:13",
+ "link": "https://www.daiso-sangyo.co.jp/item/51095",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480719849",
+   "name": "お部屋全般用",
+   "group": "錠剤型クリーナー(6個入)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480719856",
+   "name": "お風呂用",
+   "group": "錠剤型クリーナー(6個入)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480719825",
+   "name": "トイレ用",
+   "group": "錠剤型クリーナー(6個入)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480719863",
+   "name": "キッチン用",
+   "group": "錠剤型クリーナー(6個入)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480719832",
+   "name": "ガラス用",
+   "group": "錠剤型クリーナー(6個入)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

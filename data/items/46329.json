@@ -1,0 +1,63 @@
+{
+ "id": 46329,
+ "title": "葬送のフリーレン",
+ "date": "2026-02-06T12:00:41",
+ "modified": "2026-02-17T10:26:04",
+ "link": "https://www.daiso-sangyo.co.jp/item/46329",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4580818490119",
+   "name": "プリズムステッカーガム",
+   "group": "葬送のフリーレン Vol.2",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580818490126",
+   "name": "スナップショットガム",
+   "group": "葬送のフリーレン Vol.2",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580818490133",
+   "name": "ミニクリアファイルガム",
+   "group": "葬送のフリーレン Vol.2",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

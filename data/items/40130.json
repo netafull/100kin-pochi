@@ -1,0 +1,193 @@
+{
+ "id": 40130,
+ "title": "ポリ巾着",
+ "date": "2025-06-18T18:00:31",
+ "modified": "2025-06-18T11:57:50",
+ "link": "https://www.daiso-sangyo.co.jp/item/40130",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480772103",
+   "name": "グラフィック2枚",
+   "group": "ポリ巾着(フロストタイプ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480761640",
+   "name": "フラワー2枚",
+   "group": "ポリ巾着(フロストタイプ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480772097",
+   "name": "ベア2枚",
+   "group": "ポリ巾着(フロストタイプ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480772134",
+   "name": "ライン",
+   "group": "ポリ巾着(フロストタイプ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480772141",
+   "name": "タイダイ",
+   "group": "ポリ巾着(フロストタイプ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480772080",
+   "name": "スター2枚",
+   "group": "ポリ巾着(フロストタイプ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480772110",
+   "name": "バンダナ2枚",
+   "group": "ポリ巾着(フロストタイプ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480761633",
+   "name": "パターン2枚",
+   "group": "ポリ巾着",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480761626",
+   "name": "フェミニン",
+   "group": "ビニールナップサック(片かけ、フロストタイプ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480761602",
+   "name": "スカイ",
+   "group": "ビニールナップサック(片かけ、フロストタイプ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480772165",
+   "name": "ロゴ",
+   "group": "ビニールナップサック(片かけタイプ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480772172",
+   "name": "アニマル",
+   "group": "ビニールナップサック(ダイカット)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480832098",
+   "name": "クール",
+   "group": "ビニールナップサック(ダイカット)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

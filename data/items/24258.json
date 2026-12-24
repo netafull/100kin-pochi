@@ -1,0 +1,102 @@
+{
+ "id": 24258,
+ "title": "バースデイ金一封",
+ "date": "2023-06-17T18:00:28",
+ "modified": "2023-06-14T10:07:20",
+ "link": "https://www.daiso-sangyo.co.jp/item/24258",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480269887",
+   "name": "",
+   "group": "金封(水引なし、バースデーパーティー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480269870",
+   "name": "",
+   "group": "金封(水引なし、アニマルバースデー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480269832",
+   "name": "",
+   "group": "ミニポチ袋(アニマルバースデー、5枚)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480269849",
+   "name": "",
+   "group": "ミニポチ袋(バースデーケーキ、5枚)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480269856",
+   "name": "",
+   "group": "万型ポチ袋(アニマルバースデー、3枚)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480269863",
+   "name": "",
+   "group": "万型ポチ袋(バースデーケーキ、3枚)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

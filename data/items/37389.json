@@ -1,0 +1,141 @@
+{
+ "id": 37389,
+ "title": "春夏毛糸(ジュートヤーン/メランジトリコ)",
+ "date": "2025-02-26T18:00:10",
+ "modified": "2025-02-26T09:17:25",
+ "link": "https://www.daiso-sangyo.co.jp/item/37389",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480644462",
+   "name": "MT2、ライトベージュ",
+   "group": "毛糸 メランジトリコ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480644479",
+   "name": "MT3、ダスティピンク",
+   "group": "毛糸 メランジトリコ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480644486",
+   "name": "MT15、スペアミント",
+   "group": "毛糸 メランジトリコ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480644493",
+   "name": "MT21、ライトグレー",
+   "group": "毛糸 メランジトリコ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480644509",
+   "name": "MT22、ウォーターブルー",
+   "group": "毛糸 メランジトリコ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480644516",
+   "name": "MT23、ブルージュ",
+   "group": "毛糸 メランジトリコ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480271897",
+   "name": "JYS1、ライト",
+   "group": "毛糸 ジュートヤーン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480271880",
+   "name": "JYS2、ナチュラル",
+   "group": "毛糸 ジュートヤーン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480271873",
+   "name": "JYS3、ダーク",
+   "group": "毛糸 ジュートヤーン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

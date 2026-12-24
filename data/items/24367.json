@@ -1,0 +1,89 @@
+{
+ "id": 24367,
+ "title": "洗濯ネット",
+ "date": "2023-06-22T18:00:41",
+ "modified": "2023-06-22T11:45:45",
+ "link": "https://www.daiso-sangyo.co.jp/item/24367",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480236278",
+   "name": "",
+   "group": "洗濯ネット、細目、角型(トイ・ストーリー)ロッツォ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480236247",
+   "name": "",
+   "group": "洗濯ネット、細目、丸型(トイ・ストーリー)ロッツォ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480236254",
+   "name": "",
+   "group": "洗濯ネット、細目、円柱型(トイ・ストーリー)ロッツォ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480236261",
+   "name": "",
+   "group": "ジャンボ洗濯ネット、細目、角型(トイ・ストーリー)ロッツォ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480236230",
+   "name": "",
+   "group": "型くずれ防止洗濯ネット、細目、ドーム型(トイ・ストーリー)ロッツォ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,79 @@
+{
+ "id": 30667,
+ "title": "虫ケア用品",
+ "date": "2024-06-06T18:03:09",
+ "modified": "2024-06-04T18:07:53",
+ "link": "https://www.daiso-sangyo.co.jp/item/30667",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4901080198419",
+   "name": "",
+   "group": "アースジェット 200mL",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4901080197214",
+   "name": "",
+   "group": "ごきぶりホイホイ+ 1枚入",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4901080203410",
+   "name": "",
+   "group": "ダニがホイホイ ダニ捕りシート",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

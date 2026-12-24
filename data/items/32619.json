@@ -1,0 +1,63 @@
+{
+ "id": 32619,
+ "title": "デザインスリーブ カードスリーブ",
+ "date": "2024-08-24T12:00:18",
+ "modified": "2024-08-21T15:53:40",
+ "link": "https://www.daiso-sangyo.co.jp/item/32619",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480488134",
+   "name": "",
+   "group": "カードスリーブ(漫画風、内寸90mm×65mm、24枚)_A",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480374369",
+   "name": "",
+   "group": "D、フィルム風・マガジン風、18枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480374383",
+   "name": "",
+   "group": "B、フィルム風・マガジン風、22枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,89 @@
+{
+ "id": 38037,
+ "title": "ロジカルノート",
+ "date": "2025-03-20T18:00:50",
+ "modified": "2025-03-18T13:56:04",
+ "link": "https://www.daiso-sangyo.co.jp/item/38037",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4902205086987",
+   "name": "ブルー",
+   "group": "ロジカルノート B5 30枚、A罫、ビビッドカラー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4902205086994",
+   "name": "ピンク",
+   "group": "ロジカルノート B5 30枚、A罫、ビビッドカラー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4902205087007",
+   "name": "オレンジ",
+   "group": "ロジカルノート B5 30枚、A罫、ビビッドカラー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4902205087014",
+   "name": "グリーン",
+   "group": "ロジカルノート B5 30枚、A罫、ビビッドカラー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4902205087021",
+   "name": "イエロー",
+   "group": "ロジカルノート B5 30枚、A罫、ビビッドカラー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

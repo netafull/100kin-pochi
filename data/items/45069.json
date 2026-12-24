@@ -1,0 +1,37 @@
+{
+ "id": 45069,
+ "title": "トイレクリーナーハンドル",
+ "date": "2026-01-12T18:00:21",
+ "modified": "2026-01-09T10:19:14",
+ "link": "https://www.daiso-sangyo.co.jp/item/45069",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4560314969821",
+   "name": "トイレクリーナーハンドル",
+   "group": "",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

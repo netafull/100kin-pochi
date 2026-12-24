@@ -1,0 +1,102 @@
+{
+ "id": 45576,
+ "title": "ヘアリング",
+ "date": "2026-01-30T18:00:32",
+ "modified": "2026-01-28T16:42:55",
+ "link": "https://www.daiso-sangyo.co.jp/item/45576",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4968583252987",
+   "name": "パール",
+   "group": "ヘアーリング",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4968583252994",
+   "name": "フラワー",
+   "group": "ヘアーリング",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4968583267783",
+   "name": "ビジュー、クリア、ブラック、ピンク",
+   "group": "ヘアーリング",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4968583267790",
+   "name": "リボン、白、黒、ピンク",
+   "group": "ヘアーリング",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4968583269039",
+   "name": "ハート、白、黒、赤",
+   "group": "ヘアーリング",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4968583269046",
+   "name": "結晶、シルバー",
+   "group": "ヘアーリング",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

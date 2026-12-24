@@ -1,0 +1,76 @@
+{
+ "id": 27446,
+ "title": "サンリオ乾電池",
+ "date": "2023-12-20T12:00:57",
+ "modified": "2023-12-15T16:50:58",
+ "link": "https://www.daiso-sangyo.co.jp/item/27446",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480298955",
+   "name": "",
+   "group": "クロミ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480298948",
+   "name": "",
+   "group": "シナモロール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480298931",
+   "name": "",
+   "group": "シナモロール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480298924",
+   "name": "",
+   "group": "はぴだんぶい",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}
