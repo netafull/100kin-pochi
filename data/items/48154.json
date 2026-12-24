@@ -1,0 +1,89 @@
+{
+ "id": 48154,
+ "title": "学習ノート(水玉柄)",
+ "date": "2026-05-18T12:00:37",
+ "modified": "2026-05-14T15:01:28",
+ "link": "https://www.daiso-sangyo.co.jp/item/48154",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480683614",
+   "name": "ピンク",
+   "group": "学習帳 5mm方眼罫(10mm実線入り)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480683621",
+   "name": "ブルー",
+   "group": "学習帳 5mm方眼罫(10mm実線入り)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480683638",
+   "name": "パープル",
+   "group": "学習帳 5mm方眼罫(10mm実線入り)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480683645",
+   "name": "グリーン",
+   "group": "学習帳 5mm方眼罫(10mm実線入り)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480683652",
+   "name": "イエロー",
+   "group": "学習帳 5mm方眼罫(10mm実線入り)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

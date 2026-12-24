@@ -1,0 +1,196 @@
+{
+ "id": 42091,
+ "title": "DAISO×TGC",
+ "date": "2025-09-08T12:00:05",
+ "modified": "2025-09-08T11:00:19",
+ "link": "https://www.daiso-sangyo.co.jp/item/42091",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480812991",
+   "name": "ピンクベージュ",
+   "group": "ハイライト&シェーディングパレット",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480813004",
+   "name": "アイボリーベージュ",
+   "group": "ハイライト&シェーディングパレット",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480813257",
+   "name": "ピンクベージュ",
+   "group": "マルチハイライトパレット",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480819020",
+   "name": "ベージュ",
+   "group": "マルチハイライトパレット",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480813288",
+   "name": "クリア",
+   "group": "ルースパウダー",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480813295",
+   "name": "ベビーライラック",
+   "group": "ルースパウダー",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480813301",
+   "name": "ベビーベージュ",
+   "group": "ルースパウダー",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480813264",
+   "name": "ドライフラワー",
+   "group": "マーブルフェイスパウダー",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480813271",
+   "name": "スノードーム",
+   "group": "マーブルフェイスパウダー",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480813233",
+   "name": "クチュールピンク",
+   "group": "パウダーチーク",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480813240",
+   "name": "アプリコット",
+   "group": "パウダーチーク",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480813325",
+   "name": "スパークルブルー",
+   "group": "ボディシャイニングパウダー",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

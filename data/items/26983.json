@@ -1,0 +1,37 @@
+{
+ "id": 26983,
+ "title": "食べる鰹節",
+ "date": "2023-11-21T12:00:08",
+ "modified": "2023-11-15T12:00:10",
+ "link": "https://www.daiso-sangyo.co.jp/item/26983",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4964664916496",
+   "name": "",
+   "group": "食べる鰹節",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

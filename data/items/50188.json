@@ -1,0 +1,37 @@
+{
+ "id": 50188,
+ "title": "求心フレンズ(ソフビ)",
+ "date": "2026-08-12T15:00:00",
+ "modified": "2026-08-20T09:48:57",
+ "link": "https://www.daiso-sangyo.co.jp/item/50188",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4903320169746",
+   "name": "ソフビフィギュア",
+   "group": "求心フレンズ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

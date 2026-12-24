@@ -1,0 +1,50 @@
+{
+ "id": 30599,
+ "title": "カットメモ",
+ "date": "2024-05-30T18:34:31",
+ "modified": "2024-06-03T18:37:11",
+ "link": "https://www.daiso-sangyo.co.jp/item/30599",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480463339",
+   "name": "",
+   "group": "ピンク",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480463322",
+   "name": "",
+   "group": "レッド",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

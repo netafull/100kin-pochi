@@ -1,0 +1,102 @@
+{
+ "id": 49350,
+ "title": "ぷにぽよシール",
+ "date": "2026-07-10T00:00:00",
+ "modified": "2026-07-17T09:04:12",
+ "link": "https://www.daiso-sangyo.co.jp/item/49350",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582686712294",
+   "name": "ねこ",
+   "group": "ぷにぽよシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582686712300",
+   "name": "いぬ",
+   "group": "ぷにぽよシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582686712317",
+   "name": "うみのどうぶつ",
+   "group": "ぷにぽよシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582686712324",
+   "name": "どうぶつ",
+   "group": "ぷにぽよシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582686712331",
+   "name": "天使",
+   "group": "ぷにぽよシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582686712348",
+   "name": "妖怪",
+   "group": "ぷにぽよシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,76 @@
+{
+ "id": 36507,
+ "title": "ネイルシール",
+ "date": "2025-01-26T12:00:10",
+ "modified": "2025-01-22T16:01:34",
+ "link": "https://www.daiso-sangyo.co.jp/item/36507",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480578583",
+   "name": "ニット",
+   "group": "ネイルシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480578576",
+   "name": "バタフライ",
+   "group": "ネイルシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480578606",
+   "name": "シーリング",
+   "group": "ネイルシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480578590",
+   "name": "チーク",
+   "group": "ネイルシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

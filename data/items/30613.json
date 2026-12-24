@@ -1,0 +1,102 @@
+{
+ "id": 30613,
+ "title": "父の日",
+ "date": "2024-06-01T19:12:03",
+ "modified": "2024-06-03T19:18:20",
+ "link": "https://www.daiso-sangyo.co.jp/item/30613",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480489629",
+   "name": "",
+   "group": "オレンジ/イエロー",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480489612",
+   "name": "",
+   "group": "グリーン/ブルー",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480489650",
+   "name": "",
+   "group": "パープル/グレー",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480489643",
+   "name": "",
+   "group": "グリーン/ベージュ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480489636",
+   "name": "",
+   "group": "パープル/グレージュ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480489667",
+   "name": "",
+   "group": "ブラウン/オリーブ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,115 @@
+{
+ "id": 44979,
+ "title": "寄せ書き&色紙ステッカー",
+ "date": "2026-01-04T12:00:21",
+ "modified": "2026-01-06T09:54:08",
+ "link": "https://www.daiso-sangyo.co.jp/item/44979",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480668420",
+   "name": "桜",
+   "group": "寄せ書きステッカー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480668437",
+   "name": "クローバー",
+   "group": "寄せ書きステッカー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480668444",
+   "name": "Congratulations",
+   "group": "寄せ書きステッカー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480668451",
+   "name": "フラワーフレーム",
+   "group": "寄せ書きステッカー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480668505",
+   "name": "空、スポンジ",
+   "group": "色紙ステッカー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480668512",
+   "name": "鳥、スポンジ",
+   "group": "色紙ステッカー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480668529",
+   "name": "パーティー、スポンジ",
+   "group": "色紙ステッカー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

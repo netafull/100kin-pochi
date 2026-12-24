@@ -1,0 +1,76 @@
+{
+ "id": 29373,
+ "title": "水彩柄ノート",
+ "date": "2024-04-12T12:00:25",
+ "modified": "2024-04-17T15:01:44",
+ "link": "https://www.daiso-sangyo.co.jp/item/29373",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480425115",
+   "name": "",
+   "group": "アイボリー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480425122",
+   "name": "",
+   "group": "グリーン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480425139",
+   "name": "",
+   "group": "ブルー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480425146",
+   "name": "",
+   "group": "ピンク",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

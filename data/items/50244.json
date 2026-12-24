@@ -1,0 +1,196 @@
+{
+ "id": 50244,
+ "title": "東方project第5弾",
+ "date": "2026-08-15T18:00:00",
+ "modified": "2026-08-20T13:35:54",
+ "link": "https://www.daiso-sangyo.co.jp/item/50244",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4580841643957",
+   "name": "アクリルスタンド",
+   "group": "東方project第5弾",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580841643940",
+   "name": "アクリルキーホルダー",
+   "group": "東方project第5弾",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580841643964",
+   "name": "缶バッジ",
+   "group": "東方project第5弾",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580841643971",
+   "name": "マルチクロス",
+   "group": "東方project第5弾",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580841643988",
+   "name": "アクリルステッカー",
+   "group": "東方project第5弾",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580841644008",
+   "name": "ダイカットステッカー",
+   "group": "東方project第5弾",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580841644015",
+   "name": "コレクションカード",
+   "group": "東方project第5弾",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580841643933",
+   "name": "チャーム付きアクリルキーホルダー",
+   "group": "東方project第5弾",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580841643926",
+   "name": "ビッグ缶バッジ",
+   "group": "東方project第5弾",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580841643995",
+   "name": "おみくじカード",
+   "group": "東方project第5弾",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580841643919",
+   "name": "ビッグアクリルブロック",
+   "group": "東方project第5弾",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580841643902",
+   "name": "アクリルフィギュア",
+   "group": "東方project第5弾",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

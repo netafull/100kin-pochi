@@ -1,0 +1,37 @@
+{
+ "id": 46441,
+ "title": "ラバーフィギュア",
+ "date": "2026-02-12T18:00:56",
+ "modified": "2026-02-18T11:44:22",
+ "link": "https://www.daiso-sangyo.co.jp/item/46441",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4903320169036",
+   "name": "ラバーフィギュア",
+   "group": "ウィッチウォッチ",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

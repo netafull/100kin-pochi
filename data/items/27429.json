@@ -1,0 +1,50 @@
+{
+ "id": 27429,
+ "title": "飯田水引",
+ "date": "2023-12-17T12:00:59",
+ "modified": "2023-12-15T14:32:22",
+ "link": "https://www.daiso-sangyo.co.jp/item/27429",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480011790",
+   "name": "",
+   "group": "単色、90cm×8本",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480200965",
+   "name": "",
+   "group": "ラメ、90cm×6本、ゴールドカラー・シルバーカラー・ピュアホワイト",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

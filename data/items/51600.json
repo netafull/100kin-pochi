@@ -1,0 +1,37 @@
+{
+ "id": 51600,
+ "title": "ぶどう好きなくま青ぶどう味グミ",
+ "date": "2026-10-17T18:00:00",
+ "modified": "2026-10-20T11:24:42",
+ "link": "https://www.daiso-sangyo.co.jp/item/51600",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4595988374756",
+   "name": "YD ぶどう好きなくま青ぶどう味グミ",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

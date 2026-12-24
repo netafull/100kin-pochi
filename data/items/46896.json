@@ -1,0 +1,102 @@
+{
+ "id": 46896,
+ "title": "おかずカップ",
+ "date": "2026-03-10T12:00:36",
+ "modified": "2026-03-10T11:33:54",
+ "link": "https://www.daiso-sangyo.co.jp/item/46896",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480301846",
+   "name": "ディズニープリンセス",
+   "group": "おかずカップ、20枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480427768",
+   "name": "トイ・ストーリー",
+   "group": "おかずカップ、20枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480301839",
+   "name": "ディズニープリンセス",
+   "group": "おかずカップ、28枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480427775",
+   "name": "トイ・ストーリー",
+   "group": "おかずカップ、28枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480301822",
+   "name": "ディズニープリンセス",
+   "group": "おかずカップ、小判、16枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480427782",
+   "name": "トイ・ストーリー",
+   "group": "おかずカップ、小判、16枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,37 @@
+{
+ "id": 37723,
+ "title": "ミニトートバッグ",
+ "date": "2025-03-08T12:00:52",
+ "modified": "2025-03-06T13:38:44",
+ "link": "https://www.daiso-sangyo.co.jp/item/37723",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480555775",
+   "name": "ミニトートショルダーバッグ",
+   "group": "",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

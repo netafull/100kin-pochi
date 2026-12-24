@@ -1,0 +1,63 @@
+{
+ "id": 51939,
+ "title": "火鍋の素",
+ "date": "2026-11-01T12:00:00",
+ "modified": "2026-11-13T11:20:44",
+ "link": "https://www.daiso-sangyo.co.jp/item/51939",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "6979887327903",
+   "name": "麻辣火鍋の素 50g",
+   "group": "頤海日本 火鍋の素",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "6979887327927",
+   "name": "トマト火鍋の素 70g",
+   "group": "頤海日本 火鍋の素",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "6979887327941",
+   "name": "清湯火鍋の素 40g",
+   "group": "頤海日本 火鍋の素",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

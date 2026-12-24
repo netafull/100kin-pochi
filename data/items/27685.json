@@ -1,0 +1,63 @@
+{
+ "id": 27685,
+ "title": "おにぎりメーカー",
+ "date": "2024-01-14T12:00:30",
+ "modified": "2024-01-10T16:29:43",
+ "link": "https://www.daiso-sangyo.co.jp/item/27685",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480346137",
+   "name": "",
+   "group": "まんまるおにぎりメーカー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480346144",
+   "name": "",
+   "group": "ピンクベージュ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480346151",
+   "name": "",
+   "group": "グレー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

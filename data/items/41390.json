@@ -1,0 +1,63 @@
+{
+ "id": 41390,
+ "title": "SummerPockets",
+ "date": "2025-08-08T15:00:54",
+ "modified": "2025-08-12T11:02:22",
+ "link": "https://www.daiso-sangyo.co.jp/item/41390",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582138606812",
+   "name": "クリアブックマーカーガム",
+   "group": "Summer Pockets",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138606829",
+   "name": "ダイカットクリアステッカーガム",
+   "group": "Summer Pockets",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138606836",
+   "name": "フォトカードコレクションガム",
+   "group": "Summer Pockets",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

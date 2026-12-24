@@ -1,0 +1,76 @@
+{
+ "id": 39605,
+ "title": "推しカラーラウンドビーズ",
+ "date": "2025-05-31T12:00:51",
+ "modified": "2025-05-27T10:14:06",
+ "link": "https://www.daiso-sangyo.co.jp/item/39605",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480636047",
+   "name": "ブルー・パープル",
+   "group": "ラウンドビーズミックス(推しカラー50個)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480636054",
+   "name": "レッド・ホワイト",
+   "group": "ラウンドビーズミックス(推しカラー50個)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480636023",
+   "name": "イエロー・グリーン",
+   "group": "ラウンドビーズミックス(推しカラー50個)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480636030",
+   "name": "ピンク・オレンジ",
+   "group": "ラウンドビーズミックス(推しカラー50個)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

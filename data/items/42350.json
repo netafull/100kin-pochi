@@ -1,0 +1,76 @@
+{
+ "id": 42350,
+ "title": "ハロウィン(シック)",
+ "date": "2025-09-17T18:00:45",
+ "modified": "2025-09-17T09:25:21",
+ "link": "https://www.daiso-sangyo.co.jp/item/42350",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480769523",
+   "name": "A",
+   "group": "パンプキンブーケ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480769547",
+   "name": "B",
+   "group": "パンプキンブーケ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480769516",
+   "name": "C",
+   "group": "パンプキンブーケ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480769646",
+   "name": "ローズブーケ",
+   "group": "パンプキンブーケ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

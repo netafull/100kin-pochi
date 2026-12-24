@@ -1,0 +1,37 @@
+{
+ "id": 24038,
+ "title": "だし風ごぼう",
+ "date": "2023-06-03T12:00:17",
+ "modified": "2023-06-02T11:15:41",
+ "link": "https://www.daiso-sangyo.co.jp/item/24038",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4941983024125",
+   "name": "",
+   "group": "旨み染みでるだし風国産ごぼう",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

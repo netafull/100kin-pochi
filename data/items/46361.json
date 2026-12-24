@@ -1,0 +1,58 @@
+{
+ "id": 46361,
+ "title": "ワンピース",
+ "date": "2026-02-07T15:00:01",
+ "modified": "2026-02-17T11:23:26",
+ "link": "https://www.daiso-sangyo.co.jp/item/46361",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480875330",
+   "name": "アクリルスタンド",
+   "group": "",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480834689",
+   "name": "アクリルキーホルダー",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

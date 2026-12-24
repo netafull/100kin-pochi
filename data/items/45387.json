@@ -1,0 +1,144 @@
+{
+ "id": 45387,
+ "title": "東方Project",
+ "date": "2026-01-19T18:00:48",
+ "modified": "2026-01-22T11:49:32",
+ "link": "https://www.daiso-sangyo.co.jp/item/45387",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4903320169159",
+   "name": "アクリルキーホルダー(プレイヤー風)",
+   "group": "アクリルグッズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320169166",
+   "name": "アクリルキーホルダー",
+   "group": "アクリルグッズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320169173",
+   "name": "アクリルスタンド",
+   "group": "アクリルグッズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320169128",
+   "name": "アクリルフィギュア",
+   "group": "アクリルグッズ",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320169135",
+   "name": "アクリルボード(CDジャケット風)",
+   "group": "アクリルグッズ",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320169180",
+   "name": "缶バッジ",
+   "group": "缶バッジ・ステッカー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320169203",
+   "name": "ダイカットステッカー",
+   "group": "缶バッジ・ステッカー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320169142",
+   "name": "ビッグ缶バッジ",
+   "group": "缶バッジ・ステッカー",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,89 @@
+{
+ "id": 49553,
+ "title": "ベーシックカラーノート",
+ "date": "2026-07-13T18:00:00",
+ "modified": "2026-07-17T09:29:32",
+ "link": "https://www.daiso-sangyo.co.jp/item/49553",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480667638",
+   "name": "セミB5ハーフ ホワイト",
+   "group": "ベーシックカラーノート(方眼5mm、60ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480667652",
+   "name": "B6 ベージュ",
+   "group": "ベーシックカラーノート(方眼5mm、60ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480667621",
+   "name": "B7 ネイビー",
+   "group": "ベーシックカラーノート(方眼5mm、60ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480667669",
+   "name": "A5 グレー",
+   "group": "ベーシックカラーノート(方眼5mm、60ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480667645",
+   "name": "A6 グリーン",
+   "group": "ベーシックカラーノート(方眼5mm、60ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

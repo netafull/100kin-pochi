@@ -1,0 +1,180 @@
+{
+ "id": 46452,
+ "title": "毛糸(フェアリア・マクラメヤーン)",
+ "date": "2026-02-16T12:00:21",
+ "modified": "2026-02-18T11:55:41",
+ "link": "https://www.daiso-sangyo.co.jp/item/46452",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480898124",
+   "name": "ブラック",
+   "group": "毛糸(フェアリア)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480898117",
+   "name": "パウダーグレー",
+   "group": "毛糸(フェアリア)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480898100",
+   "name": "ライラック",
+   "group": "毛糸(フェアリア)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480898094",
+   "name": "アイスブルー",
+   "group": "毛糸(フェアリア)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480658674",
+   "name": "オールドローズ",
+   "group": "毛糸(フェアリア)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480658698",
+   "name": "ミルキーホワイト",
+   "group": "毛糸(フェアリア)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480898025",
+   "name": "パープル",
+   "group": "毛糸(マクラメヤーン、細)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480898018",
+   "name": "ローズピンク",
+   "group": "毛糸(マクラメヤーン、細)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480652146",
+   "name": "ブラック",
+   "group": "毛糸(マクラメヤーン、細)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480652153",
+   "name": "スモークブルー",
+   "group": "毛糸(マクラメヤーン、細)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480652160",
+   "name": "ブライトベージュ",
+   "group": "毛糸(マクラメヤーン、細)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480652191",
+   "name": "ライトブラウン",
+   "group": "毛糸(マクラメヤーン、細)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

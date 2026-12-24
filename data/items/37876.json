@@ -1,0 +1,63 @@
+{
+ "id": 37876,
+ "title": "プチリュバン",
+ "date": "2025-03-17T12:00:54",
+ "modified": "2025-03-11T15:42:45",
+ "link": "https://www.daiso-sangyo.co.jp/item/37876",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480658728",
+   "name": "ブルー",
+   "group": "毛糸(プチリュバン)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480658704",
+   "name": "ブラック",
+   "group": "毛糸(プチリュバン)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480658711",
+   "name": "ピンク",
+   "group": "毛糸(プチリュバン)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

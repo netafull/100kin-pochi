@@ -1,0 +1,37 @@
+{
+ "id": 24663,
+ "title": "五等分の花嫁",
+ "date": "2023-07-11T12:00:52",
+ "modified": "2023-07-06T10:59:32",
+ "link": "https://www.daiso-sangyo.co.jp/item/24663",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4573592712775",
+   "name": "",
+   "group": "ブシロード トレーディングカード コレクションクリア 映画「五等分の花嫁」",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

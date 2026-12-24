@@ -1,0 +1,50 @@
+{
+ "id": 50019,
+ "title": "うま辛ラーメン",
+ "date": "2026-08-08T15:00:00",
+ "modified": "2026-08-07T12:12:21",
+ "link": "https://www.daiso-sangyo.co.jp/item/50019",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4562104354299",
+   "name": "マイルド",
+   "group": "うま辛ラーメン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4562104354282",
+   "name": "スパイシー",
+   "group": "うま辛ラーメン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

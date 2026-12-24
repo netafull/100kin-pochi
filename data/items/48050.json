@@ -1,0 +1,23 @@
+{
+ "id": 48050,
+ "title": "冷感リビング",
+ "date": "2026-05-13T12:00:54",
+ "modified": "2026-05-13T11:17:40",
+ "link": "https://www.daiso-sangyo.co.jp/item/48050",
+ "has_detail": true,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 1000,
+   "incl_min": 330,
+   "incl_max": 1100,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

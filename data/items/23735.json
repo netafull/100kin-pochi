@@ -1,0 +1,50 @@
+{
+ "id": 23735,
+ "title": "オートミールミニバイト",
+ "date": "2023-05-20T12:00:27",
+ "modified": "2023-05-15T15:14:21",
+ "link": "https://www.daiso-sangyo.co.jp/item/23735",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4562470477202",
+   "name": "",
+   "group": "SSB オートミールミニバイト チーズ 35g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4562470475048",
+   "name": "",
+   "group": "SSB オートミールミニバイト 40g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

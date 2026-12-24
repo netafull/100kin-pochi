@@ -1,0 +1,154 @@
+{
+ "id": 23844,
+ "title": "ヘアアクセサリー",
+ "date": "2023-05-24T12:00:09",
+ "modified": "2023-05-23T16:15:34",
+ "link": "https://www.daiso-sangyo.co.jp/item/23844",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480267111",
+   "name": "(2枚目)",
+   "group": "リボンポニー(フラワープリント)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480267128",
+   "name": "(2枚目)",
+   "group": "リボンポニー(パイピング)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480267104",
+   "name": "(3枚目)",
+   "group": "カジュアルリボンポニー(ウェーブ、B)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480267098",
+   "name": "(3枚目)",
+   "group": "カジュアルリボンポニー(ウェーブ、A)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480267081",
+   "name": "(4枚目)",
+   "group": "グログランリボンポニー(グレー、ネイビー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480267074",
+   "name": "(4枚目)",
+   "group": "グログランリボンポニー(ベージュ、ブラウン)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480267036",
+   "name": "(5枚目)",
+   "group": "ジャージーヘアゴム(リボン、3個、A)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480267043",
+   "name": "(5枚目)",
+   "group": "ジャージーヘアゴム(リボン、3個、B)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480267050",
+   "name": "(6枚目)",
+   "group": "ヘアゴム(5個、ベーシック、A)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480267067",
+   "name": "(6枚目)",
+   "group": "ヘアゴム(5個、ベーシック、B)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

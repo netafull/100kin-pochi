@@ -1,0 +1,63 @@
+{
+ "id": 42281,
+ "title": "地縛少年花子くん",
+ "date": "2025-09-12T18:00:58",
+ "modified": "2025-09-12T09:59:02",
+ "link": "https://www.daiso-sangyo.co.jp/item/42281",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582138606782",
+   "name": "クリアフォトカードガム",
+   "group": "地縛少年花子くん2",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138606799",
+   "name": "クリアブックマーカーガム",
+   "group": "地縛少年花子くん2",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138606805",
+   "name": "ダイカットクリアステッカーガム",
+   "group": "地縛少年花子くん2",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

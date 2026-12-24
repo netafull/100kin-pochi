@@ -1,0 +1,37 @@
+{
+ "id": 44817,
+ "title": "Dr.STONEラバーフィギュア",
+ "date": "2025-12-26T12:00:51",
+ "modified": "2025-12-23T13:53:46",
+ "link": "https://www.daiso-sangyo.co.jp/item/44817",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4903320168664",
+   "name": "ラバーフィギュア",
+   "group": "",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

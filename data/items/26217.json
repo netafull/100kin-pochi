@@ -1,0 +1,37 @@
+{
+ "id": 26217,
+ "title": "肩ズレ防止パーツ",
+ "date": "2023-10-10T12:00:01",
+ "modified": "2023-10-04T10:36:05",
+ "link": "https://www.daiso-sangyo.co.jp/item/26217",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480331805",
+   "name": "",
+   "group": "肩ズレ防止パーツ(2個)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

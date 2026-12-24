@@ -1,0 +1,102 @@
+{
+ "id": 32194,
+ "title": "AGAX",
+ "date": "2024-07-29T18:00:41",
+ "modified": "2024-07-24T11:29:39",
+ "link": "https://www.daiso-sangyo.co.jp/item/32194",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480384900",
+   "name": "",
+   "group": "持ち手がたためるコンパクトスプーン(AGAX、1本)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480384894",
+   "name": "",
+   "group": "持ち手がたためるコンパクトフォーク(AGAX、1本)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480384887",
+   "name": "",
+   "group": "持ち手がたためるコンパクトスポーク(AGAX、1本)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480384870",
+   "name": "",
+   "group": "かさなるアウトドアスリムコップ(AGAX、230mL)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480384863",
+   "name": "",
+   "group": "取っ手がたためるアウトドアコップ(AGAX、300mL)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480384856",
+   "name": "",
+   "group": "収納ケースになるスタッキングボウル(AGAX、2個)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 200,
+   "incl_min": 110,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

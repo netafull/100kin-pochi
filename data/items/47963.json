@@ -1,0 +1,50 @@
+{
+ "id": 47963,
+ "title": "ハイキュー!ステッカー",
+ "date": "2026-05-03T12:00:56",
+ "modified": "2026-05-01T09:52:55",
+ "link": "https://www.daiso-sangyo.co.jp/item/47963",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4903320200210",
+   "name": "A",
+   "group": "ハイキュー!証明写真風ステッカー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320200227",
+   "name": "B",
+   "group": "ハイキュー!証明写真風ステッカー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

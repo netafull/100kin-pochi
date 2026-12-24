@@ -1,0 +1,63 @@
+{
+ "id": 38861,
+ "title": "「名探偵コナン パーティータイム」アイテム",
+ "date": "2025-04-28T18:00:27",
+ "modified": "2025-04-22T14:34:36",
+ "link": "https://www.daiso-sangyo.co.jp/item/38861",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582138608908",
+   "name": "ダイカットクリアステッカーガム",
+   "group": "名探偵コナン パーティータイム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138609011",
+   "name": "スクエアコースターガム",
+   "group": "名探偵コナン パーティータイム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138609004",
+   "name": "クリアフォトカードガム",
+   "group": "名探偵コナン パーティータイム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

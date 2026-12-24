@@ -1,0 +1,37 @@
+{
+ "id": 31871,
+ "title": "アイロン接着",
+ "date": "2024-07-14T12:00:31",
+ "modified": "2024-07-10T09:42:59",
+ "link": "https://www.daiso-sangyo.co.jp/item/31871",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4595121199307",
+   "name": "",
+   "group": "アイロン接着シート",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

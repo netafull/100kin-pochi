@@ -1,0 +1,100 @@
+{
+ "id": 48753,
+ "title": "ウマ娘(第二弾)",
+ "date": "2026-06-12T12:00:40",
+ "modified": "2026-06-12T14:17:45",
+ "link": "https://www.daiso-sangyo.co.jp/item/48753",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4903320169883",
+   "name": "ダイカットステッカー",
+   "group": "ウマ娘プリティーダービー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320169869",
+   "name": "アクリルスタンド",
+   "group": "ウマ娘プリティーダービー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320169876",
+   "name": "アクリルキーホルダー",
+   "group": "ウマ娘プリティーダービー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320169845",
+   "name": "ビッグアクリルスタンド",
+   "group": "ウマ娘プリティーダービー",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 33,
+    "incl_max": 33,
+    "open_ended": false,
+    "qty": "",
+    "tax_mismatch": true
+   }
+  },
+  {
+   "jan": "4903320169852",
+   "name": "アクリルブロック",
+   "group": "ウマ娘プリティーダービー",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 33,
+    "incl_max": 33,
+    "open_ended": false,
+    "qty": "",
+    "tax_mismatch": true
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 33,
+   "incl_max": 33,
+   "open_ended": false,
+   "qty": "",
+   "tax_mismatch": true
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

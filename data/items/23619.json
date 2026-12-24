@@ -1,0 +1,128 @@
+{
+ "id": 23619,
+ "title": "ひとつテンヤ",
+ "date": "2023-05-11T12:00:38",
+ "modified": "2023-05-08T14:53:35",
+ "link": "https://www.daiso-sangyo.co.jp/item/23619",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480027517",
+   "name": "",
+   "group": "ひとつテンヤ(4号、赤金色)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480027500",
+   "name": "",
+   "group": "ひとつテンヤ(6号、赤金色)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480027494",
+   "name": "",
+   "group": "ひとつテンヤ(8号、赤金色)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480027487",
+   "name": "",
+   "group": "ひとつテンヤ(10号、赤金色)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480027449",
+   "name": "",
+   "group": "ひとつテンヤ(4号、オレンジ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480027425",
+   "name": "",
+   "group": "ひとつテンヤ(6号、オレンジ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480027418",
+   "name": "",
+   "group": "ひとつテンヤ(8号、オレンジ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480027401",
+   "name": "",
+   "group": "ひとつテンヤ(10号、オレンジ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,37 @@
+{
+ "id": 49679,
+ "title": "ダンダダン(ラバーフィギュア)",
+ "date": "2026-07-23T15:00:00",
+ "modified": "2026-07-23T15:22:17",
+ "link": "https://www.daiso-sangyo.co.jp/item/49679",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4903320200654",
+   "name": "ラバーフィギュア",
+   "group": "ダンダダン",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

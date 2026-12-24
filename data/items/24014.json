@@ -1,0 +1,63 @@
+{
+ "id": 24014,
+ "title": "ジェルパック",
+ "date": "2023-06-02T11:02:37",
+ "modified": "2023-06-02T11:02:37",
+ "link": "https://www.daiso-sangyo.co.jp/item/24014",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4940921841688",
+   "name": "",
+   "group": "ジェルパック(ヒアルロン酸)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4940921841701",
+   "name": "",
+   "group": "ジェルパック(コラーゲン)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4940921841695",
+   "name": "",
+   "group": "ジェルパック(CICA)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

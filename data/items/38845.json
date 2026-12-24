@@ -1,0 +1,63 @@
+{
+ "id": 38845,
+ "title": "グレースラメ",
+ "date": "2025-04-26T15:00:05",
+ "modified": "2025-04-22T14:28:57",
+ "link": "https://www.daiso-sangyo.co.jp/item/38845",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480484242",
+   "name": "ラベンダー",
+   "group": "毛糸(グレースラメ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480484228",
+   "name": "アイボリー",
+   "group": "毛糸(グレースラメ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480484198",
+   "name": "ローズピンク",
+   "group": "毛糸(グレースラメ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,37 @@
+{
+ "id": 32433,
+ "title": "無限ミニトマト 浅漬け職人",
+ "date": "2024-08-10T12:00:55",
+ "modified": "2024-08-08T14:27:43",
+ "link": "https://www.daiso-sangyo.co.jp/item/32433",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480507613",
+   "name": "",
+   "group": "無限ミニトマト浅漬け職人",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

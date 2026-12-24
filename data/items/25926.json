@@ -1,0 +1,63 @@
+{
+ "id": 25926,
+ "title": "クリームケース",
+ "date": "2023-09-27T12:00:37",
+ "modified": "2023-09-23T15:00:19",
+ "link": "https://www.daiso-sangyo.co.jp/item/25926",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480331294",
+   "name": "",
+   "group": "8g、3個",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480331300",
+   "name": "",
+   "group": "13g、3個",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480331317",
+   "name": "",
+   "group": "22g、3個",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,63 @@
+{
+ "id": 48718,
+ "title": "プチブロック",
+ "date": "2026-06-09T12:00:20",
+ "modified": "2026-06-12T13:52:31",
+ "link": "https://www.daiso-sangyo.co.jp/item/48718",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480916460",
+   "name": "魔法使い",
+   "group": "プチブロックDX",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480916453",
+   "name": "弓使い",
+   "group": "プチブロックDX",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480916446",
+   "name": "剣士",
+   "group": "プチブロックDX",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

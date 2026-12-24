@@ -1,0 +1,154 @@
+{
+ "id": 47517,
+ "title": "マグネットジェルネイル",
+ "date": "2026-04-03T18:00:02",
+ "modified": "2026-04-03T10:27:29",
+ "link": "https://www.daiso-sangyo.co.jp/item/47517",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480812649",
+   "name": "MG01シルキーグレー",
+   "group": "BRG ジェルネイル",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480812656",
+   "name": "MG02シルキーブラウン",
+   "group": "BRG ジェルネイル",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480812663",
+   "name": "MG03シルキーモーヴ",
+   "group": "BRG ジェルネイル",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480812670",
+   "name": "MG04シルキーローズ",
+   "group": "BRG ジェルネイル",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480812687",
+   "name": "MG05フューシャピンク",
+   "group": "BRG ジェルネイル",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480812694",
+   "name": "MG06ラグーンブルー",
+   "group": "BRG ジェルネイル",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480812700",
+   "name": "MG07ダイヤモンド",
+   "group": "BRG ジェルネイル",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480812717",
+   "name": "MG08アンバー",
+   "group": "BRG ジェルネイル",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480812724",
+   "name": "MG09ピンクガーネット",
+   "group": "BRG ジェルネイル",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480812731",
+   "name": "MG10アメジスト",
+   "group": "BRG ジェルネイル",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

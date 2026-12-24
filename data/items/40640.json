@@ -1,0 +1,204 @@
+{
+ "id": 40640,
+ "title": "サビキ釣り",
+ "date": "2025-07-14T18:00:18",
+ "modified": "2025-07-10T15:55:42",
+ "link": "https://www.daiso-sangyo.co.jp/item/40640",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4595059926013",
+   "name": "常温保存アミエビ",
+   "group": "",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480770475",
+   "name": "2個入、6号",
+   "group": "サビキカゴ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480770406",
+   "name": "2個入、10号",
+   "group": "サビキカゴ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480770390",
+   "name": "ワンタッチ式、6号",
+   "group": "サビキカゴ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480770369",
+   "name": "ワンタッチ式、10号",
+   "group": "サビキカゴ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480784656",
+   "name": "ルアーロッド1m20cm",
+   "group": "",
+   "price": {
+    "excl_min": 1000,
+    "excl_max": 1000,
+    "incl_min": 1100,
+    "incl_max": 1100,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480811482",
+   "name": "ケイムラ、5本針×1組入、4号",
+   "group": "サビキ仕掛",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480811475",
+   "name": "ケイムラ、5本針×1組入、6号)",
+   "group": "サビキ仕掛",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480390413",
+   "name": "フックリムーバー",
+   "group": "",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480833507",
+   "name": "釣り用エサトレー",
+   "group": "",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480560557",
+   "name": "竿立て用三脚",
+   "group": "",
+   "price": {
+    "excl_min": 700,
+    "excl_max": 700,
+    "incl_min": 770,
+    "incl_max": 770,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480811499",
+   "name": "アミエビスプーン",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 1000,
+   "excl_max": 1000,
+   "incl_min": 1100,
+   "incl_max": 1100,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 700,
+   "excl_max": 700,
+   "incl_min": 770,
+   "incl_max": 770,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

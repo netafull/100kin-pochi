@@ -1,0 +1,102 @@
+{
+ "id": 33548,
+ "title": "推し活フラワーブーケ",
+ "date": "2024-10-01T12:00:08",
+ "modified": "2024-10-09T13:47:23",
+ "link": "https://www.daiso-sangyo.co.jp/item/33548",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480505640",
+   "name": "",
+   "group": "プチフラワーブーケ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480505657",
+   "name": "",
+   "group": "プチフラワーブーケ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480505664",
+   "name": "",
+   "group": "プチフラワーブーケ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480505695",
+   "name": "",
+   "group": "デージーラナンキュラスブーケ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480505688",
+   "name": "",
+   "group": "デージーラナンキュラスブーケ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480505671",
+   "name": "",
+   "group": "デージーラナンキュラスブーケ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

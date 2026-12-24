@@ -1,0 +1,37 @@
+{
+ "id": 41218,
+ "title": "納豆パック収納",
+ "date": "2025-08-01T18:00:42",
+ "modified": "2025-08-01T09:53:20",
+ "link": "https://www.daiso-sangyo.co.jp/item/41218",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480476841",
+   "name": "納豆パックがピッタリ入る冷蔵庫収納ホルダー",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,102 @@
+{
+ "id": 24826,
+ "title": "シーリングシール",
+ "date": "2023-07-23T12:00:08",
+ "modified": "2023-07-20T14:57:49",
+ "link": "https://www.daiso-sangyo.co.jp/item/24826",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480346007",
+   "name": "",
+   "group": "シーリングシール(2cm、ゴールドカラー・シルバーカラー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480346021",
+   "name": "",
+   "group": "シーリングシール(2cm、レッド・ネイビー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480346014",
+   "name": "",
+   "group": "シーリングシール(2cm、グレージュ・テラコッタ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480346038",
+   "name": "",
+   "group": "シーリングシール(3cm、ゴールドカラー・シルバーカラー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480345994",
+   "name": "",
+   "group": "シーリングシール(3cm、レッド・ネイビー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480346045",
+   "name": "",
+   "group": "シーリングシール(3cm、グレージュ・テラコッタ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

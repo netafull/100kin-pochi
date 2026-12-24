@@ -1,0 +1,63 @@
+{
+ "id": 27959,
+ "title": "推しの子カード",
+ "date": "2024-02-01T12:00:12",
+ "modified": "2024-01-31T11:23:26",
+ "link": "https://www.daiso-sangyo.co.jp/item/27959",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582364525215",
+   "name": "",
+   "group": "ダイカットクリアステッカーガム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364525222",
+   "name": "",
+   "group": "フォトカードコレクションガム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364525239",
+   "name": "",
+   "group": "クリアスタンドカードガム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

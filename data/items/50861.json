@@ -1,0 +1,63 @@
+{
+ "id": 50861,
+ "title": "エアリーリリー",
+ "date": "2026-09-15T18:00:00",
+ "modified": "2026-09-15T10:57:54",
+ "link": "https://www.daiso-sangyo.co.jp/item/50861",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480545288",
+   "name": "セージグリーン",
+   "group": "毛糸(エアリーリリー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480545295",
+   "name": "ラベンダーミスト",
+   "group": "毛糸(エアリーリリー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480545301",
+   "name": "ピンクベージュ",
+   "group": "毛糸(エアリーリリー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

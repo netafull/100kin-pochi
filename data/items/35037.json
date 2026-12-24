@@ -1,0 +1,63 @@
+{
+ "id": 35037,
+ "title": "2025年ダイアリー (マンスリー・ウィークリー、クラフト)",
+ "date": "2024-11-17T12:00:43",
+ "modified": "2024-11-13T14:51:50",
+ "link": "https://www.daiso-sangyo.co.jp/item/35037",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480549682",
+   "name": "",
+   "group": "A6変形",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480549699",
+   "name": "",
+   "group": "A5変形",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480549705",
+   "name": "",
+   "group": "B6変形",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,37 @@
+{
+ "id": 41134,
+ "title": "虫除けパッチ(スティッチ)",
+ "date": "2025-07-30T15:00:30",
+ "modified": "2025-10-20T11:29:33",
+ "link": "https://www.daiso-sangyo.co.jp/item/41134",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4901080234513",
+   "name": "虫よけパッチα(スティッチ)18枚入",
+   "group": "",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,50 @@
+{
+ "id": 27803,
+ "title": "節電タップ",
+ "date": "2024-01-20T12:00:19",
+ "modified": "2024-01-17T10:18:37",
+ "link": "https://www.daiso-sangyo.co.jp/item/27803",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4971275014107",
+   "name": "",
+   "group": "3個口節電タップ1m",
+   "price": {
+    "excl_min": 700,
+    "excl_max": 1000,
+    "incl_min": 770,
+    "incl_max": 1100,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4971275014114",
+   "name": "",
+   "group": "4個口節電タップ1m",
+   "price": {
+    "excl_min": 700,
+    "excl_max": 1000,
+    "incl_min": 770,
+    "incl_max": 1100,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 700,
+   "excl_max": 1000,
+   "incl_min": 770,
+   "incl_max": 1100,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

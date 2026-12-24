@@ -1,0 +1,102 @@
+{
+ "id": 37367,
+ "title": "「狼と香辛料」アイテム",
+ "date": "2025-02-23T18:00:48",
+ "modified": "2025-02-20T16:33:13",
+ "link": "https://www.daiso-sangyo.co.jp/item/37367",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582364531773",
+   "name": "アクリルスタンド",
+   "group": "狼と香辛料 MERCHANT MEETS THE WISE WOLF",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364531780",
+   "name": "アクリルキーホルダー",
+   "group": "狼と香辛料 MERCHANT MEETS THE WISE WOLF",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364531810",
+   "name": "ダイカットステッカー",
+   "group": "狼と香辛料 MERCHANT MEETS THE WISE WOLF",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364531797",
+   "name": "アクリルカード",
+   "group": "狼と香辛料 MERCHANT MEETS THE WISE WOLF",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364531803",
+   "name": "ブックマーク",
+   "group": "狼と香辛料 MERCHANT MEETS THE WISE WOLF",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364531766",
+   "name": "ビッグアクリルスタンド",
+   "group": "狼と香辛料 MERCHANT MEETS THE WISE WOLF",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 300,
+   "incl_min": 110,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,128 @@
+{
+ "id": 45394,
+ "title": "色紙1",
+ "date": "2026-01-20T12:00:59",
+ "modified": "2026-01-22T11:56:24",
+ "link": "https://www.daiso-sangyo.co.jp/item/45394",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480976525",
+   "name": "シンプル、アイボリー",
+   "group": "二つ折り色紙",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480976532",
+   "name": "シンプル、アイボリー",
+   "group": "二つ折り色紙",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480976518",
+   "name": "両面無地、二つ折り",
+   "group": "二つ折り色紙",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480976600",
+   "name": "ポケット付、シャイニングスター",
+   "group": "二つ折り色紙",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480976587",
+   "name": "花束",
+   "group": "二つ折り色紙",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480976594",
+   "name": "ダイカット、オリーブ",
+   "group": "二つ折り色紙",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480649658",
+   "name": "さくら柄",
+   "group": "二つ折り色紙(封筒付)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480976549",
+   "name": "チューリップ畑",
+   "group": "二つ折り色紙(封筒付)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

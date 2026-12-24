@@ -1,0 +1,154 @@
+{
+ "id": 47457,
+ "title": "母の日",
+ "date": "2026-03-31T12:00:52",
+ "modified": "2026-03-31T11:14:39",
+ "link": "https://www.daiso-sangyo.co.jp/item/47457",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480737287",
+   "name": "フリルローズ",
+   "group": "ペーパーフラワー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480737256",
+   "name": "ローズ",
+   "group": "ペーパーフラワー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480737263",
+   "name": "マム",
+   "group": "ペーパーフラワー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480689531",
+   "name": "フラワー",
+   "group": "ギフトシール(箔押し)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480689548",
+   "name": "ロゴ",
+   "group": "ギフトシール(箔押し)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480312378",
+   "name": "フロストハンドルバッグ(花柄、10枚)",
+   "group": "ギフトラッピング",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480517742",
+   "name": "ショッピングバッグ(水彩フラワー、6枚)",
+   "group": "ギフトラッピング",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480689487",
+   "name": "底マチハンドルバッグ(フェミニン、6枚)",
+   "group": "ギフトラッピング",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480689494",
+   "name": "底マチ不織布巾着バッグ(フラワー)",
+   "group": "ギフトラッピング",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480689388",
+   "name": "横マチフロストハンドルバッグ(フラワー、2枚)",
+   "group": "ギフトラッピング",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

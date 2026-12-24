@@ -1,0 +1,89 @@
+{
+ "id": 37339,
+ "title": "木製マグネット",
+ "date": "2025-02-21T18:00:00",
+ "modified": "2025-02-20T13:35:05",
+ "link": "https://www.daiso-sangyo.co.jp/item/37339",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480517070",
+   "name": "半球型",
+   "group": "木製マグネット(2個)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480517087",
+   "name": "丸型",
+   "group": "木製マグネット(2個)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480517094",
+   "name": "正方形",
+   "group": "木製マグネット(2個)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480517056",
+   "name": "長さ約21cm",
+   "group": "木製マグネットバー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480517063",
+   "name": "長さ約12.8cm",
+   "group": "木製マグネットバー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 200,
+   "incl_min": 110,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

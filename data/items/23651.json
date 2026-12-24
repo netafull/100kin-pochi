@@ -1,0 +1,37 @@
+{
+ "id": 23651,
+ "title": "ヘアバンド",
+ "date": "2023-05-15T12:00:42",
+ "modified": "2023-05-08T15:49:16",
+ "link": "https://www.daiso-sangyo.co.jp/item/23651",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480232874",
+   "name": "",
+   "group": "ヘアバンド(スポーツ用、すべり止め付)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

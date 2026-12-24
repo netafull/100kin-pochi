@@ -1,0 +1,115 @@
+{
+ "id": 41665,
+ "title": "夏ギフトバッグ",
+ "date": "2025-08-20T18:00:26",
+ "modified": "2025-08-20T10:05:46",
+ "link": "https://www.daiso-sangyo.co.jp/item/41665",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480292205",
+   "name": "カラフルスター(3枚)",
+   "group": "ショッピングバッグ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480292229",
+   "name": "シンプルドット(5枚)",
+   "group": "ショッピングバッグ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480292236",
+   "name": "ダスティーフラワー(5枚)",
+   "group": "ショッピングバッグ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480292212",
+   "name": "キッズアニマル(5枚)",
+   "group": "ショッピングバッグ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480292267",
+   "name": "スターライト(5枚)",
+   "group": "ショッピングバッグ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480517742",
+   "name": "水彩フラワー(6枚)",
+   "group": "ショッピングバッグ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480689487",
+   "name": "フェミニン(6枚)",
+   "group": "底マチハンドルバッグ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

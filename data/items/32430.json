@@ -1,0 +1,37 @@
+{
+ "id": 32430,
+ "title": "絵画用木製パレット",
+ "date": "2024-08-09T18:00:07",
+ "modified": "2024-08-08T14:24:52",
+ "link": "https://www.daiso-sangyo.co.jp/item/32430",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480538303",
+   "name": "",
+   "group": "絵画用木製パレット(300mmx238mmx3mm)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

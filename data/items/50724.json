@@ -1,0 +1,89 @@
+{
+ "id": 50724,
+ "title": "ディズニーDカン付き巾着",
+ "date": "2026-09-08T18:00:00",
+ "modified": "2026-09-09T11:12:03",
+ "link": "https://www.daiso-sangyo.co.jp/item/50724",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550746055964",
+   "name": "ミッキーマウス",
+   "group": "ディズニーデザインDカン付巾着",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746055971",
+   "name": "ミニーマウス",
+   "group": "ディズニーデザインDカン付巾着",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746055988",
+   "name": "ベイマックス",
+   "group": "ディズニーデザインDカン付巾着",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746055995",
+   "name": "くまのプーさん",
+   "group": "ディズニーデザインDカン付巾着",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746056008",
+   "name": "ディズニーマリー",
+   "group": "ディズニーデザインDカン付巾着",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

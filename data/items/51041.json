@@ -1,0 +1,31 @@
+{
+ "id": 51041,
+ "title": "キュンミー肌メイク",
+ "date": "2026-09-20T15:00:00",
+ "modified": "2026-09-24T15:44:15",
+ "link": "https://www.daiso-sangyo.co.jp/item/51041",
+ "has_detail": false,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

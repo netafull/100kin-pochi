@@ -1,0 +1,37 @@
+{
+ "id": 41387,
+ "title": "手袋ピタット",
+ "date": "2025-08-08T12:00:14",
+ "modified": "2025-08-05T15:39:51",
+ "link": "https://www.daiso-sangyo.co.jp/item/41387",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4945319030699",
+   "name": "手袋ピタット",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

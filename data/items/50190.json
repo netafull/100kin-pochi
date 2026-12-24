@@ -1,0 +1,63 @@
+{
+ "id": 50190,
+ "title": "グラデーションミスト",
+ "date": "2026-08-13T12:00:00",
+ "modified": "2026-08-20T09:55:55",
+ "link": "https://www.daiso-sangyo.co.jp/item/50190",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480986647",
+   "name": "GS1(サンセット)",
+   "group": "毛糸(グラデーションミスト)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480986661",
+   "name": "GS2(ルビー)",
+   "group": "毛糸(グラデーションミスト)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480986678",
+   "name": "GS3(ウッド)",
+   "group": "毛糸(グラデーションミスト)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

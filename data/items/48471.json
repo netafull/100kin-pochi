@@ -1,0 +1,63 @@
+{
+ "id": 48471,
+ "title": "ミニフレームキット",
+ "date": "2026-05-27T12:00:39",
+ "modified": "2026-06-01T13:24:11",
+ "link": "https://www.daiso-sangyo.co.jp/item/48471",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480831688",
+   "name": "ハート",
+   "group": "ミニフレームキット",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480832029",
+   "name": "お守り",
+   "group": "ミニフレームキット",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480832012",
+   "name": "フラワーサークル",
+   "group": "ミニフレームキット",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

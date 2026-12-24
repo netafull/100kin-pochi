@@ -1,0 +1,63 @@
+{
+ "id": 34476,
+ "title": "糸綴じ学習帳",
+ "date": "2024-11-01T18:00:01",
+ "modified": "2024-10-30T14:28:37",
+ "link": "https://www.daiso-sangyo.co.jp/item/34476",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480505282",
+   "name": "",
+   "group": "猫",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480505299",
+   "name": "",
+   "group": "ビションフリーゼ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480505305",
+   "name": "",
+   "group": "柴犬",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,37 @@
+{
+ "id": 52429,
+ "title": "葬送のフリーレン_ラバーフィギュア",
+ "date": "2026-12-06T18:00:00",
+ "modified": "2026-12-04T17:02:24",
+ "link": "https://www.daiso-sangyo.co.jp/item/52429",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4903320200746",
+   "name": "ラバーフィギュア",
+   "group": "",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

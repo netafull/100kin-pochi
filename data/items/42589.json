@@ -1,0 +1,141 @@
+{
+ "id": 42589,
+ "title": "ディズニークリアカードケース",
+ "date": "2025-09-19T12:00:39",
+ "modified": "2025-09-18T14:03:23",
+ "link": "https://www.daiso-sangyo.co.jp/item/42589",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480780207",
+   "name": "ミッキーマウス",
+   "group": "クリアカードケース",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480780191",
+   "name": "101匹わんちゃん",
+   "group": "クリアカードケース",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480780184",
+   "name": "ドナルドダック",
+   "group": "クリアカードケース",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480780177",
+   "name": "エイリアン",
+   "group": "クリアカードケース",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480780160",
+   "name": "チップ&デール",
+   "group": "クリアカードケース",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480780153",
+   "name": "「おしゃれキャット」マリー",
+   "group": "クリアカードケース",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480780146",
+   "name": "ベイマックス",
+   "group": "クリアカードケース",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480780122",
+   "name": "ヤングオイスター",
+   "group": "クリアカードケース",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480780139",
+   "name": "スティッチ",
+   "group": "クリアカードケース",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

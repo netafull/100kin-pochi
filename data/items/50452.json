@@ -1,0 +1,37 @@
+{
+ "id": 50452,
+ "title": "しっとり果実 りんご",
+ "date": "2026-09-01T15:00:00",
+ "modified": "2026-08-27T16:59:25",
+ "link": "https://www.daiso-sangyo.co.jp/item/50452",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4571104590767",
+   "name": "ファーストジャパン だいぞう しっとり果実 りんご 30g",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

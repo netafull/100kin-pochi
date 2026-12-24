@@ -1,0 +1,63 @@
+{
+ "id": 24384,
+ "title": "ビネガードリンク",
+ "date": "2023-06-24T12:00:48",
+ "modified": "2023-06-22T13:43:42",
+ "link": "https://www.daiso-sangyo.co.jp/item/24384",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4939505520620",
+   "name": "",
+   "group": "サーフ りんご黒酢ドリンク 350ml",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4939505520644",
+   "name": "",
+   "group": "サーフ ブルーベリー黒酢ドリンク 350ml",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4939505520637",
+   "name": "",
+   "group": "サーフ ざくろ黒酢ドリンク 350ml",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,37 @@
+{
+ "id": 24657,
+ "title": "スコールとちおとめ",
+ "date": "2023-07-09T18:00:41",
+ "modified": "2023-07-06T10:54:52",
+ "link": "https://www.daiso-sangyo.co.jp/item/24657",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4902986555252",
+   "name": "",
+   "group": "南日本酪農協同 スコールとちおとめ 500ml",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

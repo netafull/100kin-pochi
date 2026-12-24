@@ -1,0 +1,23 @@
+{
+ "id": 30368,
+ "title": "ポーチ",
+ "date": "2024-05-17T12:00:32",
+ "modified": "2024-05-23T14:31:52",
+ "link": "https://www.daiso-sangyo.co.jp/item/30368",
+ "has_detail": false,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 200,
+   "incl_min": 110,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

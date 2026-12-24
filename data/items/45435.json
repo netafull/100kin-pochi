@@ -1,0 +1,50 @@
+{
+ "id": 45435,
+ "title": "防水パッキンタップ",
+ "date": "2026-01-23T18:00:13",
+ "modified": "2026-01-23T11:47:33",
+ "link": "https://www.daiso-sangyo.co.jp/item/45435",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4971275017641",
+   "name": "白",
+   "group": "電源タップ 3口1m雷ガード&防水パッキン付",
+   "price": {
+    "excl_min": 700,
+    "excl_max": 700,
+    "incl_min": 770,
+    "incl_max": 770,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4971275017658",
+   "name": "黒",
+   "group": "電源タップ 3口1m雷ガード&防水パッキン付",
+   "price": {
+    "excl_min": 700,
+    "excl_max": 700,
+    "incl_min": 770,
+    "incl_max": 770,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 700,
+   "excl_max": 700,
+   "incl_min": 770,
+   "incl_max": 770,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

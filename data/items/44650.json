@@ -1,0 +1,84 @@
+{
+ "id": 44650,
+ "title": "ぬい活パーツ",
+ "date": "2025-12-13T18:00:39",
+ "modified": "2025-12-16T08:55:19",
+ "link": "https://www.daiso-sangyo.co.jp/item/44650",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4595056384021",
+   "name": "ノーブルカラー",
+   "group": "フェルトシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4595056384014",
+   "name": "パッションカラー",
+   "group": "フェルトシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4595056384038",
+   "name": "ビタミンカラー",
+   "group": "フェルトシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480565279",
+   "name": "ボディ(マシュマロタイプ)",
+   "group": "フェルトシール",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

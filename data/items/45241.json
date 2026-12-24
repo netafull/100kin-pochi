@@ -1,0 +1,50 @@
+{
+ "id": 45241,
+ "title": "節分_おもちゃ",
+ "date": "2026-01-17T12:00:41",
+ "modified": "2026-01-16T10:40:12",
+ "link": "https://www.daiso-sangyo.co.jp/item/45241",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4945319030705",
+   "name": "ソフトソード",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4945319030712",
+   "name": "やわらか!おもちゃの刀",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

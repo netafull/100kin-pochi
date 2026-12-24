@@ -1,0 +1,23 @@
+{
+ "id": 50864,
+ "title": "バニーコンビニ",
+ "date": "2026-09-16T12:00:00",
+ "modified": "2026-09-15T11:03:33",
+ "link": "https://www.daiso-sangyo.co.jp/item/50864",
+ "has_detail": true,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

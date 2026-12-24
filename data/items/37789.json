@@ -1,0 +1,50 @@
+{
+ "id": 37789,
+ "title": "ウィスパーうすさら吸水",
+ "date": "2025-03-11T18:00:50",
+ "modified": "2025-03-11T14:41:39",
+ "link": "https://www.daiso-sangyo.co.jp/item/37789",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4902430881531",
+   "name": "30cc 22枚",
+   "group": "ウィスパーうすさら吸水",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4902430874335",
+   "name": "50cc 18枚",
+   "group": "ウィスパーうすさら吸水",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,71 @@
+{
+ "id": 47811,
+ "title": "粘着クリーナー",
+ "date": "2026-04-21T12:00:31",
+ "modified": "2026-04-21T10:35:56",
+ "link": "https://www.daiso-sangyo.co.jp/item/47811",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480694887",
+   "name": "粘着ゲルクリーナー",
+   "group": "",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480740737",
+   "name": "ブラシ一体ケース付粘着クリーナー",
+   "group": "",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480694856",
+   "name": "ケース一体式粘着クリーナー",
+   "group": "",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

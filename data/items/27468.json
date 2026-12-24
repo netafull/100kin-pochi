@@ -1,0 +1,50 @@
+{
+ "id": 27468,
+ "title": "焼き干し芋",
+ "date": "2023-12-23T12:00:35",
+ "modified": "2023-12-19T17:08:00",
+ "link": "https://www.daiso-sangyo.co.jp/item/27468",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4571104589136",
+   "name": "",
+   "group": "ファーストジャパン 焼き干し芋 平切り 75g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4571104589129",
+   "name": "",
+   "group": "ファーストジャパン 焼き干し芋 スティック 75g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

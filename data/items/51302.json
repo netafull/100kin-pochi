@@ -1,0 +1,89 @@
+{
+ "id": 51302,
+ "title": "排水ブラシシリーズ",
+ "date": "2026-10-04T18:00:00",
+ "modified": "2026-10-02T17:25:42",
+ "link": "https://www.daiso-sangyo.co.jp/item/51302",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480872803",
+   "name": "二つの素材でパイプ中の汚れをしっかり落とすパイプクリーナー",
+   "group": "排水ブラシシリーズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480872834",
+   "name": "折りたたんで収納できる排水口ブラシ",
+   "group": "排水ブラシシリーズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480872827",
+   "name": "排水管ブラシ",
+   "group": "排水ブラシシリーズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480872810",
+   "name": "4連パイプクリーナー",
+   "group": "排水ブラシシリーズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480872841",
+   "name": "しっかり泡立ちヌメリを落とす排水バスケットクリーナー",
+   "group": "排水ブラシシリーズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

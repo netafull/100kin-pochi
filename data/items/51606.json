@@ -1,0 +1,63 @@
+{
+ "id": 51606,
+ "title": "ディズニーオーバルネイルシール",
+ "date": "2026-10-21T15:00:00",
+ "modified": "2026-10-21T11:31:38",
+ "link": "https://www.daiso-sangyo.co.jp/item/51606",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480969206",
+   "name": "ミッキーアイコン",
+   "group": "オーバルネイルシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480969176",
+   "name": "ふしぎの国のアリス",
+   "group": "オーバルネイルシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480969213",
+   "name": "ディズニーマリー",
+   "group": "オーバルネイルシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

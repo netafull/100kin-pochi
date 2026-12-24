@@ -1,0 +1,102 @@
+{
+ "id": 43481,
+ "title": "リボンシュクレシール",
+ "date": "2025-10-24T18:00:36",
+ "modified": "2025-10-23T11:21:17",
+ "link": "https://www.daiso-sangyo.co.jp/item/43481",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480767581",
+   "name": "ベージュ",
+   "group": "リボンシュクレシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480767574",
+   "name": "ブルー",
+   "group": "リボンシュクレシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480767567",
+   "name": "ピンク",
+   "group": "リボンシュクレシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480767550",
+   "name": "ブラウン",
+   "group": "リボンシュクレシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480767543",
+   "name": "イエロー",
+   "group": "リボンシュクレシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480767536",
+   "name": "グレー",
+   "group": "リボンシュクレシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

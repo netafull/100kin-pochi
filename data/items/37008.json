@@ -1,0 +1,102 @@
+{
+ "id": 37008,
+ "title": "ロッツォラッピングアイテム",
+ "date": "2025-02-10T18:00:39",
+ "modified": "2025-02-07T15:51:53",
+ "link": "https://www.daiso-sangyo.co.jp/item/37008",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480594286",
+   "name": "底マチジップバッグ 4枚(11×12×5cm)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480594279",
+   "name": "底マチジップハンドルバッグ 4枚(17×13×5cm)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480594262",
+   "name": "底マチクリアバッグ 6枚(18.5×12×5cm)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480594248",
+   "name": "横マチフロストハンドルバッグ 6枚(19×13×6cm)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480594231",
+   "name": "フロストハンドルバッグ 5枚(23×19cm)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480594224",
+   "name": "窓付ペーパーバッグ(14×14×11cm)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

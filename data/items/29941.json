@@ -1,0 +1,37 @@
+{
+ "id": 29941,
+ "title": "ダンジョン飯",
+ "date": "2024-05-02T18:00:29",
+ "modified": "2024-05-01T13:41:44",
+ "link": "https://www.daiso-sangyo.co.jp/item/29941",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4573592715615",
+   "name": "",
+   "group": "ブシロード トレーディングカード コレクションクリア 「ダンジョン飯」",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

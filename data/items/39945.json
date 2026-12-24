@@ -1,0 +1,50 @@
+{
+ "id": 39945,
+ "title": "ペーパーパスポート ケース",
+ "date": "2025-06-14T12:00:38",
+ "modified": "2025-06-11T10:39:35",
+ "link": "https://www.daiso-sangyo.co.jp/item/39945",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480724461",
+   "name": "猫",
+   "group": "ペーパーパスポートケース",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480724478",
+   "name": "地球儀",
+   "group": "ペーパーパスポートケース",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

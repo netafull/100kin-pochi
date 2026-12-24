@@ -1,0 +1,128 @@
+{
+ "id": 46423,
+ "title": "ディズニーデザインタオル",
+ "date": "2026-02-10T18:00:38",
+ "modified": "2026-02-18T11:19:25",
+ "link": "https://www.daiso-sangyo.co.jp/item/46423",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480942681",
+   "name": "ディズニープリンセス",
+   "group": "プリントタオル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480942698",
+   "name": "くまのプーさん",
+   "group": "プリントタオル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480942704",
+   "name": "トイ・ストーリー",
+   "group": "プリントタオル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480946382",
+   "name": "ミッキー/ミニー",
+   "group": "プリントタオル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480942766",
+   "name": "ディズニープリンセス",
+   "group": "ループ付タオル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480942773",
+   "name": "くまのプーさん",
+   "group": "ループ付タオル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480946443",
+   "name": "トイ・ストーリー",
+   "group": "ループ付タオル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480946375",
+   "name": "ミッキー/ミニー",
+   "group": "ループ付タオル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,37 @@
+{
+ "id": 41712,
+ "title": "ビーズ(ヒツジ・ブタ・イヌ)",
+ "date": "2025-08-24T12:00:56",
+ "modified": "2025-08-22T09:35:34",
+ "link": "https://www.daiso-sangyo.co.jp/item/41712",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480664002",
+   "name": "ビーズ(ヒツジ・ブタ・イヌ)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

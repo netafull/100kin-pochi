@@ -1,0 +1,102 @@
+{
+ "id": 42654,
+ "title": "シール(オエカキデイズ)",
+ "date": "2025-09-25T18:00:32",
+ "modified": "2025-09-24T11:30:24",
+ "link": "https://www.daiso-sangyo.co.jp/item/42654",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480810119",
+   "name": "夜更かし",
+   "group": "シール(オエカキデイズ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480810126",
+   "name": "お茶会",
+   "group": "シール(オエカキデイズ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480810133",
+   "name": "クッキング",
+   "group": "シール(オエカキデイズ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480810140",
+   "name": "モーニング",
+   "group": "シール(オエカキデイズ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480810157",
+   "name": "お掃除",
+   "group": "シール(オエカキデイズ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480810164",
+   "name": "お散歩",
+   "group": "シール(オエカキデイズ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

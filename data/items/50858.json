@@ -1,0 +1,63 @@
+{
+ "id": 50858,
+ "title": "毛糸(メタリックヤーン)",
+ "date": "2026-09-15T12:00:00",
+ "modified": "2026-09-15T10:54:48",
+ "link": "https://www.daiso-sangyo.co.jp/item/50858",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480986401",
+   "name": "シルバーカラー",
+   "group": "毛糸 メタリックヤーン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480986418",
+   "name": "ゴールドカラー",
+   "group": "毛糸 メタリックヤーン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480986425",
+   "name": "ブロンズカラー",
+   "group": "毛糸 メタリックヤーン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

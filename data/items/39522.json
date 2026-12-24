@@ -1,0 +1,76 @@
+{
+ "id": 39522,
+ "title": "夏ハンドメイドアイテム",
+ "date": "2025-05-25T12:00:44",
+ "modified": "2025-05-22T14:12:52",
+ "link": "https://www.daiso-sangyo.co.jp/item/39522",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480733333",
+   "name": "貝殻風ビーズ(18個)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480733326",
+   "name": "イルカチャーム(5個)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480783239",
+   "name": "マリンチャーム(舵輪、ミックス、5個)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480347738",
+   "name": "ヨーヨービーズ(15個)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

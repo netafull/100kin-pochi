@@ -1,0 +1,33 @@
+{
+ "id": 47302,
+ "title": "タツノコプロ",
+ "date": "2026-03-29T12:00:28",
+ "modified": "2026-03-27T11:16:56",
+ "link": "https://www.daiso-sangyo.co.jp/item/47302",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582138609769",
+   "name": "キャラ&アニメロゴ クリアステッカーガム",
+   "group": "タツノコプロ",
+   "price": null
+  },
+  {
+   "jan": "4582138609776",
+   "name": "ガールズコレクション ダイカットふせんガム",
+   "group": "タツノコプロ",
+   "price": null
+  },
+  {
+   "jan": "4582138609783",
+   "name": "ガールズコレクション ダイカットステッカーガム",
+   "group": "タツノコプロ",
+   "price": null
+  }
+ ],
+ "prices": [],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,102 @@
+{
+ "id": 49053,
+ "title": "ハイキュー!ぬいぐるみVer.2",
+ "date": "2026-06-26T18:00:00",
+ "modified": "2026-06-26T15:41:31",
+ "link": "https://www.daiso-sangyo.co.jp/item/49053",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582364538222",
+   "name": "影山 飛雄",
+   "group": "ハイキュー!ぬいぐるみキーホルダー 第2弾",
+   "price": {
+    "excl_min": 700,
+    "excl_max": 700,
+    "incl_min": 770,
+    "incl_max": 770,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364538239",
+   "name": "澤村 大地",
+   "group": "ハイキュー!ぬいぐるみキーホルダー 第2弾",
+   "price": {
+    "excl_min": 700,
+    "excl_max": 700,
+    "incl_min": 770,
+    "incl_max": 770,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364538246",
+   "name": "菅原 孝支",
+   "group": "ハイキュー!ぬいぐるみキーホルダー 第2弾",
+   "price": {
+    "excl_min": 700,
+    "excl_max": 700,
+    "incl_min": 770,
+    "incl_max": 770,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364538253",
+   "name": "東峰 旭",
+   "group": "ハイキュー!ぬいぐるみキーホルダー 第2弾",
+   "price": {
+    "excl_min": 700,
+    "excl_max": 700,
+    "incl_min": 770,
+    "incl_max": 770,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364538260",
+   "name": "木兎 光太郎",
+   "group": "ハイキュー!ぬいぐるみキーホルダー 第2弾",
+   "price": {
+    "excl_min": 700,
+    "excl_max": 700,
+    "incl_min": 770,
+    "incl_max": 770,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364538277",
+   "name": "赤葦 京治",
+   "group": "ハイキュー!ぬいぐるみキーホルダー 第2弾",
+   "price": {
+    "excl_min": 700,
+    "excl_max": 700,
+    "incl_min": 770,
+    "incl_max": 770,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 700,
+   "excl_max": 700,
+   "incl_min": 770,
+   "incl_max": 770,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,37 @@
+{
+ "id": 31451,
+ "title": "ITOクレンジング タオル携帯パック",
+ "date": "2024-07-03T18:00:35",
+ "modified": "2024-06-27T15:27:56",
+ "link": "https://www.daiso-sangyo.co.jp/item/31451",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4573267330082",
+   "name": "",
+   "group": "ITOクレンジングタオル携帯パック",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

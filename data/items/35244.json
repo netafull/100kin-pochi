@@ -1,0 +1,141 @@
+{
+ "id": 35244,
+ "title": "ビジネスダイアリー",
+ "date": "2024-11-24T12:00:03",
+ "modified": "2024-11-20T16:32:05",
+ "link": "https://www.daiso-sangyo.co.jp/item/35244",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480549552",
+   "name": "",
+   "group": "スーパーポケット判、ブラック",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480549606",
+   "name": "",
+   "group": "見開き1週間、B6、ブラウン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480549613",
+   "name": "",
+   "group": "見開き1週間、B6、ネイビー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480549620",
+   "name": "",
+   "group": "見開き1週間、B6、ブラック",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480549637",
+   "name": "",
+   "group": "見開き2週間、A6スリム、ネイビー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480549644",
+   "name": "",
+   "group": "見開き2週間、A6スリム、ブラック",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480549651",
+   "name": "",
+   "group": "見開き1週間、A6スリム、ネイビー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480549668",
+   "name": "",
+   "group": "見開き1週間、A6スリム、ブラック",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480549675",
+   "name": "",
+   "group": "見開き2週間、B7変形、ブラック",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 300,
+   "incl_min": 110,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

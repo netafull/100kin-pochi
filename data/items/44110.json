@@ -1,0 +1,58 @@
+{
+ "id": 44110,
+ "title": "コカ・コーラ(パズル、コンテナ)",
+ "date": "2025-11-26T12:00:15",
+ "modified": "2025-11-20T13:23:32",
+ "link": "https://www.daiso-sangyo.co.jp/item/44110",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480809106",
+   "name": "パズル、1,000pcs",
+   "group": "",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480813554",
+   "name": "折り畳みコンテナ(取手付)",
+   "group": "",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,50 @@
+{
+ "id": 46467,
+ "title": "ワキ汗パッド",
+ "date": "2026-02-19T18:00:23",
+ "modified": "2026-02-18T12:05:33",
+ "link": "https://www.daiso-sangyo.co.jp/item/46467",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480900674",
+   "name": "ホワイト",
+   "group": "抗菌防臭ワキ汗パッド",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480900681",
+   "name": "ベージュ",
+   "group": "抗菌防臭ワキ汗パッド",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

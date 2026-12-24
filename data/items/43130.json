@@ -1,0 +1,149 @@
+{
+ "id": 43130,
+ "title": "アクリル毛糸",
+ "date": "2025-10-15T18:00:46",
+ "modified": "2025-10-15T09:48:03",
+ "link": "https://www.daiso-sangyo.co.jp/item/43130",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480854007",
+   "name": "ペールオレンジ",
+   "group": "抗菌防臭アクリル毛糸",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480854014",
+   "name": "チャコールグレー",
+   "group": "抗菌防臭アクリル毛糸",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480513041",
+   "name": "ターコイズブルー",
+   "group": "抗菌防臭アクリル毛糸",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759623",
+   "name": "スノーホワイト",
+   "group": "毛糸(アクリル毛糸)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759630",
+   "name": "ナイトフォレスト",
+   "group": "毛糸(アクリル毛糸)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759647",
+   "name": "ボルドー",
+   "group": "毛糸(アクリル毛糸)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759807",
+   "name": "ラインミックス、ホワイト",
+   "group": "毛糸",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759814",
+   "name": "ラインミックス、ピンク",
+   "group": "毛糸",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759821",
+   "name": "ラインミックス、モノトーン",
+   "group": "毛糸",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

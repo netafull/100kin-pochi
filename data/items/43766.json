@@ -1,0 +1,196 @@
+{
+ "id": 43766,
+ "title": "裏起毛ソックス",
+ "date": "2025-11-04T18:00:24",
+ "modified": "2025-11-04T15:19:25",
+ "link": "https://www.daiso-sangyo.co.jp/item/43766",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480612744",
+   "name": "オルテガ柄",
+   "group": "裏起毛パイルソックス(レディース、吸湿発熱)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480612751",
+   "name": "色切替",
+   "group": "裏起毛パイルソックス(レディース、吸湿発熱)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480612775",
+   "name": "幾何学柄",
+   "group": "裏起毛パイルソックス(レディース、吸湿発熱)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480612768",
+   "name": "リブ調",
+   "group": "裏起毛パイルソックス(レディース、吸湿発熱)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480612690",
+   "name": "色切替",
+   "group": "裏起毛パイルソックス(メンズ、吸湿発熱)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480612737",
+   "name": "TOPシンカー",
+   "group": "裏起毛パイルソックス(メンズ、吸湿発熱)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480612683",
+   "name": "フェアアイル柄",
+   "group": "裏起毛パイルソックス(メンズ、吸湿発熱)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480612720",
+   "name": "TOPシンカー、大寸",
+   "group": "裏起毛パイルソックス(メンズ、吸湿発熱)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480614786",
+   "name": "ギンガムチェック",
+   "group": "ぬくぬくルームソックス(レディース、モール系)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480614793",
+   "name": "ストライプ",
+   "group": "ぬくぬくルームソックス(レディース、モール系)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480614779",
+   "name": "色切替",
+   "group": "ぬくぬくルームソックス(レディース、モール系)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480864242",
+   "name": "ルームソックス(アニマル、肉球B)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

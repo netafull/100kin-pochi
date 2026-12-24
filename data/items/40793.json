@@ -1,0 +1,115 @@
+{
+ "id": 40793,
+ "title": "ふわっと軽いねんど",
+ "date": "2025-07-21T12:00:44",
+ "modified": "2025-07-18T14:41:53",
+ "link": "https://www.daiso-sangyo.co.jp/item/40793",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4945319020393",
+   "name": "白",
+   "group": "ふわっと軽いねんど",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4945319020416",
+   "name": "サーモンピンク",
+   "group": "ふわっと軽いねんど",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4945319020423",
+   "name": "黄色",
+   "group": "ふわっと軽いねんど",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4945319020454",
+   "name": "緑",
+   "group": "ふわっと軽いねんど",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4945319020430",
+   "name": "青",
+   "group": "ふわっと軽いねんど",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4945319020409",
+   "name": "赤",
+   "group": "ふわっと軽いねんど",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4945319020461",
+   "name": "軽いねんど 黒",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

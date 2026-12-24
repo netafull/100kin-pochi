@@ -1,0 +1,76 @@
+{
+ "id": 36930,
+ "title": "レザー調アイテム",
+ "date": "2025-02-08T12:00:26",
+ "modified": "2025-02-06T16:29:42",
+ "link": "https://www.daiso-sangyo.co.jp/item/36930",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480686356",
+   "name": "ベーシック",
+   "group": "レザー調4連キーケース",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480686288",
+   "name": "カラー",
+   "group": "レザー調マグネット入キーホルダー",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480686561",
+   "name": "ベーシック",
+   "group": "レザー調マグネット入キーホルダー",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480686318",
+   "name": "ベーシック",
+   "group": "レザー調マチ付き名刺ケース",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,63 @@
+{
+ "id": 27690,
+ "title": "メモリーカードリーダー",
+ "date": "2024-01-15T18:00:43",
+ "modified": "2024-01-10T16:46:27",
+ "link": "https://www.daiso-sangyo.co.jp/item/27690",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4571526400149",
+   "name": "",
+   "group": "メモリーカードリーダー",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 700,
+    "incl_min": 220,
+    "incl_max": 770,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4571526400132",
+   "name": "",
+   "group": "マイクロメモリーSDカード 64GB",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 700,
+    "incl_min": 220,
+    "incl_max": 770,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4571526400101",
+   "name": "",
+   "group": "マイクロメモリーSDカード 32GB",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 700,
+    "incl_min": 220,
+    "incl_max": 770,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 700,
+   "incl_min": 220,
+   "incl_max": 770,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,102 @@
+{
+ "id": 41047,
+ "title": "毛糸(フラッフィー)",
+ "date": "2025-07-28T15:00:47",
+ "modified": "2025-07-25T16:27:43",
+ "link": "https://www.daiso-sangyo.co.jp/item/41047",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480546773",
+   "name": "ブラウン",
+   "group": "毛糸(フラッフィー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480546766",
+   "name": "チャコールグレー",
+   "group": "毛糸(フラッフィー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480546759",
+   "name": "オフホワイト)",
+   "group": "毛糸(フラッフィー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480546735",
+   "name": "アクアブルー",
+   "group": "毛糸(フラッフィー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480755847",
+   "name": "サクラ",
+   "group": "毛糸(フラッフィー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480755885",
+   "name": "グレープ",
+   "group": "毛糸(フラッフィー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

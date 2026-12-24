@@ -1,0 +1,37 @@
+{
+ "id": 46894,
+ "title": "WINDBREAKERぬいぐるみ",
+ "date": "2026-03-09T18:00:21",
+ "modified": "2026-03-10T11:28:44",
+ "link": "https://www.daiso-sangyo.co.jp/item/46894",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4903320169456",
+   "name": "ぬいぐるみキーホルダー",
+   "group": "WIND BREAKER",
+   "price": {
+    "excl_min": 700,
+    "excl_max": 700,
+    "incl_min": 770,
+    "incl_max": 770,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 700,
+   "excl_max": 700,
+   "incl_min": 770,
+   "incl_max": 770,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

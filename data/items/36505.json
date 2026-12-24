@@ -1,0 +1,89 @@
+{
+ "id": 36505,
+ "title": "プリンセスメイク(ハンドクリーム)",
+ "date": "2025-01-25T18:00:42",
+ "modified": "2025-01-22T15:52:54",
+ "link": "https://www.daiso-sangyo.co.jp/item/36505",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480187068",
+   "name": "シャボン(アリエル)",
+   "group": "SJハンドクリーム",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480187051",
+   "name": "ブーケ(ベル)",
+   "group": "SJハンドクリーム",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480187044",
+   "name": "フローラル(シンデレラ)",
+   "group": "SJハンドクリーム",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480187037",
+   "name": "キンモクセイ(ラプンツェル)",
+   "group": "SJハンドクリーム",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480187020",
+   "name": "フルーティ(ジャスミン)",
+   "group": "SJハンドクリーム",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

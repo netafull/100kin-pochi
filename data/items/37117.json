@@ -1,0 +1,102 @@
+{
+ "id": 37117,
+ "title": "「魔法使いの約束」アイテム",
+ "date": "2025-02-17T18:00:30",
+ "modified": "2025-02-13T15:40:06",
+ "link": "https://www.daiso-sangyo.co.jp/item/37117",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582364533586",
+   "name": "",
+   "group": "魔法使いの約束 アクリルメモスタンド",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364533609",
+   "name": "",
+   "group": "魔法使いの約束 アクリルコースター",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364533616",
+   "name": "",
+   "group": "魔法使いの約束 ダイカットステッカー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364533623",
+   "name": "",
+   "group": "魔法使いの約束 ミニ缶バッジ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364533579",
+   "name": "",
+   "group": "魔法使いの約束 チェーン付きファスナーケース",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364533593",
+   "name": "",
+   "group": "魔法使いの約束 プチ巾着",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

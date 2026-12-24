@@ -1,0 +1,37 @@
+{
+ "id": 48980,
+ "title": "首振り網戸ワイパー",
+ "date": "2026-06-19T12:00:00",
+ "modified": "2026-06-24T16:42:06",
+ "link": "https://www.daiso-sangyo.co.jp/item/48980",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480761473",
+   "name": "首振り網戸クリーナー(2段階伸縮)",
+   "group": "",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

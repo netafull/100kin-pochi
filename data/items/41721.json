@@ -1,0 +1,102 @@
+{
+ "id": 41721,
+ "title": "毛糸(メランジモヘア)",
+ "date": "2025-08-26T12:00:16",
+ "modified": "2025-08-22T09:49:01",
+ "link": "https://www.daiso-sangyo.co.jp/item/41721",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480546476",
+   "name": "MH1(ホワイト)",
+   "group": "毛糸(メランジモヘア調)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480546483",
+   "name": "MH2(サンドベージュ)",
+   "group": "毛糸(メランジモヘア調)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480546490",
+   "name": "MH3(グレー)",
+   "group": "毛糸(メランジモヘア調)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480755700",
+   "name": "MH7(マスタード)",
+   "group": "毛糸(メランジモヘア調)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480755717",
+   "name": "MH8(ソフトパープル)",
+   "group": "毛糸(メランジモヘア調)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480755724",
+   "name": "MH9(グレイッシュブルー)",
+   "group": "毛糸(メランジモヘア調)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

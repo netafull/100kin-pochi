@@ -1,0 +1,50 @@
+{
+ "id": 24262,
+ "title": "麻辣マニア",
+ "date": "2023-06-18T12:00:04",
+ "modified": "2023-06-14T10:14:14",
+ "link": "https://www.daiso-sangyo.co.jp/item/24262",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4562104354008",
+   "name": "",
+   "group": "オンガネジャパン 麻辣マニアラーメン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582531740083",
+   "name": "",
+   "group": "オンガネジャパン 麻辣マニア 10包入",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

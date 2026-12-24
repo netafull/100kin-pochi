@@ -1,0 +1,63 @@
+{
+ "id": 25874,
+ "title": "フラワーベース",
+ "date": "2023-09-23T12:00:37",
+ "modified": "2023-09-21T18:56:49",
+ "link": "https://www.daiso-sangyo.co.jp/item/25874",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582281741668",
+   "name": "",
+   "group": "スリム型",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582281741699",
+   "name": "",
+   "group": "クリップ型 2P",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582281741637",
+   "name": "",
+   "group": "スクエア型",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,37 @@
+{
+ "id": 51647,
+ "title": "ハニーガーリックパウダー",
+ "date": "2026-10-06T12:00:00",
+ "modified": "2026-10-21T14:12:00",
+ "link": "https://www.daiso-sangyo.co.jp/item/51647",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4904621059798",
+   "name": "ダイショー ハニーガーリックパウダー 20g",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

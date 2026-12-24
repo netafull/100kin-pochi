@@ -1,0 +1,102 @@
+{
+ "id": 40137,
+ "title": "レース糸",
+ "date": "2025-06-18T15:00:06",
+ "modified": "2025-06-18T11:59:32",
+ "link": "https://www.daiso-sangyo.co.jp/item/40137",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480759654",
+   "name": "ペールピンク",
+   "group": "レース糸(#60極細)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759661",
+   "name": "ホワイト",
+   "group": "レース糸(#60極細)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759678",
+   "name": "ライトグリーン",
+   "group": "レース糸(#60極細)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759685",
+   "name": "マスタード",
+   "group": "レース糸(#60極細)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759692",
+   "name": "アッシュブルー",
+   "group": "レース糸(#60極細)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759708",
+   "name": "パープル",
+   "group": "レース糸(#60極細)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

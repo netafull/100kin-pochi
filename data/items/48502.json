@@ -1,0 +1,63 @@
+{
+ "id": 48502,
+ "title": "ディズニーデザインデイリーバッグ",
+ "date": "2026-06-02T18:00:56",
+ "modified": "2026-06-02T17:09:25",
+ "link": "https://www.daiso-sangyo.co.jp/item/48502",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480907468",
+   "name": "22枚(くまのプーさん)",
+   "group": "ディズニーデザイン デイリーバッグ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480907475",
+   "name": "15枚(チップ&デール)",
+   "group": "ディズニーデザイン デイリーバッグ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480907482",
+   "name": "12枚(ミッキー&フレンズ)",
+   "group": "ディズニーデザイン デイリーバッグ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

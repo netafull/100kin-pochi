@@ -1,0 +1,76 @@
+{
+ "id": 39217,
+ "title": "ディズニー保冷剤",
+ "date": "2025-05-10T12:00:17",
+ "modified": "2025-05-07T15:38:37",
+ "link": "https://www.daiso-sangyo.co.jp/item/39217",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480712222",
+   "name": "ミッキー&ミニー",
+   "group": "保冷剤",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480712116",
+   "name": "トイ・ストーリー",
+   "group": "保冷剤",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480712123",
+   "name": "ディズニープリンセス",
+   "group": "保冷剤",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480712017",
+   "name": "スティッチ",
+   "group": "保冷剤",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

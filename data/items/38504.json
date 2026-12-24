@@ -1,0 +1,128 @@
+{
+ "id": 38504,
+ "title": "スッパイ大作戦",
+ "date": "2025-04-09T20:00:07",
+ "modified": "2025-04-08T11:29:09",
+ "link": "https://www.daiso-sangyo.co.jp/item/38504",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4560160773610",
+   "name": "コーラ&レモン",
+   "group": "旺旺・ジャパン スッパイ大作戦",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4560160773726",
+   "name": "ミックスベリー味",
+   "group": "旺旺・ジャパン スッパイ大作戦",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4560160773627",
+   "name": "うめ味&しそ味",
+   "group": "旺旺・ジャパン スッパイ大作戦",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4560160773641",
+   "name": "パイナップル味&ライチ味",
+   "group": "旺旺・ジャパン スッパイ大作戦",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4560160773634",
+   "name": "エナジードリンク味&トロピカルフルーツ味",
+   "group": "旺旺・ジャパン スッパイ大作戦",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4560160773849",
+   "name": "マンゴー味&ヨーグルト味",
+   "group": "旺旺・ジャパン スッパイ大作戦",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4560160773856",
+   "name": "メロンソーダ味&アイスクリーム味",
+   "group": "旺旺・ジャパン スッパイ大作戦",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4560160773399",
+   "name": "乳酸菌ドリンク味 65g",
+   "group": "旺旺・ジャパン あまズッパイ大作戦",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

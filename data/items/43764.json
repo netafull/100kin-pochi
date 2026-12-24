@@ -1,0 +1,37 @@
+{
+ "id": 43764,
+ "title": "ダイカット巾着 おでかけ子ザメ",
+ "date": "2025-11-04T15:00:42",
+ "modified": "2025-11-04T15:14:18",
+ "link": "https://www.daiso-sangyo.co.jp/item/43764",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582364532060",
+   "name": "ダイカット巾着",
+   "group": "アニメ『おでかけ子ザメ』",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

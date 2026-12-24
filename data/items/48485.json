@@ -1,0 +1,102 @@
+{
+ "id": 48485,
+ "title": "カビ汚れ防止マスキングテープ",
+ "date": "2026-06-01T12:00:41",
+ "modified": "2026-06-01T13:35:12",
+ "link": "https://www.daiso-sangyo.co.jp/item/48485",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480902227",
+   "name": "9mm×8m",
+   "group": "カビ汚れ防止マスキングテープ 白",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480902210",
+   "name": "15mm×9m",
+   "group": "カビ汚れ防止マスキングテープ 白",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480298368",
+   "name": "30mm×5m",
+   "group": "カビ汚れ防止マスキングテープ 白",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480902197",
+   "name": "15mm×5m",
+   "group": "カビ汚れ防止マスキングテープ 黒",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480902180",
+   "name": "30mm×3m",
+   "group": "カビ汚れ防止マスキングテープ 黒",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480902203",
+   "name": "15mm×5m",
+   "group": "カビ汚れ防止マスキングテープ シルバーカラー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

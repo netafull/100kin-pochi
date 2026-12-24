@@ -1,0 +1,50 @@
+{
+ "id": 29943,
+ "title": "アンカーバンド",
+ "date": "2024-05-03T12:00:50",
+ "modified": "2024-05-01T13:51:39",
+ "link": "https://www.daiso-sangyo.co.jp/item/29943",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4945319020355",
+   "name": "",
+   "group": "5cm",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4945319020362",
+   "name": "",
+   "group": "8cm",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

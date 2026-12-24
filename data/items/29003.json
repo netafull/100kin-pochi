@@ -1,0 +1,76 @@
+{
+ "id": 29003,
+ "title": "キッズバッグ",
+ "date": "2024-04-04T18:00:14",
+ "modified": "2024-03-28T15:29:10",
+ "link": "https://www.daiso-sangyo.co.jp/item/29003",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480361215",
+   "name": "",
+   "group": "クリアビッグポーチ(取っ手、ショルダー付)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480361222",
+   "name": "",
+   "group": "ビッグポーチ(取っ手、ショルダー付)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480361239",
+   "name": "",
+   "group": "ミニショルダー(クリア)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480361192",
+   "name": "",
+   "group": "立体ビーチバッグ(ポケット付)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 300,
+   "incl_min": 110,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

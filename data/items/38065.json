@@ -1,0 +1,89 @@
+{
+ "id": 38065,
+ "title": "学習帳3",
+ "date": "2025-03-21T20:00:27",
+ "modified": "2025-03-19T13:28:24",
+ "link": "https://www.daiso-sangyo.co.jp/item/38065",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480417677",
+   "name": "ピンク",
+   "group": "学習帳3(セミB5、方眼5mm、30枚)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480417684",
+   "name": "スカイブルー",
+   "group": "学習帳3(セミB5、方眼5mm、30枚)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480417691",
+   "name": "パープル",
+   "group": "学習帳3(セミB5、方眼5mm、30枚)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480417707",
+   "name": "ブルー",
+   "group": "学習帳3(セミB5、方眼5mm、30枚)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480417714",
+   "name": "オレンジ",
+   "group": "学習帳3(セミB5、方眼5mm、30枚)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

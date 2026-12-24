@@ -1,0 +1,63 @@
+{
+ "id": 39361,
+ "title": "陶器風鈴",
+ "date": "2025-05-18T12:00:32",
+ "modified": "2025-05-13T13:59:22",
+ "link": "https://www.daiso-sangyo.co.jp/item/39361",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480751603",
+   "name": "アニマル",
+   "group": "陶器風鈴",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480751610",
+   "name": "フルーツ",
+   "group": "陶器風鈴",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480751627",
+   "name": "和風",
+   "group": "陶器風鈴",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

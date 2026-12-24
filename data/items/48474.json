@@ -1,0 +1,50 @@
+{
+ "id": 48474,
+ "title": "ちいかわウェットシート",
+ "date": "2026-05-29T12:00:44",
+ "modified": "2026-06-01T13:26:39",
+ "link": "https://www.daiso-sangyo.co.jp/item/48474",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4903320166615",
+   "name": "CKW 手口ふき 60枚",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320166622",
+   "name": "CKW 赤ちゃんのおしりふき 80枚",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

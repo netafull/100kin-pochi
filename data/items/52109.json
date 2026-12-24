@@ -1,0 +1,110 @@
+{
+ "id": 52109,
+ "title": "スマホストラップケーブル",
+ "date": "2026-11-21T12:00:00",
+ "modified": "2026-11-20T17:17:05",
+ "link": "https://www.daiso-sangyo.co.jp/item/52109",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4984279530382",
+   "name": "ブラック",
+   "group": "ハンドストラップケーブル CtoC 20cm",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4984279530399",
+   "name": "ベージュ",
+   "group": "ハンドストラップケーブル CtoC 20cm",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4984279530405",
+   "name": "パウダーブルー",
+   "group": "ハンドストラップケーブル CtoC 20cm",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4984279530412",
+   "name": "ブラック",
+   "group": "ショルダーストラップケーブル CtoC 120cm",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4984279530429",
+   "name": "ベージュ",
+   "group": "ショルダーストラップケーブル CtoC 120cm",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4984279530436",
+   "name": "パウダーブルー",
+   "group": "ショルダーストラップケーブル CtoC 120cm",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

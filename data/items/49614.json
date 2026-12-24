@@ -1,0 +1,63 @@
+{
+ "id": 49614,
+ "title": "ボディシート(メンズ冷感)",
+ "date": "2026-07-21T12:00:00",
+ "modified": "2026-07-21T11:58:14",
+ "link": "https://www.daiso-sangyo.co.jp/item/49614",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480937076",
+   "name": "20枚",
+   "group": "&.ボディシート(メンズ冷感)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480937052",
+   "name": "顔体(20枚)",
+   "group": "&.ボディシート(メンズ冷感)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480937083",
+   "name": "極冷感(20枚)",
+   "group": "&.ボディシート(メンズ冷感)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,37 @@
+{
+ "id": 24508,
+ "title": "ヘッドセット",
+ "date": "2023-07-01T12:00:43",
+ "modified": "2023-06-30T17:30:26",
+ "link": "https://www.daiso-sangyo.co.jp/item/24508",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4580393828154",
+   "name": "",
+   "group": "Bluetooth ヘッドセット",
+   "price": {
+    "excl_min": 1000,
+    "excl_max": 1000,
+    "incl_min": 1100,
+    "incl_max": 1100,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 1000,
+   "excl_max": 1000,
+   "incl_min": 1100,
+   "incl_max": 1100,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

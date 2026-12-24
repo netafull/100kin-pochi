@@ -1,0 +1,128 @@
+{
+ "id": 48026,
+ "title": "動物・スイーツ柄ノート",
+ "date": "2026-05-11T18:00:27",
+ "modified": "2026-05-12T10:49:27",
+ "link": "https://www.daiso-sangyo.co.jp/item/48026",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480683300",
+   "name": "方眼5mm、40ページ、ホットケーキ2)",
+   "group": "セミB5ハーフ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480683416",
+   "name": "7mm罫線、40ページ、クマ1)",
+   "group": "セミB5ハーフ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480683362",
+   "name": "方眼5mm、40ページ、ゼリー)",
+   "group": "B6",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480683423",
+   "name": "7mm罫線、40ページ、クマ2)",
+   "group": "B6",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480683355",
+   "name": "方眼5mm、40ページ、ホットケーキ1)",
+   "group": "A7",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480683409",
+   "name": "7mm罫線、40ページ、ウサギ)",
+   "group": "A7",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480683348",
+   "name": "方眼5mm、40ページ、クッキー1)",
+   "group": "A6",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480683393",
+   "name": "7mm罫線、40ページ、イヌ2)",
+   "group": "A6",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

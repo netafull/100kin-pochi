@@ -1,0 +1,84 @@
+{
+ "id": 41998,
+ "title": "フルーツ、アニマルポーチ",
+ "date": "2025-09-03T18:00:27",
+ "modified": "2025-09-03T10:18:18",
+ "link": "https://www.daiso-sangyo.co.jp/item/41998",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480834030",
+   "name": "フルーツ",
+   "group": "シェル型ポーチ",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480834061",
+   "name": "アニマル",
+   "group": "シェル型ポーチ",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480834115",
+   "name": "A",
+   "group": "アニマルロングエコファーポシェット",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480834085",
+   "name": "B",
+   "group": "アニマルロングエコファーポシェット",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

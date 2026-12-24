@@ -1,0 +1,37 @@
+{
+ "id": 36057,
+ "title": "蟲神器",
+ "date": "2024-12-27T18:00:08",
+ "modified": "2024-12-25T10:03:30",
+ "link": "https://www.daiso-sangyo.co.jp/item/36057",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480736471",
+   "name": "蟲神器(ブースターパック 覚醒の真価)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,50 @@
+{
+ "id": 24931,
+ "title": "ロケット アイシャドウチップ",
+ "date": "2023-07-29T12:00:51",
+ "modified": "2023-07-26T17:15:38",
+ "link": "https://www.daiso-sangyo.co.jp/item/24931",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480160481",
+   "name": "",
+   "group": "細いメイクチップ(ロケット型、BRIGITTE)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480160474",
+   "name": "",
+   "group": "太いメイクチップ(ロケット型、BRIGITTE)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

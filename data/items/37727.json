@@ -1,0 +1,128 @@
+{
+ "id": 37727,
+ "title": "推し活アクスタデコ",
+ "date": "2025-03-09T12:00:50",
+ "modified": "2025-03-06T13:40:30",
+ "link": "https://www.daiso-sangyo.co.jp/item/37727",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4531762931012",
+   "name": "オレンジ",
+   "group": "推し活アクスタデコ(スライド式)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4531762931036",
+   "name": "グリーン",
+   "group": "推し活アクスタデコ(スライド式)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4531762930961",
+   "name": "レッド",
+   "group": "推し活アクスタデコ(スライド式)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4531762931005",
+   "name": "ピンク",
+   "group": "推し活アクスタデコ(スライド式)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4531762931029",
+   "name": "イエロー",
+   "group": "推し活アクスタデコ(スライド式)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4531762930985",
+   "name": "ブルー",
+   "group": "推し活アクスタデコ(スライド式)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4531762930992",
+   "name": "パープル",
+   "group": "推し活アクスタデコ(スライド式)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4531762930978",
+   "name": "ブラック",
+   "group": "推し活アクスタデコ(スライド式)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

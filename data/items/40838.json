@@ -1,0 +1,123 @@
+{
+ "id": 40838,
+ "title": "ドナルドお弁当アイテム",
+ "date": "2025-07-22T18:00:23",
+ "modified": "2025-07-22T09:49:18",
+ "link": "https://www.daiso-sangyo.co.jp/item/40838",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480718255",
+   "name": "ドナルド&フレンズ",
+   "group": "保冷剤",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480731728",
+   "name": "ドナルド&フレンズ",
+   "group": "ドリンクボトル",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480731025",
+   "name": "ドナルドダック",
+   "group": "箸&スプーン&フォークセット",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480729428",
+   "name": "トートタイプ",
+   "group": "ランチバッグ ドナルドダック",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480729435",
+   "name": "三角タイプ",
+   "group": "ランチバッグ ドナルドダック",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480731032",
+   "name": "スクエア型",
+   "group": "お弁当箱 ドナルド&フレンズ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480731049",
+   "name": "2段タイプ",
+   "group": "お弁当箱 ドナルドダック",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,180 @@
+{
+ "id": 40757,
+ "title": "ビーズ",
+ "date": "2025-07-17T18:00:02",
+ "modified": "2025-07-17T14:31:00",
+ "link": "https://www.daiso-sangyo.co.jp/item/40757",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480733340",
+   "name": "キャンディ、ミックス、16個",
+   "group": "ゆめかわカラービーズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480783222",
+   "name": "ベア、横穴、ミックス、6個",
+   "group": "ゆめかわカラービーズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480733357",
+   "name": "リボン、ミックス、11個",
+   "group": "ゆめかわカラービーズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480804781",
+   "name": "ぷっくりハート、6個",
+   "group": "ゆめかわカラービーズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480804804",
+   "name": "ぷっくりスター、6個",
+   "group": "ゆめかわカラービーズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480804798",
+   "name": "バルーン風リボン、3",
+   "group": "ゆめかわカラービーズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480804736",
+   "name": "ピンク系、6個",
+   "group": "ラウンドビーズ(ミルキーカラー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480804743",
+   "name": "ブルー系、6個",
+   "group": "ラウンドビーズ(ミルキーカラー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480804750",
+   "name": "ピンク系、12個",
+   "group": "ラウンドビーズ(ミルキーカラー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480804729",
+   "name": "ブルー系、12個",
+   "group": "ラウンドビーズ(ミルキーカラー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480804774",
+   "name": "ブルー系、12個",
+   "group": "ラウンドビーズ(クリアカラー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480804767",
+   "name": "ピンク系、12個",
+   "group": "ラウンドビーズ(クリアカラー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

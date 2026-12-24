@@ -1,0 +1,63 @@
+{
+ "id": 48734,
+ "title": "だいぞう文具",
+ "date": "2026-06-10T18:00:31",
+ "modified": "2026-06-12T14:08:43",
+ "link": "https://www.daiso-sangyo.co.jp/item/48734",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550746056787",
+   "name": "ダイカットふせん",
+   "group": "だいぞう文具",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746057029",
+   "name": "ステッカー1",
+   "group": "だいぞう文具",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746057012",
+   "name": "ステッカー2",
+   "group": "だいぞう文具",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

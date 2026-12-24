@@ -1,0 +1,23 @@
+{
+ "id": 44801,
+ "title": "色紙アイテム",
+ "date": "2025-12-24T12:00:45",
+ "modified": "2025-12-23T11:55:41",
+ "link": "https://www.daiso-sangyo.co.jp/item/44801",
+ "has_detail": true,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

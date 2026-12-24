@@ -1,0 +1,63 @@
+{
+ "id": 23614,
+ "title": "大阪王将",
+ "date": "2023-05-10T12:00:57",
+ "modified": "2023-05-08T14:50:33",
+ "link": "https://www.daiso-sangyo.co.jp/item/23614",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4954018455009",
+   "name": "",
+   "group": "イートアンド 大阪王将 回鍋肉 43g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4954018430013",
+   "name": "",
+   "group": "イートアンド 大阪王将 酢豚 30g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4954018444003",
+   "name": "",
+   "group": "イートアンド 大阪王将 エビチリの素 44g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

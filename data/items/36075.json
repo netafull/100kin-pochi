@@ -1,0 +1,37 @@
+{
+ "id": 36075,
+ "title": "イジンデン",
+ "date": "2024-12-30T18:00:38",
+ "modified": "2024-12-25T10:18:15",
+ "link": "https://www.daiso-sangyo.co.jp/item/36075",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480736464",
+   "name": "イジンデン(ブースターパック4)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

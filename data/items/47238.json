@@ -1,0 +1,23 @@
+{
+ "id": 47238,
+ "title": "UV対策",
+ "date": "2026-03-23T18:00:53",
+ "modified": "2026-03-24T11:58:13",
+ "link": "https://www.daiso-sangyo.co.jp/item/47238",
+ "has_detail": true,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 700,
+   "incl_min": 110,
+   "incl_max": 770,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

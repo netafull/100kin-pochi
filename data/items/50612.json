@@ -1,0 +1,50 @@
+{
+ "id": 50612,
+ "title": "コーンポタージュ",
+ "date": "2026-09-03T12:00:00",
+ "modified": "2026-09-03T10:44:08",
+ "link": "https://www.daiso-sangyo.co.jp/item/50612",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4971288021055",
+   "name": "コーンポタージュ 36g",
+   "group": "味日本",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4971288021062",
+   "name": "ポタージュ 36g",
+   "group": "味日本",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

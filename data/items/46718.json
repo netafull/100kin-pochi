@@ -1,0 +1,141 @@
+{
+ "id": 46718,
+ "title": "推し活ノート",
+ "date": "2026-02-27T18:00:32",
+ "modified": "2026-02-27T10:14:41",
+ "link": "https://www.daiso-sangyo.co.jp/item/46718",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480740256",
+   "name": "レッド",
+   "group": "推し活ノート(A5、方眼5mm、48ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480740249",
+   "name": "ピンク",
+   "group": "推し活ノート(A5、方眼5mm、48ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480739953",
+   "name": "オレンジ",
+   "group": "推し活ノート(A5、方眼5mm、48ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480739991",
+   "name": "イエロー",
+   "group": "推し活ノート(A5、方眼5mm、48ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480740232",
+   "name": "グリーン",
+   "group": "推し活ノート(A5、方眼5mm、48ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480739908",
+   "name": "ブルー",
+   "group": "推し活ノート(A5、方眼5mm、48ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480740225",
+   "name": "パープル",
+   "group": "推し活ノート(A5、方眼5mm、48ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480740218",
+   "name": "ホワイト",
+   "group": "推し活ノート(A5、方眼5mm、48ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480740201",
+   "name": "ブラック",
+   "group": "推し活ノート(A5、方眼5mm、48ページ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,50 @@
+{
+ "id": 43018,
+ "title": "リボントートバッグ",
+ "date": "2025-10-11T18:00:11",
+ "modified": "2025-10-09T15:05:51",
+ "link": "https://www.daiso-sangyo.co.jp/item/43018",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480683119",
+   "name": "カラー",
+   "group": "トートバッグ(リボン持ち手)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480584461",
+   "name": "",
+   "group": "トートバッグ(リボン持ち手)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

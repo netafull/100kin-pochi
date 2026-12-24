@@ -1,0 +1,63 @@
+{
+ "id": 39601,
+ "title": "カットドロップビーズ",
+ "date": "2025-05-29T12:00:06",
+ "modified": "2025-05-27T10:12:41",
+ "link": "https://www.daiso-sangyo.co.jp/item/39601",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480733401",
+   "name": "ピンク系",
+   "group": "カットドロップビーズ27個",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480733388",
+   "name": "グリーン系",
+   "group": "カットドロップビーズ27個",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480733395",
+   "name": "ブルー系",
+   "group": "カットドロップビーズ27個",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

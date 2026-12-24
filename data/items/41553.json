@@ -1,0 +1,63 @@
+{
+ "id": 41553,
+ "title": "毛糸(ソフトジャギー)",
+ "date": "2025-08-14T18:00:48",
+ "modified": "2025-08-14T11:28:22",
+ "link": "https://www.daiso-sangyo.co.jp/item/41553",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480755434",
+   "name": "SS1、ホワイト",
+   "group": "毛糸(ソフトシャギー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480755458",
+   "name": "SS2、グレー",
+   "group": "毛糸(ソフトシャギー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480755465",
+   "name": "SS3、ベージュ",
+   "group": "毛糸(ソフトシャギー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,76 @@
+{
+ "id": 50025,
+ "title": "ケーブルバンド",
+ "date": "2026-08-08T18:00:00",
+ "modified": "2026-08-07T12:16:02",
+ "link": "https://www.daiso-sangyo.co.jp/item/50025",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480676357",
+   "name": "音楽シリーズ",
+   "group": "ケーブルバンド(3本)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480676340",
+   "name": "モバイルシリーズ",
+   "group": "ケーブルバンド(3本)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480676364",
+   "name": "文具シリーズ",
+   "group": "ケーブルバンド(3本)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480676371",
+   "name": "スポーツシリーズ",
+   "group": "ケーブルバンド(3本)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

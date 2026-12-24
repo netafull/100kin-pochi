@@ -1,0 +1,180 @@
+{
+ "id": 49036,
+ "title": "マジックテープ",
+ "date": "2026-06-25T18:00:00",
+ "modified": "2026-06-25T11:32:13",
+ "link": "https://www.daiso-sangyo.co.jp/item/49036",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480573564",
+   "name": "白",
+   "group": "MAGIC TAPE(TM) 縫製タイプ(25mm×15cm)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480573557",
+   "name": "黒",
+   "group": "MAGIC TAPE(TM) 縫製タイプ(25mm×15cm)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480573540",
+   "name": "白",
+   "group": "MAGIC TAPE(TM) 50mm×10cm",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480573533",
+   "name": "黒",
+   "group": "MAGIC TAPE(TM) 50mm×10cm",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480573526",
+   "name": "白",
+   "group": "MAGIC TAPE(TM) 粘着タイプ(25mm×12cm)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480573519",
+   "name": "黒",
+   "group": "MAGIC TAPE(TM) 粘着タイプ(25mm×12cm)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480573502",
+   "name": "白",
+   "group": "MAGIC TAPE(TM) 50mm×10cm",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480573496",
+   "name": "黒",
+   "group": "MAGIC TAPE(TM) 50mm×10cm",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480573359",
+   "name": "白",
+   "group": "MAGIC TAPE(TM) アイロン接着",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480573342",
+   "name": "黒",
+   "group": "MAGIC TAPE(TM) アイロン接着",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480573328",
+   "name": "紫・水色アソート",
+   "group": "MAGIC TAPE(TM) アイロン接着",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480573335",
+   "name": "ピンク・黄色アソート",
+   "group": "MAGIC TAPE(TM) アイロン接着",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,23 @@
+{
+ "id": 19644,
+ "title": "ビジネスダイアリー",
+ "date": "2022-10-25T12:00:24",
+ "modified": "2022-10-19T14:56:41",
+ "link": "https://www.daiso-sangyo.co.jp/item/19644",
+ "has_detail": false,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

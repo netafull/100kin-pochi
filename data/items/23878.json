@@ -1,0 +1,63 @@
+{
+ "id": 23878,
+ "title": "フリクションボールノック",
+ "date": "2023-05-27T18:00:02",
+ "modified": "2023-05-23T18:57:13",
+ "link": "https://www.daiso-sangyo.co.jp/item/23878",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4902505668814",
+   "name": "",
+   "group": "フリクションボールノック05(ブラック)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4902505668838",
+   "name": "",
+   "group": "フリクションボールノック05(ブルー)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4902505668821",
+   "name": "",
+   "group": "フリクションボールノック05(レッド)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

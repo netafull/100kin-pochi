@@ -1,0 +1,37 @@
+{
+ "id": 31763,
+ "title": "忍者超連続しゃぼん玉",
+ "date": "2024-07-07T18:00:20",
+ "modified": "2024-07-05T10:37:40",
+ "link": "https://www.daiso-sangyo.co.jp/item/31763",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4954169101411",
+   "name": "",
+   "group": "忍者超連続しゃぼん玉",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,131 @@
+{
+ "id": 23863,
+ "title": "プチプラ部",
+ "date": "2023-05-25T12:00:28",
+ "modified": "2023-05-24T14:58:32",
+ "link": "https://www.daiso-sangyo.co.jp/item/23863",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4549131766950",
+   "name": "",
+   "group": "スキレット(直径16cm)¥",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480201016",
+   "name": "",
+   "group": "2WAYグラインダー¥",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4549131939149",
+   "name": "",
+   "group": "しょうゆスプレー(クリア、80ml)¥",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480128986",
+   "name": "",
+   "group": "ワイヤー鍋敷き(バラ型、GD)¥",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480274737",
+   "name": "",
+   "group": "ダイカット鍋つかみ(リボン、PK)¥",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4549131942811",
+   "name": "¥",
+   "group": "シリコーントング(mellow pink、ステンレスハンドル、ストッパー付)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480276717",
+   "name": "",
+   "group": "パンプレート(フレンチロゴ、GY、約16cm)¥",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

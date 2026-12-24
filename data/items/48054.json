@@ -1,0 +1,89 @@
+{
+ "id": 48054,
+ "title": "学習ノート(宇宙柄)",
+ "date": "2026-05-14T12:00:53",
+ "modified": "2026-05-13T11:45:26",
+ "link": "https://www.daiso-sangyo.co.jp/item/48054",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480667799",
+   "name": "グレー",
+   "group": "学習帳(セミB5、方眼5mm、30枚)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480667782",
+   "name": "グリーン",
+   "group": "学習帳(セミB5、方眼5mm、30枚)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480667775",
+   "name": "ブルー",
+   "group": "学習帳(セミB5、方眼5mm、30枚)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480667768",
+   "name": "イエロー",
+   "group": "学習帳(セミB5、方眼5mm、30枚)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480667751",
+   "name": "パープル",
+   "group": "学習帳(セミB5、方眼5mm、30枚)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,63 @@
+{
+ "id": 30222,
+ "title": "フレッシュブーケ",
+ "date": "2024-05-12T12:00:10",
+ "modified": "2024-05-10T17:19:31",
+ "link": "https://www.daiso-sangyo.co.jp/item/30222",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480453682",
+   "name": "",
+   "group": "アネモネハイドレンジアブーケ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480453705",
+   "name": "",
+   "group": "ガーベラブーケ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480453743",
+   "name": "",
+   "group": "ローズハイドレンジアブーケ(フレッシュカラー)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,102 @@
+{
+ "id": 51676,
+ "title": "ハロウィンシール",
+ "date": "2026-10-18T18:00:00",
+ "modified": "2026-10-21T14:43:54",
+ "link": "https://www.daiso-sangyo.co.jp/item/51676",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480784779",
+   "name": "クロネコのハロウィン",
+   "group": "シール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480784786",
+   "name": "ハロウィンモチーフ2",
+   "group": "シール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480784793",
+   "name": "ゆるっとらいふハロウィン",
+   "group": "シール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480784809",
+   "name": "ハロウィンおばけ",
+   "group": "シール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480784816",
+   "name": "ハロウィンスイーツ",
+   "group": "シール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480784823",
+   "name": "ハロウィンモチーフ",
+   "group": "シール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

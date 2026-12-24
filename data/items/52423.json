@@ -1,0 +1,23 @@
+{
+ "id": 52423,
+ "title": "あったか対策",
+ "date": "2026-11-30T18:00:00",
+ "modified": "2026-12-04T15:50:03",
+ "link": "https://www.daiso-sangyo.co.jp/item/52423",
+ "has_detail": true,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 300,
+   "incl_min": 110,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

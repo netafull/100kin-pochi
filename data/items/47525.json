@@ -1,0 +1,63 @@
+{
+ "id": 47525,
+ "title": "クラシック★スターズ",
+ "date": "2026-04-05T12:00:28",
+ "modified": "2026-04-03T10:32:55",
+ "link": "https://www.daiso-sangyo.co.jp/item/47525",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582138609523",
+   "name": "フォトカードコレクションガム",
+   "group": "クラシック★スターズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138609530",
+   "name": "ダイカットクリアステッカーガム",
+   "group": "クラシック★スターズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138609547",
+   "name": "クリアブックマーカーガム",
+   "group": "クラシック★スターズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

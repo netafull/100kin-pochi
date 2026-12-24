@@ -1,0 +1,97 @@
+{
+ "id": 37844,
+ "title": "「NARUTO&BORUTO」アイテム",
+ "date": "2025-03-14T18:00:17",
+ "modified": "2025-03-11T15:03:37",
+ "link": "https://www.daiso-sangyo.co.jp/item/37844",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582138606614",
+   "name": "キャラクタブルミラー",
+   "group": "NARUTO&BORUTO",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138606621",
+   "name": "クリアフォトアート",
+   "group": "NARUTO&BORUTO",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138606638",
+   "name": "やわらかクリアキーホルダー",
+   "group": "NARUTO&BORUTO",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138606645",
+   "name": "ダイカットクリアステッカー",
+   "group": "NARUTO&BORUTO",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138606652",
+   "name": "ビッグアクリルスタンド",
+   "group": "NARUTO&BORUTO",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

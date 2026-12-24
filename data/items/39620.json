@@ -1,0 +1,157 @@
+{
+ "id": 39620,
+ "title": "カラーポーチ",
+ "date": "2025-06-03T12:00:33",
+ "modified": "2025-06-03T18:11:36",
+ "link": "https://www.daiso-sangyo.co.jp/item/39620",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480713731",
+   "name": "グリーン、イエロー",
+   "group": "マチ付きポーチ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480713724",
+   "name": "ブルー、パープル、ピンク",
+   "group": "マチ付きポーチ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480713656",
+   "name": "オーロラ",
+   "group": "ループ付フラットポーチ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480713649",
+   "name": "ブルー、パープル、ピンク",
+   "group": "ループ付フラットポーチ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480634227",
+   "name": "オレンジ、パープル、グリーン",
+   "group": "ポーチチャーム(2枚セット)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480634210",
+   "name": "ピンク、ブルー",
+   "group": "ポーチチャーム(2枚セット)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480745244",
+   "name": "グリーン、イエロー",
+   "group": "マチ付ポーチ(メッシュポケット)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480745220",
+   "name": "ブルー、パープル、ピンク",
+   "group": "マチ付ポーチ(メッシュポケット)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480713588",
+   "name": "パープル、ピンク",
+   "group": "バニティ風スクエアポーチ(取っ手付)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

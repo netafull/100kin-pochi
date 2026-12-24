@@ -1,0 +1,63 @@
+{
+ "id": 36053,
+ "title": "スプリングキーホルダー",
+ "date": "2024-12-27T12:00:55",
+ "modified": "2024-12-25T10:02:02",
+ "link": "https://www.daiso-sangyo.co.jp/item/36053",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480564357",
+   "name": "",
+   "group": "単色カラー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480564364",
+   "name": "",
+   "group": "オーロラカラー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480564371",
+   "name": "",
+   "group": "クリアカラー、ワイヤー入",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

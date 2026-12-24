@@ -1,0 +1,171 @@
+{
+ "top_title": "100均ポチ｜ダイソーの新商品を、掲載日・税込価格・JANでまとめて",
+ "site_title": "100均ポチ",
+ "site_tagline": "ダイソー公式「話題の新商品」を、掲載日・税込価格・JANコードで記録する",
+ "site_description": "ダイソー公式サイトの「話題の新商品」に掲載された商品を、掲載日・税込価格・JANコードで一覧できる非公式サイト。110円以外の商品も載せています。",
+ "site_url": "https://100kin.netaful.jp/",
+ "site_accent": "#00796B",
+ "site_accent_dark": "#80CBC4",
+ "ga_measurement_id": "",
+ "adsense_client_id": "",
+ "adsense_ad_slot": "",
+ "source_name": "ダイソー公式「話題の新商品」",
+ "source_url": "https://www.daiso-sangyo.co.jp/item",
+ "company_name": "株式会社大創産業",
+ "top_recent": 60,
+ "jan_top_rows": 200,
+ "feed_days": 3,
+ "feed_max_items": 20,
+ "price_bands": [
+  {
+   "slug": "110",
+   "label": "110円以下",
+   "min": 0,
+   "max": 110,
+   "note": "食品の税込108円を含む"
+  },
+  {
+   "slug": "220",
+   "label": "111～220円",
+   "min": 111,
+   "max": 220,
+   "note": ""
+  },
+  {
+   "slug": "330",
+   "label": "221～330円",
+   "min": 221,
+   "max": 330,
+   "note": ""
+  },
+  {
+   "slug": "440",
+   "label": "331～549円",
+   "min": 331,
+   "max": 549,
+   "note": ""
+  },
+  {
+   "slug": "550",
+   "label": "550円以上",
+   "min": 550,
+   "max": null,
+   "note": ""
+  }
+ ],
+ "crawl": {
+  "user_agent": "HyakkinPochi/1.0 (+https://100kin.netaful.jp/)",
+  "per_page": 20,
+  "request_interval": 7,
+  "max_requests": 7,
+  "gap_pages_max": 4,
+  "modified_check_weekday": 6,
+  "min_items": 10,
+  "total_drop_ratio": 0.9,
+  "max_parse_fail_ratio": 0.5,
+  "parse_fail_min_posts": 10
+ },
+ "related_sites": [
+  {
+   "name": "キャンペーンポチ",
+   "desc": "チェーンのキャンペーン",
+   "url": "https://campaign.netaful.jp/"
+  },
+  {
+   "name": "セールカレンダーポチ",
+   "desc": "通販セールとお得な日",
+   "url": "https://sale.netaful.jp/"
+  },
+  {
+   "name": "電書ポチ",
+   "desc": "Kindle本セール",
+   "url": "https://book.netaful.jp/"
+  },
+  {
+   "name": "家電ポチ",
+   "desc": "ガジェット・家電セール",
+   "url": "https://kaden.netaful.jp/"
+  },
+  {
+   "name": "林檎ポチ",
+   "desc": "Apple整備済製品",
+   "url": "https://apple.netaful.jp/"
+  },
+  {
+   "name": "漫画ポチ",
+   "desc": "Webマンガ横断検索",
+   "url": "https://manga.netaful.jp/"
+  },
+  {
+   "name": "マンガ新刊ポチ",
+   "desc": "コミック新刊の発売日をまとめて",
+   "url": "https://shinkan.netaful.jp/"
+  },
+  {
+   "name": "コンビニポチ",
+   "desc": "コンビニ新商品アーカイブ",
+   "url": "https://conbini.netaful.jp/"
+  },
+  {
+   "name": "ファストフードポチ",
+   "desc": "ファストフード限定メニュー",
+   "url": "https://fastfood.netaful.jp/"
+  },
+  {
+   "name": "カフェポチ",
+   "desc": "カフェの季節限定メニュー",
+   "url": "https://cafe.netaful.jp/"
+  },
+  {
+   "name": "回転寿司ポチ",
+   "desc": "回転寿司の期間限定ネタ",
+   "url": "https://sushi.netaful.jp/"
+  },
+  {
+   "name": "カップ麺ポチ",
+   "desc": "カップ麺の新商品",
+   "url": "https://cupmen.netaful.jp/"
+  },
+  {
+   "name": "ファミレスポチ",
+   "desc": "ファミレスの期間限定フェア",
+   "url": "https://famires.netaful.jp/"
+  },
+  {
+   "name": "ホテルポチ",
+   "desc": "空室ホテルを安い順に検索",
+   "url": "https://hotel.netaful.jp/"
+  },
+  {
+   "name": "温泉宿ポチ",
+   "desc": "温泉地の空室を、すぐ探す",
+   "url": "https://onsen.netaful.jp/"
+  },
+  {
+   "name": "離島宿ポチ",
+   "desc": "島の空室を、すぐ探す",
+   "url": "https://ritou.netaful.jp/"
+  },
+  {
+   "name": "道の駅ポチ",
+   "desc": "道の駅の駐車場と設備",
+   "url": "https://michinoeki.netaful.jp/"
+  },
+  {
+   "name": "新発売ポチ",
+   "desc": "新商品を発売日でまとめて",
+   "url": "https://shinhatsubai.netaful.jp/"
+  },
+  {
+   "name": "ニュースポチ",
+   "desc": "ブログの新着をまとめて",
+   "url": "https://news.netaful.jp/"
+  }
+ ],
+ "about": [
+  "ダイソー公式サイト（株式会社大創産業の企業サイト）の「話題の新商品」に掲載された商品を、掲載日・税込価格・JANコードで記録し、一覧・価格帯別・JANコード一覧・検索で探せるようにしています。",
+  "日付は公式サイトへの「掲載日」で、発売日ではありません。価格は公式の掲載どおりの税込価格を主に表示しています。110円以外の商品や、食品（税込108円）も載せています。",
+  "記録しているのは、商品名・掲載日・価格・JANコード・公式ページへのリンクだけです。公式の説明文と画像は載せていません。アイコンは当サイトが用意した目安で、公式の分類ではありません。",
+  "店舗によって品揃えが異なり、売り切れや価格・内容の変更があります。最新の情報は必ず公式サイトでご確認ください。"
+ ]
+}

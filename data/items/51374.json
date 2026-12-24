@@ -1,0 +1,23 @@
+{
+ "id": 51374,
+ "title": "秋冬リビング",
+ "date": "2026-10-08T12:00:00",
+ "modified": "2026-10-08T16:34:26",
+ "link": "https://www.daiso-sangyo.co.jp/item/51374",
+ "has_detail": true,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 1000,
+   "incl_min": 220,
+   "incl_max": 1100,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

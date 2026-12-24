@@ -1,0 +1,128 @@
+{
+ "id": 51501,
+ "title": "シーリングワックス",
+ "date": "2026-10-15T12:00:00",
+ "modified": "2026-10-14T10:20:52",
+ "link": "https://www.daiso-sangyo.co.jp/item/51501",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480783000",
+   "name": "ワックスマドラー(シーリングスタンプ用)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480783130",
+   "name": "マットアイスブルー",
+   "group": "シーリングワックス(粒タイプ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480783147",
+   "name": "マットミントグリーン",
+   "group": "シーリングワックス(粒タイプ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480783154",
+   "name": "マットピンク",
+   "group": "シーリングワックス(粒タイプ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480783161",
+   "name": "マットグレー",
+   "group": "シーリングワックス(粒タイプ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480783178",
+   "name": "マットラベンダー",
+   "group": "シーリングワックス(粒タイプ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480783284",
+   "name": "クリア",
+   "group": "シーリングワックス(粒タイプ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480783291",
+   "name": "はちみつ風",
+   "group": "シーリングワックス(粒タイプ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

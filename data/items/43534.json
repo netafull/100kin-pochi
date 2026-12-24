@@ -1,0 +1,37 @@
+{
+ "id": 43534,
+ "title": "ブシロード トレーディングカード コレクションクリア 周防パトラ",
+ "date": "2025-10-27T18:00:06",
+ "modified": "2025-10-24T14:28:41",
+ "link": "https://www.daiso-sangyo.co.jp/item/43534",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4573616011648",
+   "name": "ブシロード トレーディングカード コレクションクリア 周防パトラ",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

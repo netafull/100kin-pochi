@@ -1,0 +1,50 @@
+{
+ "id": 39352,
+ "title": "木製スプーン (ドナルドダック、デイジーダック)",
+ "date": "2025-05-16T12:00:20",
+ "modified": "2025-05-13T13:57:07",
+ "link": "https://www.daiso-sangyo.co.jp/item/39352",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4979909967485",
+   "name": "12cm(ドナルドダック)",
+   "group": "木製スプーン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4979909967492",
+   "name": "11.8cm(デイジーダック)",
+   "group": "木製スプーン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

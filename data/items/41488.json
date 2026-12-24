@@ -1,0 +1,89 @@
+{
+ "id": 41488,
+ "title": "ディズニーサンダル",
+ "date": "2025-08-12T12:00:28",
+ "modified": "2025-08-12T11:00:32",
+ "link": "https://www.daiso-sangyo.co.jp/item/41488",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480810584",
+   "name": "ミッキーアイコン",
+   "group": "サンダル",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480810546",
+   "name": "チップ&デール",
+   "group": "サンダル",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480810577",
+   "name": "くまのプーさん",
+   "group": "サンダル",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480810553",
+   "name": "ミッキー&ミニー",
+   "group": "サンダル",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480810560",
+   "name": "ドナルド&デイジー",
+   "group": "サンダル",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

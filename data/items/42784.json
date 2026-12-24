@@ -1,0 +1,63 @@
+{
+ "id": 42784,
+ "title": "オーロラ生地&チュール生地",
+ "date": "2025-10-06T12:00:32",
+ "modified": "2025-10-01T16:51:15",
+ "link": "https://www.daiso-sangyo.co.jp/item/42784",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480558820",
+   "name": "生地(オーロラ風)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480558721",
+   "name": "星、ペールカラー",
+   "group": "チュール生地",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480558738",
+   "name": "星、キュートカラー",
+   "group": "チュール生地",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

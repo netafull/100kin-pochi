@@ -1,0 +1,123 @@
+{
+ "id": 24805,
+ "title": "MDF",
+ "date": "2023-07-20T14:48:07",
+ "modified": "2023-07-20T14:48:07",
+ "link": "https://www.daiso-sangyo.co.jp/item/24805",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480291222",
+   "name": "",
+   "group": "MDF(300mmx600mmx2.5mm、Mー7)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480291239",
+   "name": "",
+   "group": "MDF(300mmx400mmx2.5mm、Мー6)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480291246",
+   "name": "",
+   "group": "MDF(300mmx600mmx6mm、Mー5)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480291277",
+   "name": "",
+   "group": "MDF(300mmx400mmx6mm、Mー4)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480291215",
+   "name": "",
+   "group": "MDF(100mmx100mmx6mm、6枚、M―1)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480291253",
+   "name": "",
+   "group": "MDF(300mmx200mmx6mm、Мー2)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480291260",
+   "name": "",
+   "group": "MDF(200mmx400mmx6mm、Mー3)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

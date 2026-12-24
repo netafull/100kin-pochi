@@ -1,0 +1,63 @@
+{
+ "id": 44079,
+ "title": "かくれんぼグミ",
+ "date": "2025-11-19T18:00:42",
+ "modified": "2025-11-19T09:20:21",
+ "link": "https://www.daiso-sangyo.co.jp/item/44079",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4562470478247",
+   "name": "ぶどう味 45g",
+   "group": "かくれんぼグミ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4562470478230",
+   "name": "いちご味 45g",
+   "group": "かくれんぼグミ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4562470478254",
+   "name": "マンゴー味 45g",
+   "group": "かくれんぼグミ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

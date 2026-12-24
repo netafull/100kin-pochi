@@ -1,0 +1,102 @@
+{
+ "id": 45055,
+ "title": "ミニフレンズシール",
+ "date": "2026-01-09T18:00:02",
+ "modified": "2026-01-09T09:53:36",
+ "link": "https://www.daiso-sangyo.co.jp/item/45055",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480809878",
+   "name": "ぱんだ",
+   "group": "ミニフレンズシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480809885",
+   "name": "ひよこ",
+   "group": "ミニフレンズシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480809892",
+   "name": "いぬ",
+   "group": "ミニフレンズシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480809908",
+   "name": "うさぎ",
+   "group": "ミニフレンズシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480809915",
+   "name": "ねこ",
+   "group": "ミニフレンズシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480809953",
+   "name": "くま",
+   "group": "ミニフレンズシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

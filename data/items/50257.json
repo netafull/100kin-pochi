@@ -1,0 +1,63 @@
+{
+ "id": 50257,
+ "title": "plump",
+ "date": "2026-08-16T18:00:00",
+ "modified": "2026-08-20T13:48:37",
+ "link": "https://www.daiso-sangyo.co.jp/item/50257",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480546322",
+   "name": "P1(クラウド)",
+   "group": "毛糸(plump)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480986524",
+   "name": "P4(ベリー)",
+   "group": "毛糸(plump)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480986517",
+   "name": "P5(アジサイ)",
+   "group": "毛糸(plump)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

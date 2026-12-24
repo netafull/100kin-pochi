@@ -1,0 +1,37 @@
+{
+ "id": 31446,
+ "title": "LEDキーライトラクラク",
+ "date": "2024-07-02T18:00:46",
+ "modified": "2024-06-27T15:25:28",
+ "link": "https://www.daiso-sangyo.co.jp/item/31446",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4971275815155",
+   "name": "",
+   "group": "LEDキーライトラクラク",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

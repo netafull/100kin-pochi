@@ -1,0 +1,31 @@
+{
+ "id": 23425,
+ "title": "ニュアンスカラー 文具",
+ "date": "2023-04-26T12:00:22",
+ "modified": "2023-04-24T11:12:48",
+ "link": "https://www.daiso-sangyo.co.jp/item/23425",
+ "has_detail": true,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,63 @@
+{
+ "id": 28573,
+ "title": "イヤホン",
+ "date": "2024-03-07T12:00:25",
+ "modified": "2024-03-06T10:52:41",
+ "link": "https://www.daiso-sangyo.co.jp/item/28573",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480381657",
+   "name": "",
+   "group": "ポップスタイル",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480381664",
+   "name": "",
+   "group": "クラシックスタイル",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480381671",
+   "name": "",
+   "group": "ブリリアントスタイル",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

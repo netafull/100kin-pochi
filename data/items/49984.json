@@ -1,0 +1,102 @@
+{
+ "id": 49984,
+ "title": "シフォンムース",
+ "date": "2026-08-05T15:00:00",
+ "modified": "2026-08-06T11:49:22",
+ "link": "https://www.daiso-sangyo.co.jp/item/49984",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480546629",
+   "name": "C1、ミルキーホワイト",
+   "group": "毛糸(シフォンムース)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480546612",
+   "name": "C10、シックグレー",
+   "group": "毛糸(シフォンムース)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480546582",
+   "name": "C12、デニムブルー",
+   "group": "毛糸(シフォンムース)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480546575",
+   "name": "C14、カナリアイエロー",
+   "group": "毛糸(シフォンムース)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480755632",
+   "name": "C26、ライトベージュ",
+   "group": "毛糸(シフォンムース)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480755656",
+   "name": "C27、プラムレッド",
+   "group": "毛糸(シフォンムース)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

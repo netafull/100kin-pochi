@@ -1,0 +1,53 @@
+{
+ "version": 1,
+ "site": "hyakkin",
+ "site_name": "100均ポチ",
+ "site_url": "https://100kin.netaful.jp/",
+ "generated": "2026-12-24T13:07:23+09:00",
+ "items": [
+  {
+   "id": "hyakkin:52818",
+   "title": "バブルキング",
+   "url": "https://100kin.netaful.jp/items/52818/",
+   "date": "2026-12-22",
+   "note": "税込330円・JAN 3件",
+   "brand": "ダイソー",
+   "source": "hyakkin",
+   "source_name": "100均ポチ",
+   "icon": "https://100kin.netaful.jp/icons/cat/toy.svg"
+  },
+  {
+   "id": "hyakkin:52812",
+   "title": "韓国スパイス4種",
+   "url": "https://100kin.netaful.jp/items/52812/",
+   "date": "2026-12-22",
+   "note": "価格の記載なし・JAN 4件",
+   "brand": "ダイソー",
+   "source": "hyakkin",
+   "source_name": "100均ポチ",
+   "icon": "https://100kin.netaful.jp/icons/cat/food.svg"
+  },
+  {
+   "id": "hyakkin:52771",
+   "title": "お正月の飾り",
+   "url": "https://100kin.netaful.jp/items/52771/",
+   "date": "2026-12-21",
+   "note": "税込110円～",
+   "brand": "ダイソー",
+   "source": "hyakkin",
+   "source_name": "100均ポチ",
+   "icon": "https://100kin.netaful.jp/icons/cat/season.svg"
+  },
+  {
+   "id": "hyakkin:52784",
+   "title": "ちいかわラッピング",
+   "url": "https://100kin.netaful.jp/items/52784/",
+   "date": "2026-12-21",
+   "note": "税込110円・JAN 7件",
+   "brand": "ダイソー",
+   "source": "hyakkin",
+   "source_name": "100均ポチ",
+   "icon": "https://100kin.netaful.jp/icons/cat/character.svg"
+  }
+ ]
+}

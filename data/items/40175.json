@@ -1,0 +1,37 @@
+{
+ "id": 40175,
+ "title": "自立式水切り袋",
+ "date": "2025-06-21T12:00:27",
+ "modified": "2025-06-19T17:14:47",
+ "link": "https://www.daiso-sangyo.co.jp/item/40175",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480730301",
+   "name": "自立式水切り袋",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

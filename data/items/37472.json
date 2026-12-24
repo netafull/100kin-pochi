@@ -1,0 +1,102 @@
+{
+ "id": 37472,
+ "title": "春夏毛糸(シャインネップ/バブリング)",
+ "date": "2025-02-28T18:00:16",
+ "modified": "2025-02-26T13:30:53",
+ "link": "https://www.daiso-sangyo.co.jp/item/37472",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480644530",
+   "name": "SH1、グリーン",
+   "group": "毛糸 シャインネップ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480644547",
+   "name": "SH2、イエロー",
+   "group": "毛糸 シャインネップ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480644554",
+   "name": "SH3、パープル",
+   "group": "毛糸 シャインネップ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480644394",
+   "name": "BU1、リリー",
+   "group": "毛糸 バブリング",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480644400",
+   "name": "BU2、チェリー",
+   "group": "毛糸 バブリング",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480644417",
+   "name": "BU3、ミント",
+   "group": "毛糸 バブリング",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

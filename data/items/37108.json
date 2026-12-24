@@ -1,0 +1,23 @@
+{
+ "id": 37108,
+ "title": "もちまる日記アイテム",
+ "date": "2025-02-17T12:00:08",
+ "modified": "2025-02-13T15:38:13",
+ "link": "https://www.daiso-sangyo.co.jp/item/37108",
+ "has_detail": false,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 500,
+   "incl_min": 330,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

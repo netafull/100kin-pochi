@@ -1,0 +1,89 @@
+{
+ "id": 25377,
+ "title": "マスキングテープ",
+ "date": "2023-08-30T18:00:57",
+ "modified": "2023-08-30T17:03:52",
+ "link": "https://www.daiso-sangyo.co.jp/item/25377",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480312651",
+   "name": "",
+   "group": "日本のおりがみ、紅白",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480312644",
+   "name": "",
+   "group": "家紋、茶の湯",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480312620",
+   "name": "",
+   "group": "柴犬、猫",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480312668",
+   "name": "",
+   "group": "日本のおりがみ、いろんな色",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480312637",
+   "name": "",
+   "group": "ありがとう",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

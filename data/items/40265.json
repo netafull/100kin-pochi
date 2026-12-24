@@ -1,0 +1,188 @@
+{
+ "id": 40265,
+ "title": "ポーチ",
+ "date": "2025-06-27T15:00:41",
+ "modified": "2025-06-25T15:22:06",
+ "link": "https://www.daiso-sangyo.co.jp/item/40265",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480723259",
+   "name": "ビニールマルシェバッグ(ポケット付)",
+   "group": "シンプル",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480723266",
+   "name": "ストラップ付ポーチ",
+   "group": "シンプル",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480723631",
+   "name": "ループ付マチ付ポーチ(ポケット付)",
+   "group": "シンプル",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480723587",
+   "name": "フラットポーチ",
+   "group": "ポップ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480723624",
+   "name": "ループ付マチ付ポーチ",
+   "group": "ポップ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480723556",
+   "name": "フラットミニポーチ",
+   "group": "アニマル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480723594",
+   "name": "フラットポーチ",
+   "group": "アニマル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480723648",
+   "name": "ループ付マチ付ポーチ(ポケット付)",
+   "group": "アニマル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480723679",
+   "name": "マチ付布ポーチ(ポケット付)",
+   "group": "アニマル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480723549",
+   "name": "フラットミニポーチ",
+   "group": "フラワー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480723563",
+   "name": "スリムフラットポーチ",
+   "group": "フラワー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480723662",
+   "name": "マチ付布ポーチ(ポケット付)",
+   "group": "フラワー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 100,
+   "excl_max": 200,
+   "incl_min": 110,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

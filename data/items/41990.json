@@ -1,0 +1,63 @@
+{
+ "id": 41990,
+ "title": "東方プロジェクト Vol.3",
+ "date": "2025-09-03T12:00:52",
+ "modified": "2025-09-03T10:14:14",
+ "link": "https://www.daiso-sangyo.co.jp/item/41990",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582138606928",
+   "name": "クリアフォトカードガム",
+   "group": "東方プロジェクト Vol.3",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138606935",
+   "name": "ダイカットクリアステッカーガム",
+   "group": "東方プロジェクト Vol.3",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138606942",
+   "name": "ミニクリアファイルガム",
+   "group": "東方プロジェクト Vol.2",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

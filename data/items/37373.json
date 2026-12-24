@@ -1,0 +1,141 @@
+{
+ "id": 37373,
+ "title": "春夏毛糸(カラーグレイス/ブロッサム/リバティー)",
+ "date": "2025-02-24T18:00:38",
+ "modified": "2025-02-26T09:17:34",
+ "link": "https://www.daiso-sangyo.co.jp/item/37373",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480644622",
+   "name": "CL1、スノー",
+   "group": "カラーグレイズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480644639",
+   "name": "CL2、ミント",
+   "group": "カラーグレイズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480644646",
+   "name": "CL3、ヌードベージュ",
+   "group": "カラーグレイズ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480644677",
+   "name": "LB1、アッシュグレー",
+   "group": "リバティー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480644684",
+   "name": "LB2、ミルキーブラウン",
+   "group": "リバティー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480644691",
+   "name": "LB3、ロータスピンク",
+   "group": "リバティー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480644585",
+   "name": "BL1、チェリー",
+   "group": "ブロッサム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480644592",
+   "name": "BL2、ウィステリア",
+   "group": "ブロッサム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480644608",
+   "name": "BL3、ネモフィラ",
+   "group": "ブロッサム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

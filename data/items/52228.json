@@ -1,0 +1,141 @@
+{
+ "id": 52228,
+ "title": "年賀はがき",
+ "date": "2026-11-29T12:00:00",
+ "modified": "2026-11-27T11:16:05",
+ "link": "https://www.daiso-sangyo.co.jp/item/52228",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550746065291",
+   "name": "寒中見舞いはがき(椿)",
+   "group": "年賀はがき(5枚)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746065253",
+   "name": "干支文字",
+   "group": "年賀はがき(5枚) 私製年賀はがき",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746065260",
+   "name": "干支縁起物",
+   "group": "年賀はがき(5枚) 私製年賀はがき",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746093546",
+   "name": "まったりひつじ",
+   "group": "年賀はがき(5枚) 私製年賀はがき",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746093553",
+   "name": "ひつじとふじ",
+   "group": "年賀はがき(5枚) 私製年賀はがき",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746065277",
+   "name": "にぎやかねこ",
+   "group": "年賀はがき(5枚) 私製年賀はがき",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746065284",
+   "name": "シマエナガ",
+   "group": "年賀はがき(5枚) 私製年賀はがき",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746065307",
+   "name": "赤富士",
+   "group": "年賀はがき(5枚) 私製年賀状じまいはがき",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746065314",
+   "name": "だるま",
+   "group": "年賀はがき(5枚) 私製年賀状じまいはがき",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

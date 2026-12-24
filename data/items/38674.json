@@ -1,0 +1,362 @@
+{
+ "id": 38674,
+ "title": "韓国食品",
+ "date": "2025-04-16T12:00:37",
+ "modified": "2025-04-15T16:49:47",
+ "link": "https://www.daiso-sangyo.co.jp/item/38674",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "8801043263085",
+   "name": "キムチラーメン 86g",
+   "group": "農心",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "8801043010139",
+   "name": "ユッケジャンラーメン 86g",
+   "group": "農心",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "8801043019743",
+   "name": "辛ラーメン カップミニ 49g",
+   "group": "農心",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4562104353162",
+   "name": "スパイシー",
+   "group": "オットギ ジンラーメン 120g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4562104353148",
+   "name": "マイルド",
+   "group": "オットギ ジンラーメン 120g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4595988374107",
+   "name": "ヤンニョムチキンの素 80g",
+   "group": "オットギ ジンラーメン 120g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4595988374084",
+   "name": "トッポギの素 80g",
+   "group": "オットギ ジンラーメン 120g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4595988374053",
+   "name": "スンドゥブの素 80g",
+   "group": "オットギ ジンラーメン 120g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4595988374060",
+   "name": "タッカルビの素 80g",
+   "group": "オットギ ジンラーメン 120g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4595988374077",
+   "name": "チャプチェの素 80g",
+   "group": "オットギ ジンラーメン 120g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4595988374091",
+   "name": "プルコギの素 80g",
+   "group": "オットギ ジンラーメン 120g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4571311422936",
+   "name": "ハッピーポケット チャムグレイン 6枚(3枚×2袋)48g",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4562470477547",
+   "name": "ストロベリーミックス味",
+   "group": "SSB モンナニグミ 30g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4562470477554",
+   "name": "トロピカルミックス味",
+   "group": "SSB モンナニグミ 30g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4562470477561",
+   "name": "レモンミックス味",
+   "group": "SSB モンナニグミ 30g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4595988374138",
+   "name": "アップルシナモン",
+   "group": "アートプライス ミニヤッカ 70g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4595988374114",
+   "name": "オリジナル",
+   "group": "アートプライス ミニヤッカ 70g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4595988374145",
+   "name": "ティラミス",
+   "group": "アートプライス ミニヤッカ 70g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4595988374121",
+   "name": "メープル",
+   "group": "アートプライス ミニヤッカ 70g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582703290071",
+   "name": "いちご味",
+   "group": "マルストレーディング ミルクチュウミニ 36g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582703290101",
+   "name": "コーン味",
+   "group": "マルストレーディング ミルクチュウミニ 36g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582703290095",
+   "name": "スイカ味",
+   "group": "マルストレーディング ミルクチュウミニ 36g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582703290088",
+   "name": "バナナ味",
+   "group": "マルストレーディング ミルクチュウミニ 36g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4562137223340",
+   "name": "ストーンチョコ 40g",
+   "group": "ヘテパシフィック",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4562137223333",
+   "name": "ひまわりチョコ 40g",
+   "group": "ヘテパシフィック",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4562137222824",
+   "name": "チュロッツ 56g",
+   "group": "ヘテパシフィック",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

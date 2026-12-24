@@ -1,0 +1,37 @@
+{
+ "id": 51593,
+ "title": "ダンガンロンパV2_ぬいぐるみ",
+ "date": "2026-10-16T18:00:00",
+ "modified": "2026-10-20T11:16:59",
+ "link": "https://www.daiso-sangyo.co.jp/item/51593",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4580841641823",
+   "name": "ぬいぐるみキーホルダー",
+   "group": "ダンガンロンパシリーズ",
+   "price": {
+    "excl_min": 700,
+    "excl_max": 700,
+    "incl_min": 770,
+    "incl_max": 770,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 700,
+   "excl_max": 700,
+   "incl_min": 770,
+   "incl_max": 770,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

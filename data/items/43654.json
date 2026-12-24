@@ -1,0 +1,63 @@
+{
+ "id": 43654,
+ "title": "幽☆遊☆白書",
+ "date": "2025-10-31T15:00:58",
+ "modified": "2025-10-31T09:18:46",
+ "link": "https://www.daiso-sangyo.co.jp/item/43654",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582138606867",
+   "name": "ポストカードガム",
+   "group": "幽☆遊☆白書",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138606874",
+   "name": "ダイカットクリアステッカーガム",
+   "group": "幽☆遊☆白書",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138606881",
+   "name": "クリアフォトカードガム",
+   "group": "幽☆遊☆白書",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

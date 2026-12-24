@@ -1,0 +1,23 @@
+{
+ "id": 30435,
+ "title": "扇子",
+ "date": "2024-05-28T12:00:49",
+ "modified": "2024-05-31T09:21:08",
+ "link": "https://www.daiso-sangyo.co.jp/item/30435",
+ "has_detail": false,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 300,
+   "incl_min": 110,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

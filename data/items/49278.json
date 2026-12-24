@@ -1,0 +1,63 @@
+{
+ "id": 49278,
+ "title": "魔入りました入間くん",
+ "date": "2026-07-08T00:00:00",
+ "modified": "2026-07-06T15:29:30",
+ "link": "https://www.daiso-sangyo.co.jp/item/49278",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4580818490553",
+   "name": "プリズムステッカーガム",
+   "group": "魔入りました!入間くん",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580818490560",
+   "name": "スナップショットガム",
+   "group": "魔入りました!入間くん",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580818490577",
+   "name": "IDショットステッカーガム",
+   "group": "魔入りました!入間くん",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,115 @@
+{
+ "id": 52693,
+ "title": "ケーキボックス",
+ "date": "2026-12-18T12:00:00",
+ "modified": "2026-12-16T09:22:28",
+ "link": "https://www.daiso-sangyo.co.jp/item/52693",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550746025936",
+   "name": "(ホワイト、6)",
+   "group": "ケーキBOX",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746025912",
+   "name": "(ホワイト、5)",
+   "group": "ケーキBOX",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746025929",
+   "name": "クラフト",
+   "group": "ケーキBOX",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746025943",
+   "name": "ベーシック",
+   "group": "ケーキBOX",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480091792",
+   "name": "6号",
+   "group": "ケーキボックス用トレー(目盛付)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480091822",
+   "name": "5号",
+   "group": "ケーキボックス用トレー(目盛付)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4997642124705",
+   "name": "4号",
+   "group": "ケーキボックス用トレー(目盛付)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

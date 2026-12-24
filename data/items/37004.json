@@ -1,0 +1,102 @@
+{
+ "id": 37004,
+ "title": "中華食器",
+ "date": "2025-02-10T12:00:16",
+ "modified": "2025-02-07T15:50:13",
+ "link": "https://www.daiso-sangyo.co.jp/item/37004",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480608136",
+   "name": "レンゲ",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480608129",
+   "name": "レンゲ置き",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480608112",
+   "name": "豆皿 約8cm",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480608099",
+   "name": "チャーハン皿 約22cm",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480608082",
+   "name": "ボウル 約17.5cm",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480608105",
+   "name": "餃子皿 タレ用仕切り付き",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 300,
+    "incl_min": 110,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 300,
+   "incl_min": 110,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

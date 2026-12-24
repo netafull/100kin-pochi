@@ -1,0 +1,23 @@
+{
+ "id": 23088,
+ "title": "扇子・うちわ",
+ "date": "2023-04-07T09:00:58",
+ "modified": "2023-04-03T16:23:38",
+ "link": "https://www.daiso-sangyo.co.jp/item/23088",
+ "has_detail": false,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 200,
+   "incl_min": 110,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

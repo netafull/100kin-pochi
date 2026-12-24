@@ -1,0 +1,76 @@
+{
+ "id": 34663,
+ "title": "2025手帳 (見開き1週間、B6)",
+ "date": "2024-11-13T18:00:50",
+ "modified": "2024-11-06T14:41:31",
+ "link": "https://www.daiso-sangyo.co.jp/item/34663",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480549569",
+   "name": "",
+   "group": "レッド",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480549576",
+   "name": "",
+   "group": "グレー",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480549583",
+   "name": "",
+   "group": "ブルー",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480549590",
+   "name": "",
+   "group": "パープル",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

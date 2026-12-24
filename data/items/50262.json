@@ -1,0 +1,37 @@
+{
+ "id": 50262,
+ "title": "充電式タッチペン",
+ "date": "2026-08-17T18:00:00",
+ "modified": "2026-08-20T14:27:15",
+ "link": "https://www.daiso-sangyo.co.jp/item/50262",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480785646",
+   "name": "充電式タッチペン(FOR iPad)",
+   "group": "",
+   "price": {
+    "excl_min": 1000,
+    "excl_max": 1000,
+    "incl_min": 1100,
+    "incl_max": 1100,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 1000,
+   "excl_max": 1000,
+   "incl_min": 1100,
+   "incl_max": 1100,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

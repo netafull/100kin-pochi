@@ -1,0 +1,123 @@
+{
+ "id": 40993,
+ "title": "かいけつゾロリ",
+ "date": "2025-07-25T12:00:29",
+ "modified": "2025-07-24T11:11:24",
+ "link": "https://www.daiso-sangyo.co.jp/item/40993",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582364533029",
+   "name": "アクリルメモスタンド",
+   "group": "児童書シリーズ『かいけつゾロリ』",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364533036",
+   "name": "ダイカットステッカー",
+   "group": "児童書シリーズ『かいけつゾロリ』",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364533043",
+   "name": "プチ巾着",
+   "group": "児童書シリーズ『かいけつゾロリ』",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364533050",
+   "name": "A5クリアファイル",
+   "group": "児童書シリーズ『かいけつゾロリ』",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364533081",
+   "name": "アクリルキーホルダー",
+   "group": "児童書シリーズ『かいけつゾロリ』",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364533074",
+   "name": "アクリルブロック",
+   "group": "児童書シリーズ『かいけつゾロリ』",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364533067",
+   "name": "ビッグアクリルスタンド",
+   "group": "児童書シリーズ『かいけつゾロリ』",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

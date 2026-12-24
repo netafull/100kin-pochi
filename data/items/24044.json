@@ -1,0 +1,50 @@
+{
+ "id": 24044,
+ "title": "パフ",
+ "date": "2023-06-05T12:00:58",
+ "modified": "2023-06-02T11:20:39",
+ "link": "https://www.daiso-sangyo.co.jp/item/24044",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480282862",
+   "name": "",
+   "group": "パフ(メイク落とし用)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480282855",
+   "name": "",
+   "group": "パフ(メイク落とし用、エンボスタイプ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

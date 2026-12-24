@@ -1,0 +1,37 @@
+{
+ "id": 37026,
+ "title": "ダブルジップフリーザーバッグ",
+ "date": "2025-02-12T18:00:36",
+ "modified": "2025-02-07T15:58:45",
+ "link": "https://www.daiso-sangyo.co.jp/item/37026",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480604121",
+   "name": "",
+   "group": "ダブルジップフリーザーバッグ(ベーシック、縦34×横13cm、12枚)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

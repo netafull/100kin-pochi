@@ -1,0 +1,63 @@
+{
+ "id": 30380,
+ "title": "スポイトボトル",
+ "date": "2024-05-18T12:00:22",
+ "modified": "2024-05-23T14:37:16",
+ "link": "https://www.daiso-sangyo.co.jp/item/30380",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480430409",
+   "name": "",
+   "group": "2.5mL、3本",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480430393",
+   "name": "",
+   "group": "5mL、2本",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480430416",
+   "name": "",
+   "group": "2mL、3本",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,154 @@
+{
+ "id": 23737,
+ "title": "ペアコス",
+ "date": "2023-05-21T12:00:47",
+ "modified": "2023-05-15T15:13:51",
+ "link": "https://www.daiso-sangyo.co.jp/item/23737",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4573135605434",
+   "name": "",
+   "group": "&.ペアコス リップ・チーク シアーピンク",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4573135605441",
+   "name": "",
+   "group": "&.ペアコス リップ・チーク シアーコーラル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4573135605366",
+   "name": "",
+   "group": "&.ペアコス アイスティック シャンパングロウ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4573135605373",
+   "name": "",
+   "group": "&.ペアコス アイスティック シュガーピンク",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4573135605410",
+   "name": "",
+   "group": "&.ペアコス アイスティック キャメル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4573135605380",
+   "name": "",
+   "group": "&.ペアコス アイスティック ブラウン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4573135605397",
+   "name": "",
+   "group": "&.ペアコス アイスティック ボルドー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4573135605403",
+   "name": "",
+   "group": "&.ペアコス アイスティック シャイニーイエロー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4573135605359",
+   "name": "",
+   "group": "&.ペアコス ポイントカバー ライトオークル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4573135605427",
+   "name": "",
+   "group": "&.ペアコス ポイントカバー ナチュラル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

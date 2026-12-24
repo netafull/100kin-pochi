@@ -1,0 +1,102 @@
+{
+ "id": 23559,
+ "title": "だし塩",
+ "date": "2023-05-03T12:00:31",
+ "modified": "2023-05-02T10:48:44",
+ "link": "https://www.daiso-sangyo.co.jp/item/23559",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4526625014230",
+   "name": "",
+   "group": "三角屋水産 鰹だし塩 17g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4526625014247",
+   "name": "",
+   "group": "三角屋水産 牛だし塩 17g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4526625013851",
+   "name": "",
+   "group": "三角屋水産 海老だし塩 20g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4526625013868",
+   "name": "",
+   "group": "三角屋水産 昆布だし塩 20g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4526625013875",
+   "name": "",
+   "group": "三角屋水産 しじみだし塩 20g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4526625013844",
+   "name": "",
+   "group": "三角屋水産 鯛だし塩 20g",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,50 @@
+{
+ "id": 52517,
+ "title": "淡路島玉ねぎスープ",
+ "date": "2026-12-10T15:00:00",
+ "modified": "2026-12-09T16:12:44",
+ "link": "https://www.daiso-sangyo.co.jp/item/52517",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4946763094879",
+   "name": "七味味 20g",
+   "group": "味源 淡路島産玉ねぎスープ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4946763094862",
+   "name": "麻辣味 20g",
+   "group": "味源 淡路島産玉ねぎスープ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

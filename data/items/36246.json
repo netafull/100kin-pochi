@@ -1,0 +1,89 @@
+{
+ "id": 36246,
+ "title": "立つストックバッグ",
+ "date": "2025-01-12T12:00:09",
+ "modified": "2025-01-09T11:05:17",
+ "link": "https://www.daiso-sangyo.co.jp/item/36246",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480517520",
+   "name": "22×12×8cm 3枚",
+   "group": "立つハンドルストックバッグ(シンプルロゴ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480517537",
+   "name": "17×24×8cm 3枚",
+   "group": "立つハンドルストックバッグ(シンプルロゴ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480517544",
+   "name": "33×12×6cm 4枚",
+   "group": "立つストックバッグ(シンプルロゴ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480517551",
+   "name": "18×12×4cm 5枚",
+   "group": "立つストックバッグ(シンプルロゴ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480517568",
+   "name": "23×16×8cm 4枚",
+   "group": "立つストックバッグ(シンプルロゴ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

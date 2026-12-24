@@ -1,0 +1,89 @@
+{
+ "id": 43948,
+ "title": "ルームスリッパ",
+ "date": "2025-11-14T12:00:44",
+ "modified": "2025-11-12T11:04:35",
+ "link": "https://www.daiso-sangyo.co.jp/item/43948",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480799421",
+   "name": "22-24cm",
+   "group": "外縫いスリッパ(低反発、ボア)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480799414",
+   "name": "25-27cm",
+   "group": "外縫いスリッパ(低反発、ボア)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480799551",
+   "name": "22-24cm",
+   "group": "脱げにくいルームスリッパ(タイル風)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480799452",
+   "name": "ラビット",
+   "group": "外縫いスリッパ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480799445",
+   "name": "ムートン風ボア",
+   "group": "外縫いスリッパ",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,50 @@
+{
+ "id": 39157,
+ "title": "ディズニー キッズ腕時計",
+ "date": "2025-05-07T12:00:42",
+ "modified": "2025-04-30T14:12:46",
+ "link": "https://www.daiso-sangyo.co.jp/item/39157",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480696362",
+   "name": "トイ・ストーリー",
+   "group": "キッズ腕時計",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480695945",
+   "name": "ディズニープリンセス",
+   "group": "キッズ腕時計",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

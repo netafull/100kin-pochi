@@ -1,0 +1,154 @@
+{
+ "id": 36138,
+ "title": "いちごの日",
+ "date": "2025-01-05T12:00:54",
+ "modified": "2024-12-26T10:13:44",
+ "link": "https://www.daiso-sangyo.co.jp/item/36138",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4902486331974",
+   "name": "ミルクチョコ 25g",
+   "group": "ユウカ まるごろっといちごちゃん",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4902486331967",
+   "name": "ホワイトチョコ 25g",
+   "group": "ユウカ まるごろっといちごちゃん",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4535277103520",
+   "name": "バスコフーズ フリーズドライフルーツスナック ストロベリー",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4901661102408",
+   "name": "東京フード パチパチキャンディキューブいちごミルク味 34g",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4901661102941",
+   "name": "クリート グミinチョコいちごグミ&ミルクチョコレート 30",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4901625422283",
+   "name": "かむかむ いちご牛乳 20g",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4562343856738",
+   "name": "ノースカラーズ ちょいつまみラスク いちご味 35g",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4571104590262",
+   "name": "ファーストジャパン ウェハーボール ストロベリー味 33g",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582703290071",
+   "name": "マルストレーディング ミルクチュウミニ いちご味 36g",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "6942031816363",
+   "name": "金川 マシュマロクッキーいちご味 40g",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

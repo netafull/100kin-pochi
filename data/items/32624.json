@@ -1,0 +1,37 @@
+{
+ "id": 32624,
+ "title": "ブシロードトレーディングカードコレクションクリア 「新日本プロレス」",
+ "date": "2024-08-25T12:00:42",
+ "modified": "2024-08-21T15:55:21",
+ "link": "https://www.daiso-sangyo.co.jp/item/32624",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4573592716469",
+   "name": "",
+   "group": "ブシロード トレーディングカード コレクションクリア 「新日本プロレス」",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

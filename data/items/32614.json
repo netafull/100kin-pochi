@@ -1,0 +1,89 @@
+{
+ "id": 32614,
+ "title": "立つストックバッグ",
+ "date": "2024-08-22T18:00:13",
+ "modified": "2024-08-21T15:59:26",
+ "link": "https://www.daiso-sangyo.co.jp/item/32614",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480517568",
+   "name": "",
+   "group": "23cm×16cm×8cm、4枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480517544",
+   "name": "",
+   "group": "33cm×12cm×6cm、4枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480517551",
+   "name": "",
+   "group": "18cm×12cm×4cm、5枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480517520",
+   "name": "",
+   "group": "22cm×12cm×8cm、3枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480517537",
+   "name": "",
+   "group": "17cm×24cm×8cm、3枚",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

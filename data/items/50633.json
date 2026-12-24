@@ -1,0 +1,37 @@
+{
+ "id": 50633,
+ "title": "毛糸(カラフルホンテッドナイト)",
+ "date": "2026-09-04T18:00:00",
+ "modified": "2026-09-04T11:45:54",
+ "link": "https://www.daiso-sangyo.co.jp/item/50633",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480765877",
+   "name": "抗菌防臭アクリル毛糸(カラフル、ホンテッドナイト)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

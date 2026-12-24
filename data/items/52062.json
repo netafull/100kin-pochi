@@ -1,0 +1,188 @@
+{
+ "id": 52062,
+ "title": "おうち防寒",
+ "date": "2026-11-17T12:00:00",
+ "modified": "2026-11-18T10:22:39",
+ "link": "https://www.daiso-sangyo.co.jp/item/52062",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480410654",
+   "name": "防カビ加工はがせる結露吸水テープ(3枚入り)",
+   "group": "おうち防寒",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480575001",
+   "name": "すきま風防止シート(ファスナーテープ付)",
+   "group": "おうち防寒",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480575032",
+   "name": "グレー",
+   "group": "おうち防寒 すきまテープ(波型)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480863887",
+   "name": "ホワイト",
+   "group": "おうち防寒 すきまテープ(波型)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746052840",
+   "name": "ブラウン",
+   "group": "おうち防寒 すきまテープ(波型)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480863870",
+   "name": "ブラウン(2本)",
+   "group": "おうち防寒 すきまテープ(D型)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480863863",
+   "name": "グレー(2本)",
+   "group": "おうち防寒 すきまテープ(D型)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550746054141",
+   "name": "腰高窓用)",
+   "group": "おうち防寒 断冷カーテン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480574998",
+   "name": "45cm×230cm",
+   "group": "おうち防寒 断冷カーテン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480574981",
+   "name": "クリアカーテン(腰高窓用)",
+   "group": "おうち防寒 断冷カーテン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480575063",
+   "name": "断冷・断熱クリアカーテン",
+   "group": "おうち防寒 断冷カーテン",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480575018",
+   "name": "すきま風防止ふわふわストッパー(ひっかけひも付)",
+   "group": "おうち防寒 断冷カーテン",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

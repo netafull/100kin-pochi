@@ -1,0 +1,23 @@
+{
+ "id": 50254,
+ "title": "夏遊び(水遊び)",
+ "date": "2026-08-16T12:00:00",
+ "modified": "2026-08-20T13:44:33",
+ "link": "https://www.daiso-sangyo.co.jp/item/50254",
+ "has_detail": true,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 1000,
+   "incl_min": 110,
+   "incl_max": 1100,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

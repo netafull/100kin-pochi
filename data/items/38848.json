@@ -1,0 +1,37 @@
+{
+ "id": 38848,
+ "title": "お米の虫よけ 新鮮米",
+ "date": "2025-04-26T18:00:59",
+ "modified": "2025-04-22T14:31:12",
+ "link": "https://www.daiso-sangyo.co.jp/item/38848",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4901080216212",
+   "name": "お米の虫よけ 新鮮米",
+   "group": "",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

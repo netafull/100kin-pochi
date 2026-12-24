@@ -1,0 +1,89 @@
+{
+ "id": 42332,
+ "title": "ペーパークリップ&クリップ",
+ "date": "2025-09-16T18:00:45",
+ "modified": "2025-09-16T15:21:14",
+ "link": "https://www.daiso-sangyo.co.jp/item/42332",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480710129",
+   "name": "ネコ",
+   "group": "ペーパークリップ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480710136",
+   "name": "イヌ",
+   "group": "ペーパークリップ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480709857",
+   "name": "クマ",
+   "group": "ペーパークリップ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480709864",
+   "name": "ひよこクリップ",
+   "group": "ペーパークリップ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480709871",
+   "name": "クリアハートクリップ",
+   "group": "ペーパークリップ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,63 @@
+{
+ "id": 38086,
+ "title": "ペン先万年筆タイプ",
+ "date": "2025-03-24T20:00:17",
+ "modified": "2025-03-19T13:34:41",
+ "link": "https://www.daiso-sangyo.co.jp/item/38086",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480286853",
+   "name": "ネイビー",
+   "group": "ペン先万年筆タイプ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480286860",
+   "name": "レッド",
+   "group": "ペン先万年筆タイプ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480002590",
+   "name": "ブラック",
+   "group": "ペン先万年筆タイプ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

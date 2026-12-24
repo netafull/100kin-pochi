@@ -1,0 +1,128 @@
+{
+ "id": 24917,
+ "title": "フラワーリース ワッペン",
+ "date": "2023-07-28T12:00:16",
+ "modified": "2023-07-26T17:10:32",
+ "link": "https://www.daiso-sangyo.co.jp/item/24917",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480212593",
+   "name": "",
+   "group": "フラワーリースワッペン(ローズ、ミモザ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480212586",
+   "name": "",
+   "group": "フラワーリースワッペン(ガーベラ、スズラン)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480212579",
+   "name": "",
+   "group": "フラワーリースワッペン(パンジー、チョコレートコスモス)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480214542",
+   "name": "",
+   "group": "イニシャルワッペン(H、M)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480214566",
+   "name": "",
+   "group": "イニシャルワッペン(A、S)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480214528",
+   "name": "",
+   "group": "イニシャルワッペン(N、R)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480214559",
+   "name": "",
+   "group": "イニシャルワッペン(T、Y)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480214535",
+   "name": "",
+   "group": "イニシャルワッペン(E、K)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

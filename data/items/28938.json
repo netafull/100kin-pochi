@@ -1,0 +1,37 @@
+{
+ "id": 28938,
+ "title": "ルアー用コーティング液",
+ "date": "2024-03-24T12:00:51",
+ "modified": "2024-03-20T14:19:57",
+ "link": "https://www.daiso-sangyo.co.jp/item/28938",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480288543",
+   "name": "",
+   "group": "ルアー用コーティング液(クリア、5g、LED・UVライト対応)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

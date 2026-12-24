@@ -1,0 +1,102 @@
+{
+ "id": 24254,
+ "title": "フットジェルネイル",
+ "date": "2023-06-17T12:00:52",
+ "modified": "2023-06-14T10:02:25",
+ "link": "https://www.daiso-sangyo.co.jp/item/24254",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480268316",
+   "name": "",
+   "group": "ジェルネイルシール(A、フット)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480268309",
+   "name": "",
+   "group": "ジェルネイルシール(B、フット)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480268293",
+   "name": "",
+   "group": "ジェルネイルシール(C、フット)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480268286",
+   "name": "",
+   "group": "ジェルネイルシール(D、フット)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480268279",
+   "name": "",
+   "group": "ジェルネイルシール(E、フット)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480268262",
+   "name": "",
+   "group": "ジェルネイルシール(F、フット)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

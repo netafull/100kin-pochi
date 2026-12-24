@@ -1,0 +1,115 @@
+{
+ "id": 43964,
+ "title": "クリスマスブーケ",
+ "date": "2025-11-16T12:00:40",
+ "modified": "2025-11-12T11:14:03",
+ "link": "https://www.daiso-sangyo.co.jp/item/43964",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480793511",
+   "name": "ポインセチアあじさいリース",
+   "group": "クリスマスブーケ・リース",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480793573",
+   "name": "ポインセチアアネモネブーケ",
+   "group": "クリスマスブーケ・リース",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480793566",
+   "name": "ポインセチアユーカリブーケ",
+   "group": "クリスマスブーケ・リース",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480793559",
+   "name": "ポインセチアジプソブーケ",
+   "group": "クリスマスブーケ・リース",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480793542",
+   "name": "ワタの実あじさいブーケ",
+   "group": "クリスマスブーケ・リース",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480793535",
+   "name": "ユーカリパインブーケ",
+   "group": "クリスマスブーケ・リース",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480793528",
+   "name": "パインコーンブーケ",
+   "group": "クリスマスブーケ・リース",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

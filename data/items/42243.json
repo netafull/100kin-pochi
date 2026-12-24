@@ -1,0 +1,180 @@
+{
+ "id": 42243,
+ "title": "バイカラーケーブル",
+ "date": "2025-09-10T12:00:48",
+ "modified": "2025-09-12T09:11:54",
+ "link": "https://www.daiso-sangyo.co.jp/item/42243",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480504681",
+   "name": "ピンク",
+   "group": "充電・通信A-Cケ-ブル(留めバンド付)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480504698",
+   "name": "イエロ-",
+   "group": "充電・通信A-Cケ-ブル(留めバンド付)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480504711",
+   "name": "ブル-",
+   "group": "充電・通信A-Cケ-ブル(留めバンド付)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480504704",
+   "name": "グリ-ン",
+   "group": "充電・通信A-Cケ-ブル(留めバンド付)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480504629",
+   "name": "ピンク",
+   "group": "充電・通信C-Cケ-ブル(留めバンド付)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480504636",
+   "name": "イエロ-",
+   "group": "充電・通信C-Cケ-ブル(留めバンド付)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480504650",
+   "name": "ブル-",
+   "group": "充電・通信C-Cケ-ブル(留めバンド付)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480504643",
+   "name": "グリ-ン",
+   "group": "充電・通信C-Cケ-ブル(留めバンド付)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480504735",
+   "name": "ウォ-ムカラ-",
+   "group": "充電・通信A-Cケ-ブル(ねこ型留めバンド付)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480504728",
+   "name": "ク-ルカラ-",
+   "group": "充電・通信A-Cケ-ブル(ねこ型留めバンド付)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480504667",
+   "name": "ウォ-ムカラ-",
+   "group": "充電・通信C-Cケ-ブル(ねこ型留めバンド付)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480504674",
+   "name": "ク-ルカラ-",
+   "group": "充電・通信C-Cケ-ブル(ねこ型留めバンド付)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

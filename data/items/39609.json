@@ -1,0 +1,89 @@
+{
+ "id": 39609,
+ "title": "栽培セット",
+ "date": "2025-06-01T12:00:21",
+ "modified": "2025-05-27T10:16:24",
+ "link": "https://www.daiso-sangyo.co.jp/item/39609",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480837710",
+   "name": "ちりめん青しそ",
+   "group": "栽培セット",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480837727",
+   "name": "細ねぎ",
+   "group": "栽培セット",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480837734",
+   "name": "みつば",
+   "group": "栽培セット",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480837857",
+   "name": "わさび大根",
+   "group": "栽培セット",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480837796",
+   "name": "鷹の爪",
+   "group": "栽培セット",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

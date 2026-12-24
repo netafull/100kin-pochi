@@ -1,0 +1,154 @@
+{
+ "id": 31025,
+ "title": "マスキングテープ ベーシック",
+ "date": "2024-06-19T18:00:10",
+ "modified": "2024-06-21T13:04:32",
+ "link": "https://www.daiso-sangyo.co.jp/item/31025",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480506821",
+   "name": "",
+   "group": "ミント、1.5cm×5m",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480507828",
+   "name": "",
+   "group": "サイダーカラー、1.5cm×5m",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480507798",
+   "name": "",
+   "group": "ルミナスイエロー、1.5cm×5m",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480507804",
+   "name": "",
+   "group": "ヘーゼルナッツ、1.5cm×5m",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480507811",
+   "name": "",
+   "group": "ピンクグレープフルーツ、1.5cm×5m",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480507743",
+   "name": "",
+   "group": "ストライプ、イエロー、マンダリン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480507750",
+   "name": "",
+   "group": "ストライプ、ペールミント、グレイッシュピンク",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480507774",
+   "name": "",
+   "group": "ドット、スカイブルー、ピンク",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480507767",
+   "name": "",
+   "group": "ドット、イエロー、ダルパープル",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480507781",
+   "name": "",
+   "group": "ドット、ペールミント、グレイッシュピンク",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

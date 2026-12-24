@@ -1,0 +1,89 @@
+{
+ "id": 39950,
+ "title": "バースデーカード",
+ "date": "2025-06-14T18:00:37",
+ "modified": "2025-06-11T10:40:43",
+ "link": "https://www.daiso-sangyo.co.jp/item/39950",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480626659",
+   "name": "ベーシック、ラメハート",
+   "group": "バースデーカード",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480626680",
+   "name": "ポップアップ、フラワー",
+   "group": "バースデーカード",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480626697",
+   "name": "ポップアップ、ケーキ",
+   "group": "バースデーカード",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480626642",
+   "name": "ベーシック、ハッピーバースデー",
+   "group": "バースデーカード",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480626666",
+   "name": "ダイカット、バルーン",
+   "group": "バースデーカード",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

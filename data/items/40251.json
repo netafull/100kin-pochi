@@ -1,0 +1,37 @@
+{
+ "id": 40251,
+ "title": "レースリング",
+ "date": "2025-06-25T18:00:57",
+ "modified": "2025-06-25T15:18:09",
+ "link": "https://www.daiso-sangyo.co.jp/item/40251",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480804064",
+   "name": "レースリング(サークル/スクエア)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

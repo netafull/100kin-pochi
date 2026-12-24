@@ -1,0 +1,115 @@
+{
+ "id": 40151,
+ "title": "食べ物キーホルダーアイテム",
+ "date": "2025-06-19T12:00:59",
+ "modified": "2025-06-19T11:15:16",
+ "link": "https://www.daiso-sangyo.co.jp/item/40151",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480735580",
+   "name": "玉子",
+   "group": "お寿司キーホルダー",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480735542",
+   "name": "コーン",
+   "group": "お寿司キーホルダー",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480735559",
+   "name": "マグロ",
+   "group": "お寿司キーホルダー",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480735566",
+   "name": "えび",
+   "group": "お寿司キーホルダー",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480735535",
+   "name": "A",
+   "group": "キーホルダー(アイスフロート)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480735511",
+   "name": "B",
+   "group": "キーホルダー(アイスフロート)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480735528",
+   "name": "C",
+   "group": "キーホルダー(アイスフロート)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

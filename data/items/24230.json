@@ -1,0 +1,76 @@
+{
+ "id": 24230,
+ "title": "タコエギ",
+ "date": "2023-06-14T12:00:19",
+ "modified": "2023-06-14T09:45:46",
+ "link": "https://www.daiso-sangyo.co.jp/item/24230",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4549131967944",
+   "name": "",
+   "group": "タコエギ(3号、イエロー)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480062655",
+   "name": "",
+   "group": "タコエギ(3.5号、ピンク)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4549131967937",
+   "name": "",
+   "group": "タコエギ(3.5号、イエロー)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480062662",
+   "name": "",
+   "group": "タコエギ(3号、ピンク)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

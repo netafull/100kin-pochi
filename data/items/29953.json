@@ -1,0 +1,37 @@
+{
+ "id": 29953,
+ "title": "インデックスパンチ",
+ "date": "2024-05-05T12:00:06",
+ "modified": "2024-05-01T14:31:40",
+ "link": "https://www.daiso-sangyo.co.jp/item/29953",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480347264",
+   "name": "",
+   "group": "インデックスパンチ(カド型)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

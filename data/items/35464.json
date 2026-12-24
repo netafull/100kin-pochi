@@ -1,0 +1,50 @@
+{
+ "id": 35464,
+ "title": "充電式スケルトンライト",
+ "date": "2024-12-04T18:00:25",
+ "modified": "2024-11-27T15:03:05",
+ "link": "https://www.daiso-sangyo.co.jp/item/35464",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4971275816534",
+   "name": "",
+   "group": "充電式スケルトンライト",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4971275816541",
+   "name": "",
+   "group": "充電式スケルトンライト",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

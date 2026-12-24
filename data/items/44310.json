@@ -1,0 +1,115 @@
+{
+ "id": 44310,
+ "title": "私製年賀はがき",
+ "date": "2025-11-29T12:00:41",
+ "modified": "2025-11-28T15:18:19",
+ "link": "https://www.daiso-sangyo.co.jp/item/44310",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480932583",
+   "name": "つるし飾り、5枚",
+   "group": "私製年賀はがき",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480932590",
+   "name": "絵馬、5枚",
+   "group": "私製年賀はがき",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480932606",
+   "name": "干支文字・干支縁起物、5枚",
+   "group": "私製年賀はがき",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480932545",
+   "name": "十二支集合、5枚",
+   "group": "私製年賀はがき",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480932552",
+   "name": "富士と縁起物、5枚",
+   "group": "私製年賀はがき",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480932569",
+   "name": "福あにまる、3枚",
+   "group": "私製年賀はがき",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480932576",
+   "name": "縁起物、3枚",
+   "group": "私製年賀はがき",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

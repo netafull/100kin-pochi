@@ -1,0 +1,115 @@
+{
+ "id": 32013,
+ "title": "SSポーチ",
+ "date": "2024-07-20T12:00:40",
+ "modified": "2024-07-17T09:33:50",
+ "link": "https://www.daiso-sangyo.co.jp/item/32013",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480435602",
+   "name": "",
+   "group": "舟形ビニールポーチ(ブルーベージュ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480435633",
+   "name": "",
+   "group": "マチ付クリアビニールミニポーチ(グレー)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480435640",
+   "name": "",
+   "group": "マチ付ビニールミニポーチ(トレンド)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480435664",
+   "name": "",
+   "group": "フラットビニールポーチ(エレガント)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480435671",
+   "name": "",
+   "group": "フラットビニールミニポーチ(ブルーホワイト)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480435626",
+   "name": "",
+   "group": "布ポーチ(ロゴ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480435688",
+   "name": "",
+   "group": "ビニールマルシェバッグ(ポケット付、ロゴ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,37 @@
+{
+ "id": 36173,
+ "title": "ロッテ ガーナミルク",
+ "date": "2024-12-28T12:00:38",
+ "modified": "2024-12-27T08:52:52",
+ "link": "https://www.daiso-sangyo.co.jp/item/36173",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "0000049779226",
+   "name": "ロッテ ガーナミルク 35g",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,79 @@
+{
+ "id": 44613,
+ "title": "僕のヒーローアカデミア",
+ "date": "2025-12-10T12:00:16",
+ "modified": "2025-12-11T14:25:32",
+ "link": "https://www.daiso-sangyo.co.jp/item/44613",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4573630331661",
+   "name": "証明写真風シール",
+   "group": "僕のヒーローアカデミア",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4573630331678",
+   "name": "ビッグアクリルスタンド",
+   "group": "僕のヒーローアカデミア",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582364532336",
+   "name": "フェイスぬいぐるみキーホルダー",
+   "group": "僕のヒーローアカデミア",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

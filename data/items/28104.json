@@ -1,0 +1,76 @@
+{
+ "id": 28104,
+ "title": "エプソム ソルト",
+ "date": "2024-02-15T12:00:12",
+ "modified": "2024-02-07T13:45:39",
+ "link": "https://www.daiso-sangyo.co.jp/item/28104",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480176543",
+   "name": "",
+   "group": "SPA-K 柿エキス",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480176550",
+   "name": "",
+   "group": "SPA-V ヴァーベナ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480176581",
+   "name": "",
+   "group": "SPA-T トウガラシ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480176567",
+   "name": "",
+   "group": "SPA-A アスリート",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

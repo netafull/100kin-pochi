@@ -1,0 +1,76 @@
+{
+ "id": 29166,
+ "title": "カメラ保護ガラス",
+ "date": "2024-04-13T12:00:46",
+ "modified": "2024-04-10T10:54:49",
+ "link": "https://www.daiso-sangyo.co.jp/item/29166",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480396057",
+   "name": "",
+   "group": "13/13mini",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480396064",
+   "name": "",
+   "group": "13Pro/13Promax",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480335681",
+   "name": "",
+   "group": "14/13Plus",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480335698",
+   "name": "",
+   "group": "14Pro/14Promax",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

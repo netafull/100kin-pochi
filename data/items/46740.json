@@ -1,0 +1,63 @@
+{
+ "id": 46740,
+ "title": "アクリルキーホルダー",
+ "date": "2026-03-02T12:00:53",
+ "modified": "2026-02-27T10:52:29",
+ "link": "https://www.daiso-sangyo.co.jp/item/46740",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480932361",
+   "name": "わたあめ",
+   "group": "アクリルキーホルダー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480932378",
+   "name": "カップケーキ",
+   "group": "アクリルキーホルダー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480932385",
+   "name": "ハンバーガー",
+   "group": "アクリルキーホルダー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

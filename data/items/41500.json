@@ -1,0 +1,63 @@
+{
+ "id": 41500,
+ "title": "ろくでなしブルース",
+ "date": "2025-08-13T15:00:50",
+ "modified": "2025-08-12T11:08:32",
+ "link": "https://www.daiso-sangyo.co.jp/item/41500",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4582138608731",
+   "name": "ダイカットクリアステッカーガム",
+   "group": "ろくでなしブルース ガム付きステーショナリー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138608724",
+   "name": "カバーアートステッカーガム",
+   "group": "ろくでなしブルース ガム付きステーショナリー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4582138608748",
+   "name": "見開きふせんガム",
+   "group": "ろくでなしブルース ガム付きステーショナリー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

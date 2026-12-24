@@ -1,0 +1,63 @@
+{
+ "id": 40188,
+ "title": "アクリルキーホルダー (動物モチーフ)",
+ "date": "2025-06-23T12:00:13",
+ "modified": "2025-06-19T17:18:15",
+ "link": "https://www.daiso-sangyo.co.jp/item/40188",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480687414",
+   "name": "うさぎ",
+   "group": "アクリルキーホルダー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480687421",
+   "name": "ねこ",
+   "group": "アクリルキーホルダー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480687438",
+   "name": "くま",
+   "group": "アクリルキーホルダー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

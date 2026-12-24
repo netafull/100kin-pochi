@@ -1,0 +1,89 @@
+{
+ "id": 42257,
+ "title": "ポケモンおそうじシート",
+ "date": "2025-09-10T18:00:46",
+ "modified": "2025-09-12T09:15:18",
+ "link": "https://www.daiso-sangyo.co.jp/item/42257",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4903320050174",
+   "name": "電解水フローリングおそうじシート22枚",
+   "group": "ポケモン おそうじシート",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320050181",
+   "name": "電子レンジ&冷蔵庫おそうじシート22枚",
+   "group": "ポケモン おそうじシート",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320050198",
+   "name": "ガスコンロ&IHおそうじシート22枚",
+   "group": "ポケモン おそうじシート",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320050211",
+   "name": "重曹配合リビングおそうじシート22枚",
+   "group": "ポケモン おそうじシート",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4903320050235",
+   "name": "食卓ウエットシート50枚",
+   "group": "ポケモン おそうじシート",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

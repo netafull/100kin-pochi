@@ -1,0 +1,63 @@
+{
+ "id": 42741,
+ "title": "プチブロック",
+ "date": "2025-10-01T12:00:01",
+ "modified": "2025-10-01T09:54:36",
+ "link": "https://www.daiso-sangyo.co.jp/item/42741",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480681405",
+   "name": "DXトリケラトプス&DXパキケファロサウルス",
+   "group": "プチブロック",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480681535",
+   "name": "DXティラノサウルス&DXテリジノサウルス",
+   "group": "プチブロック",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480681580",
+   "name": "DXスピノサウルス&DXユタラプトル",
+   "group": "プチブロック",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

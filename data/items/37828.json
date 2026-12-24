@@ -1,0 +1,102 @@
+{
+ "id": 37828,
+ "title": "ディズニーパイル寝具シリーズ",
+ "date": "2025-03-13T12:00:13",
+ "modified": "2025-03-11T14:59:19",
+ "link": "https://www.daiso-sangyo.co.jp/item/37828",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480583204",
+   "name": "パイル枕パッド(ミッキー&ミニー)",
+   "group": "",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 500,
+    "incl_min": 330,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480583228",
+   "name": "パイルケット(ミッキー&ミニー)",
+   "group": "",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 500,
+    "incl_min": 330,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480583235",
+   "name": "パイルマット(ミッキー&ミニー)",
+   "group": "",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 500,
+    "incl_min": 330,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480583211",
+   "name": "パイルまくら(ミッキー&ミニー)",
+   "group": "",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 500,
+    "incl_min": 330,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480583198",
+   "name": "パイルお昼寝クッション(ミッキー&ミニー)",
+   "group": "",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 500,
+    "incl_min": 330,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480583242",
+   "name": "パイルシートクッション",
+   "group": "",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 500,
+    "incl_min": 330,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 500,
+   "incl_min": 330,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

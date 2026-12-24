@@ -1,0 +1,115 @@
+{
+ "id": 35833,
+ "title": "こむぎねんど",
+ "date": "2024-12-23T12:00:02",
+ "modified": "2024-12-18T10:31:24",
+ "link": "https://www.daiso-sangyo.co.jp/item/35833",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4549131682625",
+   "name": "12色セット",
+   "group": "カラーこむぎねんど",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4549131850079",
+   "name": "ケーキとマカロン",
+   "group": "こむぎねんどでおままごと",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4549131850093",
+   "name": "ハンバーガーセット",
+   "group": "こむぎねんどでおままごと",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480036823",
+   "name": "ホールケーキ",
+   "group": "こむぎねんどでおままごと",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480036830",
+   "name": "クレープ",
+   "group": "こむぎねんどでおままごと",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480036816",
+   "name": "サンドイッチ",
+   "group": "こむぎねんどでおままごと",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480036809",
+   "name": "ピザ",
+   "group": "こむぎねんどでおままごと",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

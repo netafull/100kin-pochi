@@ -1,0 +1,37 @@
+{
+ "id": 51499,
+ "title": "真・女神転生 ソウルハッカーズ2_コースター",
+ "date": "2026-10-14T18:00:00",
+ "modified": "2026-10-14T09:55:46",
+ "link": "https://www.daiso-sangyo.co.jp/item/51499",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4903320200203",
+   "name": "ラバーコースター",
+   "group": "『真・女神転生』シリーズ",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

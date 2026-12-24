@@ -1,0 +1,50 @@
+{
+ "id": 24445,
+ "title": "HUB",
+ "date": "2023-06-28T12:00:48",
+ "modified": "2023-06-23T17:46:43",
+ "link": "https://www.daiso-sangyo.co.jp/item/24445",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480220758",
+   "name": "",
+   "group": "薄型Type-Cハブ(USB4ポート)",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480220765",
+   "name": "",
+   "group": "薄型USB3.0ハブ (USB4ポート)",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

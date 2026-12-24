@@ -1,0 +1,50 @@
+{
+ "id": 26468,
+ "title": "湯上りタオルワンピ",
+ "date": "2023-10-24T12:00:05",
+ "modified": "2023-10-18T17:28:18",
+ "link": "https://www.daiso-sangyo.co.jp/item/26468",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480263366",
+   "name": "",
+   "group": "ベージュ",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480263359",
+   "name": "",
+   "group": "ブルー",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

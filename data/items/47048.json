@@ -1,0 +1,167 @@
+{
+ "id": 47048,
+ "title": "ファブリックワッペン",
+ "date": "2026-03-17T12:00:04",
+ "modified": "2026-03-17T11:11:57",
+ "link": "https://www.daiso-sangyo.co.jp/item/47048",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480733500",
+   "name": "いぬ",
+   "group": "ワッペン(もこもこ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480733579",
+   "name": "はりねずみ、りす",
+   "group": "ワッペン(もこもこ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480733586",
+   "name": "くま、いぬ",
+   "group": "ワッペン(もこもこ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480733593",
+   "name": "しょくぶつ",
+   "group": "ワッペン(もこもこ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480733609",
+   "name": "ひつじ、あるぱか",
+   "group": "ワッペン(もこもこ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480733517",
+   "name": "あざらし、ぺんぎん",
+   "group": "ワッペン(ふわふわ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480733524",
+   "name": "ふくろう、あひる",
+   "group": "ワッペン(ふわふわ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480733531",
+   "name": "ねこ",
+   "group": "ワッペン(ふわふわ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480733548",
+   "name": "とり",
+   "group": "ワッペン(ふわふわ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480733555",
+   "name": "うさぎ",
+   "group": "ワッペン(ふわふわ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480733562",
+   "name": "しろくま、ぱんだ",
+   "group": "ワッペン(ふわふわ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

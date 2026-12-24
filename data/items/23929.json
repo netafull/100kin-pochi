@@ -1,0 +1,37 @@
+{
+ "id": 23929,
+ "title": "スッパイマン",
+ "date": "2023-05-30T18:00:05",
+ "modified": "2023-05-24T15:21:00",
+ "link": "https://www.daiso-sangyo.co.jp/item/23929",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4560294969262",
+   "name": "",
+   "group": "スッパイマンつまめるはちみつ梅肉",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

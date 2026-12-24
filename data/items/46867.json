@@ -1,0 +1,23 @@
+{
+ "id": 46867,
+ "title": "防災グッズ",
+ "date": "2026-03-07T12:00:25",
+ "modified": "2026-03-06T11:28:33",
+ "link": "https://www.daiso-sangyo.co.jp/item/46867",
+ "has_detail": true,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 1000,
+   "incl_min": 110,
+   "incl_max": 1100,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

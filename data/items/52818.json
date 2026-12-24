@@ -1,0 +1,63 @@
+{
+ "id": 52818,
+ "title": "バブルキング",
+ "date": "2026-12-22T18:00:00",
+ "modified": "2026-12-23T10:06:55",
+ "link": "https://www.daiso-sangyo.co.jp/item/52818",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4573630330701",
+   "name": "恐竜 Vol.1",
+   "group": "バブルキング",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4573630330718",
+   "name": "日本の昆虫 Vol.1",
+   "group": "バブルキング",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4573630330725",
+   "name": "シマエナガ",
+   "group": "バブルキング",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

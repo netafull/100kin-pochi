@@ -1,0 +1,97 @@
+{
+ "id": 49023,
+ "title": "ハンガー",
+ "date": "2026-06-24T12:00:00",
+ "modified": "2026-06-25T11:13:16",
+ "link": "https://www.daiso-sangyo.co.jp/item/49023",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480740751",
+   "name": "タオル干しハンガー",
+   "group": "室内用ハンガー(吸盤付)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480740744",
+   "name": "ピンチハンガー(5ピンチ)",
+   "group": "室内用ハンガー(吸盤付)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480810997",
+   "name": "8ピンチ",
+   "group": "室内用ピンチハンガー(吸盤付)",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480810980",
+   "name": "12ピンチ",
+   "group": "室内用ピンチハンガー(吸盤付)",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480730875",
+   "name": "壁掛け折り畳みハンガー(18ピンチ付)",
+   "group": "室内用ピンチハンガー(吸盤付)",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

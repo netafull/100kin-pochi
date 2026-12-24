@@ -1,0 +1,76 @@
+{
+ "id": 40482,
+ "title": "ズレ防止シール",
+ "date": "2025-07-02T12:00:30",
+ "modified": "2025-07-03T11:03:40",
+ "link": "https://www.daiso-sangyo.co.jp/item/40482",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480732893",
+   "name": "服ズレ防止テープ(レギュラーサイズ、16枚)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480732916",
+   "name": "靴ずれ防止シール(指・ポイント用、6枚)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480732909",
+   "name": "靴ずれ防止シール(かかと用、4枚)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480732923",
+   "name": "ストラップ用ズレ防止テープ(スリムサイズ、30枚)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

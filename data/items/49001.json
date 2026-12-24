@@ -1,0 +1,63 @@
+{
+ "id": 49001,
+ "title": "コードギアス",
+ "date": "2026-06-20T18:00:00",
+ "modified": "2026-06-25T11:01:54",
+ "link": "https://www.daiso-sangyo.co.jp/item/49001",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4580818490102",
+   "name": "ダイカットステッカーガム",
+   "group": "コードギアス",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580818490096",
+   "name": "ミニクリアファイルガム",
+   "group": "コードギアス",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4580818490089",
+   "name": "ポストカードガム",
+   "group": "コードギアス",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

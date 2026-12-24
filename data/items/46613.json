@@ -1,0 +1,102 @@
+{
+ "id": 46613,
+ "title": "マルチカラー&ジュートプラス",
+ "date": "2026-02-23T15:00:24",
+ "modified": "2026-02-25T10:47:09",
+ "link": "https://www.daiso-sangyo.co.jp/item/46613",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480897875",
+   "name": "アクア",
+   "group": "毛糸(ジュートプラス",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480897868",
+   "name": "ミックス",
+   "group": "毛糸(ジュートプラス",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480897851",
+   "name": "パステル",
+   "group": "毛糸(ジュートプラス",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480897844",
+   "name": "ピンク",
+   "group": "毛糸(マルチカラー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480652238",
+   "name": "グリーン",
+   "group": "毛糸(マルチカラー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480652252",
+   "name": "ストロベリーソーダ",
+   "group": "毛糸(マルチカラー",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

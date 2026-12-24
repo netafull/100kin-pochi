@@ -1,0 +1,149 @@
+{
+ "id": 43589,
+ "title": "ひざかけ",
+ "date": "2025-10-30T12:00:34",
+ "modified": "2025-10-29T10:11:20",
+ "link": "https://www.daiso-sangyo.co.jp/item/43589",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480864792",
+   "name": "ボア、ボーダー",
+   "group": "ひざかけ 70×100cm",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480864822",
+   "name": "フランネル調、A",
+   "group": "ひざかけ 70×100cm",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480864815",
+   "name": "フランネル調、B",
+   "group": "ひざかけ 70×100cm",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480864808",
+   "name": "ケーブルニット風",
+   "group": "ひざかけ 70×100cm",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480864174",
+   "name": "ビションフリーゼ",
+   "group": "ひざかけ 70×100cm",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480864167",
+   "name": "シマエナガ",
+   "group": "ひざかけ 70×100cm",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480864198",
+   "name": "シュナウザー",
+   "group": "ひざかけ(フリース)60×80cm",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480864181",
+   "name": "ネコ柄",
+   "group": "ひざかけ(フリース)60×80cm",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480864204",
+   "name": "無地",
+   "group": "ひざかけ(フリース)60×80cm",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  },
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

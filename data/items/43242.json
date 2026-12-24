@@ -1,0 +1,102 @@
+{
+ "id": 43242,
+ "title": "スローリースローリーシール",
+ "date": "2025-10-17T12:00:04",
+ "modified": "2025-10-17T12:06:11",
+ "link": "https://www.daiso-sangyo.co.jp/item/43242",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480767642",
+   "name": "ホーム",
+   "group": "スローリースローリーシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480767635",
+   "name": "モーニング",
+   "group": "スローリースローリーシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480767628",
+   "name": "カフェ",
+   "group": "スローリースローリーシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480767611",
+   "name": "マルシェ",
+   "group": "スローリースローリーシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480767604",
+   "name": "ナイト",
+   "group": "スローリースローリーシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480767598",
+   "name": "ピクニック",
+   "group": "スローリースローリーシール",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

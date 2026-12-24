@@ -1,0 +1,102 @@
+{
+ "id": 35043,
+ "title": "ナチュラルリース",
+ "date": "2024-11-18T18:00:59",
+ "modified": "2024-11-13T14:54:08",
+ "link": "https://www.daiso-sangyo.co.jp/item/35043",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480634388",
+   "name": "",
+   "group": "2種アソート、ブラウン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480634401",
+   "name": "",
+   "group": "ブラウン、20cm",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480634425",
+   "name": "",
+   "group": "ブラウン、25cm",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480634449",
+   "name": "",
+   "group": "2種アソート、ホワイト",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480634463",
+   "name": "",
+   "group": "ホワイト、20cm",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480634487",
+   "name": "",
+   "group": "ホワイト、25cm",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 200,
+    "incl_min": 110,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 200,
+   "incl_min": 110,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

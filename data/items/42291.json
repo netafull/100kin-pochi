@@ -1,0 +1,102 @@
+{
+ "id": 42291,
+ "title": "テンダーフォグ",
+ "date": "2025-09-13T18:00:10",
+ "modified": "2025-09-12T10:09:41",
+ "link": "https://www.daiso-sangyo.co.jp/item/42291",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480759128",
+   "name": "マスタードブラウン",
+   "group": "毛糸(テンダーフォグ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759135",
+   "name": "ミルクピンク",
+   "group": "毛糸(テンダーフォグ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759142",
+   "name": "シャドウグレー",
+   "group": "毛糸(テンダーフォグ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759159",
+   "name": "アイボリーベージュ",
+   "group": "毛糸(テンダーフォグ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759166",
+   "name": "スノーブルー",
+   "group": "毛糸(テンダーフォグ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480759173",
+   "name": "ラベンダーグレー",
+   "group": "毛糸(テンダーフォグ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

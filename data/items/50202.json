@@ -1,0 +1,102 @@
+{
+ "id": 50202,
+ "title": "UPRIDETOヘアオイル",
+ "date": "2026-08-13T18:00:00",
+ "modified": "2026-08-20T10:07:21",
+ "link": "https://www.daiso-sangyo.co.jp/item/50202",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480904443",
+   "name": "フレーバーティー",
+   "group": "UPRIDETOヘアオイル",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480904450",
+   "name": "フレッシュホワイトブーケ",
+   "group": "UPRIDETOヘアオイル",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480904467",
+   "name": "フルーティーフローラル",
+   "group": "UPRIDETOヘアオイル",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480904474",
+   "name": "オリエンタルスパイシー",
+   "group": "UPRIDETOヘアオイル",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480904481",
+   "name": "マンゴーキャンディー",
+   "group": "UPRIDETOヘアオイル",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480904498",
+   "name": "コットンバニラ",
+   "group": "UPRIDETOヘアオイル",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,63 @@
+{
+ "id": 28623,
+ "title": "イヤホン",
+ "date": "2024-03-12T12:00:48",
+ "modified": "2024-03-06T11:44:32",
+ "link": "https://www.daiso-sangyo.co.jp/item/28623",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480374215",
+   "name": "",
+   "group": "001",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480374208",
+   "name": "",
+   "group": "002",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480374222",
+   "name": "",
+   "group": "003",
+   "price": {
+    "excl_min": 500,
+    "excl_max": 500,
+    "incl_min": 550,
+    "incl_max": 550,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 500,
+   "excl_max": 500,
+   "incl_min": 550,
+   "incl_max": 550,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

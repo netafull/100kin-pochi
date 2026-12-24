@@ -1,0 +1,23 @@
+{
+ "id": 40005,
+ "title": "梅雨対策",
+ "date": "2025-06-13T15:00:23",
+ "modified": "2025-06-12T20:33:38",
+ "link": "https://www.daiso-sangyo.co.jp/item/40005",
+ "has_detail": false,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 300,
+   "incl_min": 110,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

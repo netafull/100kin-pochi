@@ -1,0 +1,50 @@
+{
+ "id": 29145,
+ "title": "5wayブラシ",
+ "date": "2024-04-10T12:00:42",
+ "modified": "2024-04-10T10:42:51",
+ "link": "https://www.daiso-sangyo.co.jp/item/29145",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480381947",
+   "name": "ブラック",
+   "group": "",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480411453",
+   "name": "ピンク",
+   "group": "",
+   "price": {
+    "excl_min": 300,
+    "excl_max": 300,
+    "incl_min": 330,
+    "incl_max": 330,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 300,
+   "excl_max": 300,
+   "incl_min": 330,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

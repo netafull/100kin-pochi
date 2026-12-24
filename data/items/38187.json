@@ -1,0 +1,141 @@
+{
+ "id": 38187,
+ "title": "底マチストックバック",
+ "date": "2025-03-26T20:00:21",
+ "modified": "2025-03-26T09:44:08",
+ "link": "https://www.daiso-sangyo.co.jp/item/38187",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480676531",
+   "name": "3枚(23×16×8cm)",
+   "group": "底マチカラーストックバッグ(窓付)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480676548",
+   "name": "3枚(17×24×8cm",
+   "group": "底マチカラーストックバッグ(窓付)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480676524",
+   "name": "4枚(20×13×4.5cm)",
+   "group": "底マチカラーストックバッグ(窓付)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480676463",
+   "name": "3枚(23×16×8cm)",
+   "group": "底マチオーロラストックバッグ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480676449",
+   "name": "4枚(20×13×4.5cm)",
+   "group": "底マチオーロラストックバッグ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480676432",
+   "name": "5枚(13×11×4cm)",
+   "group": "底マチオーロラストックバッグ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480676500",
+   "name": "3枚(17×24×8cm)",
+   "group": "底マチクラフトストックバッグ(窓付)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480676494",
+   "name": "3枚(23×16×8cm)",
+   "group": "底マチクラフトストックバッグ(窓付)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480676487",
+   "name": "4枚(20×13×4.5cm)",
+   "group": "底マチクラフトストックバッグ(窓付)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

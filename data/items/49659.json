@@ -1,0 +1,76 @@
+{
+ "id": 49659,
+ "title": "味源 黒ごまきな粉",
+ "date": "2026-07-24T12:00:00",
+ "modified": "2026-07-23T14:41:39",
+ "link": "https://www.daiso-sangyo.co.jp/item/49659",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4946763093575",
+   "name": "60g",
+   "group": "味源 黒ごまきな粉",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4946763094091",
+   "name": "バナナ45g",
+   "group": "味源 黒ごまきな粉",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4946763094541",
+   "name": "いちご45g",
+   "group": "味源 黒ごまきな粉",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4946763093582",
+   "name": "アーモンド55g",
+   "group": "味源 黒ごまきな粉",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 108,
+    "incl_max": 108,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 108,
+   "incl_max": 108,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

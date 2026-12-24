@@ -1,0 +1,115 @@
+{
+ "id": 47617,
+ "title": "ソフトムゥ",
+ "date": "2026-04-10T12:00:03",
+ "modified": "2026-04-07T11:55:09",
+ "link": "https://www.daiso-sangyo.co.jp/item/47617",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480658797",
+   "name": "アイボリー",
+   "group": "毛糸(ソフトムゥ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480658803",
+   "name": "エクリュベージュ",
+   "group": "毛糸(ソフトムゥ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480658810",
+   "name": "フレンチローズ",
+   "group": "毛糸(ソフトムゥ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480658827",
+   "name": "アッシュグリーン",
+   "group": "毛糸(ソフトムゥ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480658834",
+   "name": "コバルトブルー",
+   "group": "毛糸(ソフトムゥ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480658841",
+   "name": "ネイビー",
+   "group": "毛糸(ソフトムゥ)",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480715797",
+   "name": "正方形、長方形、クリア",
+   "group": "バッグパーツ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

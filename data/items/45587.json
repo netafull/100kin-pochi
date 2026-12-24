@@ -1,0 +1,50 @@
+{
+ "id": 45587,
+ "title": "カセットテープケース",
+ "date": "2026-01-31T12:00:32",
+ "modified": "2026-01-28T16:52:34",
+ "link": "https://www.daiso-sangyo.co.jp/item/45587",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480762456",
+   "name": "ウォームカラー",
+   "group": "カセットテープデザインケース(iPhone用、15&14)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480762463",
+   "name": "クールカラー",
+   "group": "カセットテープデザインケース(iPhone用、15&14)",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

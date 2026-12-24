@@ -1,0 +1,23 @@
+{
+ "id": 48009,
+ "title": "七夕",
+ "date": "2026-05-08T12:00:32",
+ "modified": "2026-05-08T11:11:34",
+ "link": "https://www.daiso-sangyo.co.jp/item/48009",
+ "has_detail": true,
+ "products": [],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 300,
+   "incl_min": 110,
+   "incl_max": 330,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

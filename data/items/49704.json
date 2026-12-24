@@ -1,0 +1,89 @@
+{
+ "id": 49704,
+ "title": "ネイルシール(クレヨンしんちゃん)",
+ "date": "2026-07-24T18:00:00",
+ "modified": "2026-07-24T13:23:01",
+ "link": "https://www.daiso-sangyo.co.jp/item/49704",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4573630330404",
+   "name": "しんのすけ",
+   "group": "ネイルシール クレヨンしんちゃん",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4573630330411",
+   "name": "しんのすけ&シロ",
+   "group": "ネイルシール クレヨンしんちゃん",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4573630330428",
+   "name": "ファミリー",
+   "group": "ネイルシール クレヨンしんちゃん",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4573630330435",
+   "name": "フレンズ",
+   "group": "ネイルシール クレヨンしんちゃん",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4573630330442",
+   "name": "ヒーロー",
+   "group": "ネイルシール クレヨンしんちゃん",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

@@ -1,0 +1,89 @@
+{
+ "id": 49728,
+ "title": "ネイルシール(チェゴシム)",
+ "date": "2026-07-25T18:00:00",
+ "modified": "2026-07-27T11:45:13",
+ "link": "https://www.daiso-sangyo.co.jp/item/49728",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4573630330350",
+   "name": "ブルー",
+   "group": "ネイルシール チェゴシム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4573630330367",
+   "name": "ピンク",
+   "group": "ネイルシール チェゴシム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4573630330374",
+   "name": "イエロー",
+   "group": "ネイルシール チェゴシム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4573630330381",
+   "name": "パープル",
+   "group": "ネイルシール チェゴシム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4573630330398",
+   "name": "オレンジ",
+   "group": "ネイルシール チェゴシム",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

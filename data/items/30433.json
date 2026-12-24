@@ -1,0 +1,50 @@
+{
+ "id": 30433,
+ "title": "毛糸ルチア",
+ "date": "2024-05-27T18:00:42",
+ "modified": "2024-05-24T11:55:46",
+ "link": "https://www.daiso-sangyo.co.jp/item/30433",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480488776",
+   "name": "",
+   "group": "ライトベージュ",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480488752",
+   "name": "",
+   "group": "アッシュグリーン",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}

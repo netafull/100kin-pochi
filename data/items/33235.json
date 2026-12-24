@@ -1,0 +1,115 @@
+{
+ "id": 33235,
+ "title": "フリルテープ",
+ "date": "2024-09-29T12:00:41",
+ "modified": "2024-09-18T14:40:48",
+ "link": "https://www.daiso-sangyo.co.jp/item/33235",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480292021",
+   "name": "",
+   "group": "B、サテン、1m",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4997642164527",
+   "name": "",
+   "group": "サテン、ベーシック、1.5m",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480292069",
+   "name": "",
+   "group": "A、オーガンジー、1.2m",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480292045",
+   "name": "",
+   "group": "C、オーガンジー、1.2 m",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480292106",
+   "name": "",
+   "group": "レース&オーガンジー、1m",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480292007",
+   "name": "",
+   "group": "ウェーブ、B、オーガンジー、1.1m",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  },
+  {
+   "jan": "4550480292014",
+   "name": "",
+   "group": "ウェーブ、A、オーガンジー、1.1m",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-24",
+ "facts_changed_on": null,
+ "history": []
+}
