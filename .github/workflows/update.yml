@@ -74,3 +74,13 @@ jobs:
             echo "::error::push に失敗しました。リモートに当日の更新以外のコミットがあるか、push 自体ができません"
             exit 1
           fi
+
+      # 通知の一時停止スイッチ。リポジトリ変数 NTFY_PAUSED を "true" にすると失敗通知を飛ばす。
+      #   停止: gh variable set NTFY_PAUSED --body true  -R netafull/100kin-pochi
+      #   再開: gh variable delete NTFY_PAUSED          -R netafull/100kin-pochi
+      # 注意: 停止中は更新が止まっても鳴らない
+      - name: 失敗を通知
+        if: failure() && vars.NTFY_PAUSED != 'true'
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python3 scripts/notify.py --failure
