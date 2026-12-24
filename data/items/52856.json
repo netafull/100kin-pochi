@@ -1,0 +1,37 @@
+{
+ "id": 52856,
+ "title": "洗えるキッチンタオル",
+ "date": "2026-12-24T12:00:00",
+ "modified": "2026-12-24T15:20:17",
+ "link": "https://www.daiso-sangyo.co.jp/item/52856",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480841700",
+   "name": "洗えるキッチンタオル(ポップアップ、60枚)",
+   "group": "",
+   "price": {
+    "excl_min": 200,
+    "excl_max": 200,
+    "incl_min": 220,
+    "incl_max": 220,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 200,
+   "excl_max": 200,
+   "incl_min": 220,
+   "incl_max": 220,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-25",
+ "facts_changed_on": null,
+ "history": []
+}

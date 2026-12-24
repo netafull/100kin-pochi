@@ -3,8 +3,30 @@
  "site": "hyakkin",
  "site_name": "100均ポチ",
  "site_url": "https://100kin.netaful.jp/",
- "generated": "2026-12-24T14:00:29+09:00",
+ "generated": "2026-12-25T07:45:16+09:00",
  "items": [
+  {
+   "id": "hyakkin:52856",
+   "title": "洗えるキッチンタオル",
+   "url": "https://100kin.netaful.jp/items/52856/",
+   "date": "2026-12-24",
+   "note": "税込220円・JAN 1件",
+   "brand": "ダイソー",
+   "source": "hyakkin",
+   "source_name": "100均ポチ",
+   "icon": "https://100kin.netaful.jp/icons/cat/kitchen.svg"
+  },
+  {
+   "id": "hyakkin:52852",
+   "title": "フルーツ甘酒",
+   "url": "https://100kin.netaful.jp/items/52852/",
+   "date": "2026-12-23",
+   "note": "税込108円・JAN 2件",
+   "brand": "ダイソー",
+   "source": "hyakkin",
+   "source_name": "100均ポチ",
+   "icon": "https://100kin.netaful.jp/icons/cat/food.svg"
+  },
   {
    "id": "hyakkin:52818",
    "title": "バブルキング",
@@ -26,28 +48,6 @@
    "source": "hyakkin",
    "source_name": "100均ポチ",
    "icon": "https://100kin.netaful.jp/icons/cat/food.svg"
-  },
-  {
-   "id": "hyakkin:52771",
-   "title": "お正月の飾り",
-   "url": "https://100kin.netaful.jp/items/52771/",
-   "date": "2026-12-21",
-   "note": "税込110円～",
-   "brand": "ダイソー",
-   "source": "hyakkin",
-   "source_name": "100均ポチ",
-   "icon": "https://100kin.netaful.jp/icons/cat/season.svg"
-  },
-  {
-   "id": "hyakkin:52784",
-   "title": "ちいかわラッピング",
-   "url": "https://100kin.netaful.jp/items/52784/",
-   "date": "2026-12-21",
-   "note": "税込110円・JAN 7件",
-   "brand": "ダイソー",
-   "source": "hyakkin",
-   "source_name": "100均ポチ",
-   "icon": "https://100kin.netaful.jp/icons/cat/character.svg"
   }
  ]
 }
