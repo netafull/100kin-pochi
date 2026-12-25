@@ -1,0 +1,37 @@
+{
+ "id": 52866,
+ "title": "トイレに流せるペット用ウエットシート",
+ "date": "2026-12-25T12:00:00",
+ "modified": "2026-12-25T14:37:50",
+ "link": "https://www.daiso-sangyo.co.jp/item/52866",
+ "has_detail": true,
+ "products": [
+  {
+   "jan": "4550480927947",
+   "name": "トイレに流せるペット用ウエットシート(40枚)",
+   "group": "",
+   "price": {
+    "excl_min": 100,
+    "excl_max": 100,
+    "incl_min": 110,
+    "incl_max": 110,
+    "open_ended": false,
+    "qty": ""
+   }
+  }
+ ],
+ "prices": [
+  {
+   "excl_min": 100,
+   "excl_max": 100,
+   "incl_min": 110,
+   "incl_max": 110,
+   "open_ended": false,
+   "qty": ""
+  }
+ ],
+ "jan_check_ng": [],
+ "first_seen": "2026-12-26",
+ "facts_changed_on": null,
+ "history": []
+}
