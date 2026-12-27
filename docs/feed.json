@@ -3,7 +3,7 @@
  "site": "hyakkin",
  "site_name": "100均ポチ",
  "site_url": "https://100kin.netaful.jp/",
- "generated": "2026-12-27T07:45:26+09:00",
+ "generated": "2026-12-28T07:45:16+09:00",
  "items": [
   {
    "id": "hyakkin:52870",
@@ -26,17 +26,6 @@
    "source": "hyakkin",
    "source_name": "100均ポチ",
    "icon": "https://100kin.netaful.jp/icons/cat/pet.svg"
-  },
-  {
-   "id": "hyakkin:52856",
-   "title": "洗えるキッチンタオル",
-   "url": "https://100kin.netaful.jp/items/52856/",
-   "date": "2026-12-24",
-   "note": "税込220円・JAN 1件",
-   "brand": "ダイソー",
-   "source": "hyakkin",
-   "source_name": "100均ポチ",
-   "icon": "https://100kin.netaful.jp/icons/cat/kitchen.svg"
   }
  ]
 }
