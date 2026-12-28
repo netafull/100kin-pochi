@@ -112,6 +112,94 @@ class TestPages(GenBase):
         self.assertIn("掲載の日付は公式サイトへの掲載日で、発売日ではありません", h)
 
 
+def section(h: str, heading: str) -> str:
+    """見出し heading の h2 から次の h2(なければ末尾)までを切り出す。"""
+    start = h.index(f"<h2>{heading}")
+    nxt = h.find("<h2>", start + 4)
+    return h[start:nxt if nxt != -1 else len(h)]
+
+
+class TestInternalLinks(GenBase):
+    def test_item_page_same_month_and_list_links(self):
+        self.build()
+        h = self.read("items/101/index.html")
+        same = section(h, "同じ月（2026年12月）に掲載された商品")
+        for pid in (102, 103, 105):
+            self.assertIn(f'href="/items/{pid}/"', same)
+        self.assertNotIn('href="/items/106/"', same)   # 別の月は出さない
+        self.assertLess(same.index('/items/102/'), same.index('/items/105/'))  # 新しい順
+        self.assertNotIn('href="/items/101/"', h)      # 自分自身へはリンクしない
+        lists = section(h, "一覧から探す")
+        self.assertIn('href="/archive/2026-12/">2026年12月に掲載された商品の一覧<span class="n">4件</span>', lists)
+        self.assertIn('href="/jan/2026/">2026年掲載のJANコード一覧', lists)
+        self.assertIn('href="/price/110/">税込110円以下の商品一覧', lists)
+        self.assertIn("古い掲載：カップ麺", h)          # 既存の前後リンクは残す
+
+    def test_item_page_links_only_where_they_apply(self):
+        self.build()
+        h103 = self.read("items/103/index.html")      # 幅表記だけ → 価格帯リンクなし
+        self.assertNotIn('href="/price/', section(h103, "一覧から探す"))
+        self.assertIn('href="/jan/2026/"', h103)
+        h105 = self.read("items/105/index.html")      # JANなし → JAN年リンクなし
+        self.assertNotIn('href="/jan/2026/"', h105)
+        h104 = self.read("items/104/index.html")      # 誤記は価格帯に振り分けない
+        self.assertNotIn('href="/price/', section(h104, "一覧から探す"))
+        h106 = self.read("items/106/index.html")      # 同月にほかの掲載がない → 出さない
+        self.assertNotIn("同じ月", h106)
+        self.assertIn('href="/price/550/">税込550円以上の商品一覧', h106)
+
+    def test_same_month_picks_limit_and_order(self):
+        base = {"id": 0, "date": "2026-12-15T12:00:00"}
+        others = [{"id": i, "date": f"2026-12-{i:02d}T12:00:00"} for i in range(1, 29) if i != 15]
+        picks = gs.same_month_picks(base, [base] + others)
+        self.assertEqual([p["id"] for p in picks], [18, 17, 16, 14, 13, 12])  # 近い6件を新しい順に
+
+    def test_month_pages_heading_and_neighbors(self):
+        self.build()
+        dec = self.read("archive/2026-12/index.html")
+        self.assertIn("<h2>2026年12月に掲載された商品（4件）</h2>", dec)
+        self.assertIn('href="/archive/2026-11/">前の月：2026年11月の掲載（1件）', dec)
+        self.assertNotIn("次の月", dec)
+        nov = self.read("archive/2026-11/index.html")
+        self.assertIn('href="/archive/2026-12/">← 次の月：2026年12月の掲載', nov)
+        self.assertIn('href="/archive/2025-06/">前の月：2025年6月の掲載', nov)  # 記録のある月へ飛ぶ
+        idx = self.read("archive/index.html")
+        self.assertIn("<h2>2026年の掲載（5件）</h2>", idx)
+        self.assertIn("<h2>2025年の掲載（1件）</h2>", idx)
+        self.assertLess(idx.index("2026年の掲載"), idx.index("2025年の掲載"))
+
+    def test_jan_pages_heading_and_other_years(self):
+        self.build()
+        y = self.read("jan/2026/index.html")
+        self.assertIn("<h2>2026年に掲載された商品のJANコード（4件）</h2>", y)
+        self.assertIn('href="/jan/2025/">2025年掲載のJANコード', y)
+        self.assertNotIn('href="/jan/2026/"', y)
+        self.assertIn("<h2>掲載年ごとのJANコード一覧</h2>", self.read("jan/index.html"))
+
+    def test_price_pages_heading_and_other_bands(self):
+        self.build()
+        b = self.read("price/110/index.html")
+        self.assertIn("<h2>税込110円以下で掲載された商品（2件）</h2>", b)
+        other = section(b, "ほかの価格帯から探す")
+        for slug in ("220", "330", "440", "550"):
+            self.assertIn(f'href="/price/{slug}/"', other)
+        self.assertIn('税込550円以上の商品<span class="n">1件</span>', other)
+        self.assertNotIn('href="/price/110/"', b)
+        self.assertIn("<h2>税込価格の帯から探す</h2>", self.read("price/index.html"))
+
+    def test_top_has_month_and_band_sections(self):
+        self.build()
+        h = self.read("index.html")
+        months = section(h, "掲載月から探す")
+        self.assertIn('href="/archive/2026-12/">2026年12月の掲載<span class="n">4件</span>', months)
+        self.assertIn('href="/archive/2025-06/"', months)
+        self.assertIn('href="/archive/"', months)
+        bands = section(h, "価格帯から探す")
+        self.assertIn('href="/price/110/">税込110円以下<span class="n">2件</span>', bands)
+        self.assertIn('href="/price/550/"', bands)
+        self.assertLess(h.index("<h2>新着"), h.index("<h2>掲載月から探す"))
+
+
 class TestAdsAndAnalytics(GenBase):
     def test_empty_ids_produce_no_tags_and_no_disclosure(self):
         self.build(ga_measurement_id="", adsense_client_id="", adsense_ad_slot="")
