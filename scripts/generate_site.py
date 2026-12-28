@@ -420,6 +420,32 @@ def month_counts(items: list[dict]) -> list[tuple[str, int]]:
     return sorted(c.items(), reverse=True)
 
 
+def link_list(links: list[tuple[str, str, str]]) -> str:
+    """(パス, 文言, 件数の文言) の並びを既存の .monthlist の見た目で出す。件数が空なら付けない。"""
+    return ('<div class="monthlist">'
+            + "\n".join(f'<a href="/{esc(p)}">{esc(t)}' + (f'<span class="n">{esc(n)}</span>' if n else "") + "</a>"
+                        for p, t, n in links)
+            + "</div>")
+
+
+def bands_of(item: dict) -> list[dict]:
+    """この掲載が出る価格帯(band_entries と同じ振り分け。正確な税込価格だけ)。"""
+    slugs = {b["slug"] for b in (band_of(v) for v in exact_values(item)) if b}
+    return [b for b in CONFIG["price_bands"] if b["slug"] in slugs]
+
+
+def posted_at(item: dict) -> datetime.datetime:
+    return datetime.datetime.fromisoformat(item["date"][:19])
+
+
+def same_month_picks(item: dict, month_items: list[dict], limit: int = 6) -> list[dict]:
+    """同じ月の自分以外の掲載から、掲載日時の近いものを limit 件選び、新しい順に並べる。"""
+    me = posted_at(item)
+    others = [o for o in month_items if o["id"] != item["id"]]
+    near = sorted(others, key=lambda o: (abs((posted_at(o) - me).total_seconds()), -posted_at(o).timestamp(), o["id"]))
+    return sort_items(near[:limit])
+
+
 # ---------------------------------------------------------------------------
 # 各ページ
 # ---------------------------------------------------------------------------
@@ -484,8 +510,13 @@ def render_about_block() -> str:
     return f'<section class="about"><h2>{esc(CONFIG["site_title"])}について</h2>\n{paras}\n<p><a href="/about/">詳しく</a></p></section>'
 
 
-def render_top(items: list[dict], now: datetime.datetime) -> str:
+def render_top(items: list[dict], now: datetime.datetime, entries=None) -> str:
+    entries = entries if entries is not None else band_entries(items)
     recent = sort_items(items)[:int(CONFIG.get("top_recent", 60))]
+    months = month_counts(items)[:6]
+    month_links = [(f"archive/{k}/", f"{month_label(k)}の掲載", f"{n:,}件") for k, n in months]
+    band_links = [(f"price/{b['slug']}/", f"税込{b['label']}", f"{len(entries[b['slug']]):,}件")
+                  for b in CONFIG["price_bands"]]
     latest = posted_date(recent[0]) if recent else None
     updated = f"最終更新: {now.strftime('%Y年%m月%d日 %H:%M')}"
     body = [
@@ -493,31 +524,57 @@ def render_top(items: list[dict], now: datetime.datetime) -> str:
         f'<h2>新着（掲載日順）</h2><p class="lead">{esc(CONFIG["source_name"])}の掲載日の新しい順。'
         f'記録 {len(items):,}件{("・最新の掲載日 " + jp_date(latest)) if latest else ""}。{esc(updated)}</p>',
         render_grid(recent) if recent else '<p class="empty">まだ記録がありません。</p>',
-        '<p class="more"><a href="/archive/">過去の掲載を月別に見る</a> ｜ <a href="/jan/">JANコード一覧</a> ｜ '
-        '<a href="/price/">価格帯別</a></p>',
+        ('<h2>掲載月から探す</h2>' + link_list(month_links)
+         + '<p class="more"><a href="/archive/">すべての掲載月を見る（掲載月別の一覧）</a></p>') if months else "",
+        '<h2>価格帯から探す</h2>' + link_list(band_links)
+        + '<p class="more"><a href="/price/">価格帯別の一覧</a> ｜ <a href="/jan/">JANコード一覧</a></p>',
         render_about_block(),
     ]
     return page_shell(CONFIG["site_title"], CONFIG["site_description"], "\n".join(body), "", header_ad=True, is_top=True)
 
 
 def render_archive_index(items: list[dict]) -> str:
-    links = "\n".join(f'<a href="/archive/{k}/">{esc(month_label(k))}<span class="n">{n}件</span></a>'
-                      for k, n in month_counts(items))
+    by_year: dict[str, list[tuple[str, int]]] = defaultdict(list)
+    for k, n in month_counts(items):
+        by_year[k[:4]].append((k, n))
+    body = "\n".join(
+        f'<h2>{int(y)}年の掲載（{sum(n for _, n in ms):,}件）</h2>'
+        + link_list([(f"archive/{k}/", month_label(k), f"{n}件") for k, n in ms])
+        for y, ms in sorted(by_year.items(), reverse=True))
     crumbs = [("トップ", ""), ("掲載月別", "archive/")]
     return list_page("掲載月別の一覧", "掲載月別の一覧", "ダイソー公式「話題の新商品」の掲載を月別にまとめた一覧。",
-                     "archive/", crumbs, f'<div class="monthlist">{links}</div>',
+                     "archive/", crumbs, body,
                      lead="公式サイトへの掲載日で分けています（発売日ではありません）。")
 
 
-def render_archive_month(key: str, items: list[dict]) -> str:
+def month_nav(key: str, counts: list[tuple[str, int]]) -> str:
+    """前後の月(記録のある月だけ)へのリンク。counts は month_counts の結果(新しい順)。"""
+    keys = [k for k, _ in counts]
+    n = dict(counts)
+    if key not in keys:
+        return ""
+    i = keys.index(key)
+    nav = []
+    if i > 0:
+        nav.append(f'<a href="/archive/{keys[i - 1]}/">← 次の月：{esc(month_label(keys[i - 1]))}の掲載（{n[keys[i - 1]]}件）</a>')
+    if i + 1 < len(keys):
+        nav.append(f'<a href="/archive/{keys[i + 1]}/">前の月：{esc(month_label(keys[i + 1]))}の掲載（{n[keys[i + 1]]}件） →</a>')
+    return '<p class="more">' + " ｜ ".join(nav) + "</p>" if nav else ""
+
+
+def render_archive_month(key: str, items: list[dict], counts: list[tuple[str, int]] | None = None) -> str:
     label = month_label(key)
     crumbs = [("トップ", ""), ("掲載月別", "archive/"), (label, f"archive/{key}/")]
+    nav = month_nav(key, counts or [])
+    body = (f'<h2>{esc(label)}に掲載された商品（{len(items)}件）</h2>\n{nav}\n{render_grid(sort_items(items))}\n{nav}'
+            '\n<p class="more"><a href="/archive/">掲載月別の一覧へ</a></p>')
     return list_page(f"{label}に掲載されたダイソーの新商品", f"{label}の掲載（{len(items)}件）",
                      f"{label}にダイソー公式「話題の新商品」へ掲載された{len(items)}件。税込価格とJANコードつき。",
-                     f"archive/{key}/", crumbs, render_grid(sort_items(items)))
+                     f"archive/{key}/", crumbs, body)
 
 
-def render_item_page(item: dict, prev_next: tuple[dict | None, dict | None]) -> str:
+def render_item_page(item: dict, prev_next: tuple[dict | None, dict | None],
+                     month_items: list[dict] | None = None) -> str:
     d = posted_date(item)
     products = item.get("products") or []
     official = safe_http_url(item.get("link"))
@@ -554,6 +611,17 @@ def render_item_page(item: dict, prev_next: tuple[dict | None, dict | None]) -> 
         nav.append(f'<a href="/{item_path(prev)}">古い掲載：{esc(prev["title"])} →</a>')
     if nav:
         parts.append('<p class="more">' + " ｜ ".join(nav) + "</p>")
+    month_items = month_items if month_items is not None else [item]
+    mlabel = month_label(month_key(item))
+    picks = same_month_picks(item, month_items)
+    if picks:
+        parts.append(f'<h2>同じ月（{esc(mlabel)}）に掲載された商品</h2>\n<div class="grid">\n'
+                     + "\n".join(render_card(o) for o in picks) + "\n</div>")
+    links = [(f"archive/{month_key(item)}/", f"{mlabel}に掲載された商品の一覧", f"{len(month_items)}件")]
+    if products:
+        links.append((f"jan/{d.year}/", f"{d.year}年掲載のJANコード一覧", ""))
+    links += [(f"price/{b['slug']}/", f"税込{b['label']}の商品一覧", "") for b in bands_of(item)]
+    parts.append("<h2>一覧から探す</h2>\n" + link_list(links))
     desc_bits = [f"{jp_date(d)}にダイソー公式「話題の新商品」へ掲載。{price_text(item)}。"]
     if products:
         desc_bits.append(f"JANコード{len(products)}件：" + "、".join(product_name(p) for p in products[:3])
@@ -568,7 +636,7 @@ def render_jan_index(items: list[dict]) -> str:
     years = sorted({it["date"][:4] for it, _ in rows}, reverse=True)
     ycount = {y: sum(1 for it, _ in rows if it["date"][:4] == y) for y in years}
     ylinks = "\n".join(f'<a href="/jan/{y}/">{y}年<span class="n">{ycount[y]:,}件</span></a>' for y in years)
-    body = (f'<div class="monthlist">{ylinks}</div>\n<h2>最近のJANコード（新しい{min(top_n, len(rows))}件）</h2>\n'
+    body = (f'<h2>掲載年ごとのJANコード一覧</h2>\n<div class="monthlist">{ylinks}</div>\n<h2>最近のJANコード（新しい{min(top_n, len(rows))}件）</h2>\n'
             + render_jan_table(rows[:top_n]))
     crumbs = [("トップ", ""), ("JANコード一覧", "jan/")]
     return list_page("JANコード一覧", "JANコード一覧", "ダイソー公式「話題の新商品」に掲載されたJANコードと商品名・税込価格の一覧。",
@@ -577,11 +645,20 @@ def render_jan_index(items: list[dict]) -> str:
 
 
 def render_jan_year(year: str, items: list[dict]) -> str:
-    rows = [(it, p) for it, p in jan_rows(items) if it["date"][:4] == year]
+    all_rows = jan_rows(items)
+    rows = [(it, p) for it, p in all_rows if it["date"][:4] == year]
+    ycount: dict[str, int] = defaultdict(int)
+    for it, _ in all_rows:
+        ycount[it["date"][:4]] += 1
+    others = [(f"jan/{y}/", f"{y}年掲載のJANコード", f"{n:,}件") for y, n in sorted(ycount.items(), reverse=True)
+              if y != year]
+    other_html = ("<h2>ほかの年のJANコード一覧</h2>\n" + link_list(others)) if others else ""
+    body = (f'<h2>{esc(year)}年に掲載された商品のJANコード（{len(rows):,}件）</h2>\n{render_jan_table(rows)}\n'
+            f'{other_html}\n<p class="more"><a href="/jan/">JANコード一覧のトップへ</a></p>')
     crumbs = [("トップ", ""), ("JANコード一覧", "jan/"), (f"{year}年", f"jan/{year}/")]
     return list_page(f"{year}年掲載のJANコード一覧", f"{year}年掲載のJANコード（{len(rows):,}件）",
                      f"{year}年にダイソー公式「話題の新商品」へ掲載されたJANコードと商品名・税込価格の一覧。",
-                     f"jan/{year}/", crumbs, render_jan_table(rows))
+                     f"jan/{year}/", crumbs, body)
 
 
 def band_entries(items: list[dict]) -> dict[str, list[tuple[dict, list[int], int]]]:
@@ -605,13 +682,13 @@ def render_price_index(items: list[dict], entries) -> str:
                       for b in CONFIG["price_bands"])
     crumbs = [("トップ", ""), ("価格帯別", "price/")]
     return list_page("価格帯別の一覧", "価格帯別の一覧", "ダイソー公式「話題の新商品」の掲載を税込価格の帯で分けた一覧。",
-                     "price/", crumbs, f'<div class="monthlist">{links}</div>',
+                     "price/", crumbs, f'<h2>税込価格の帯から探す</h2>\n<div class="monthlist">{links}</div>',
                      lead=("税込価格で分けています。1件の掲載に複数の価格があるときは、それぞれの価格帯に出ます。"
                            f"「各種110～330円」のような幅のある表記だけの掲載（{ranged:,}件）は価格帯に振り分けず、"
                            "新着・月別・検索から探せます。"))
 
 
-def render_price_band(band: dict, rows) -> str:
+def render_price_band(band: dict, rows, entries=None) -> str:
     trs = "\n".join(
         f'<tr><td class="d">{esc(it["date"][:10])}</td><td><a href="/{item_path(it)}">{esc(it["title"])}</a></td>'
         f'<td class="num">{esc("・".join(f"{v:,}円" for v in vals))}</td><td class="num">{n if n else "－"}</td></tr>'
@@ -621,9 +698,15 @@ def render_price_band(band: dict, rows) -> str:
         '<p class="empty">この価格帯の掲載はまだありません。</p>'
     crumbs = [("トップ", ""), ("価格帯別", "price/"), (band["label"], f"price/{band['slug']}/")]
     note = f"（{band['note']}）" if band.get("note") else ""
+    others = [(f"price/{b['slug']}/", f"税込{b['label']}の商品",
+               f"{len(entries[b['slug']]):,}件" if entries is not None else "")
+              for b in CONFIG["price_bands"] if b["slug"] != band["slug"]]
+    body = (f'<h2>税込{esc(band["label"])}で掲載された商品（{len(rows):,}件）</h2>\n{table}\n'
+            f'<h2>ほかの価格帯から探す</h2>\n{link_list(others)}\n'
+            '<p class="more"><a href="/price/">価格帯別の一覧へ</a></p>')
     return list_page(f"税込{band['label']}のダイソー新商品", f"税込{band['label']}{note}（{len(rows):,}件）",
                      f"ダイソー公式「話題の新商品」に掲載された、税込{band['label']}の商品の一覧。掲載日・JANコード件数つき。",
-                     f"price/{band['slug']}/", crumbs, table)
+                     f"price/{band['slug']}/", crumbs, body)
 
 
 def render_search_page() -> str:
@@ -709,23 +792,24 @@ def generate(data_dir: Path, docs_dir: Path, today: datetime.date, now: datetime
     ordered = sort_items(items)
     entries = band_entries(items)
 
-    write(DOCS / "index.html", render_top(items, now))
+    write(DOCS / "index.html", render_top(items, now, entries))
     write(DOCS / "archive" / "index.html", render_archive_index(items))
     by_month: dict[str, list] = defaultdict(list)
     for it in items:
         by_month[month_key(it)].append(it)
+    counts = month_counts(items)
     for k, its in by_month.items():
-        write(DOCS / "archive" / k / "index.html", render_archive_month(k, its))
+        write(DOCS / "archive" / k / "index.html", render_archive_month(k, its, counts))
     for i, it in enumerate(ordered):
         prev = ordered[i + 1] if i + 1 < len(ordered) else None
         nxt = ordered[i - 1] if i > 0 else None
-        write(DOCS / item_path(it) / "index.html", render_item_page(it, (prev, nxt)))
+        write(DOCS / item_path(it) / "index.html", render_item_page(it, (prev, nxt), by_month[month_key(it)]))
     write(DOCS / "jan" / "index.html", render_jan_index(items))
     for y in {it["date"][:4] for it in items if it.get("products")}:
         write(DOCS / "jan" / y / "index.html", render_jan_year(y, items))
     write(DOCS / "price" / "index.html", render_price_index(items, entries))
     for b in CONFIG["price_bands"]:
-        write(DOCS / "price" / b["slug"] / "index.html", render_price_band(b, entries[b["slug"]]))
+        write(DOCS / "price" / b["slug"] / "index.html", render_price_band(b, entries[b["slug"]], entries))
     write(DOCS / "search" / "index.html", render_search_page())
     write(DOCS / "about" / "index.html", render_about_page(items))
 
